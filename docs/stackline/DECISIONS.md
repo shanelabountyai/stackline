@@ -60,3 +60,26 @@ Each is a **default awaiting Shane**. The number in brackets is the PRD's decisi
 | D-034 | **Golden fixtures as JSON under `fixtures/golden/` with a SHA-256 manifest.** | (b) a fenced block in the PRD. |
 | D-035 | **1,000 generated oracle cases, seed 20261208.** | (b) another number. |
 | D-036 | **Phase 1 checks as extra steps in the existing `ci` job.** | (b) a separate job. |
+
+## Phase 1 build decisions (2026-12-08, same run)
+
+| ID | Decision | Why | Option not taken |
+|---|---|---|---|
+| D-037 | **Codes added by Phase 1 beyond the PRD's lists**, all refusals of bad configuration or input, none a product status: `DATE_INVALID` (tool validation, last in order), `KEYWORDS_INVALID`, `RENEWAL_RULES_INVALID`, `SHELFWARE_RULES_INVALID` (config compilers), `CALENDAR_EXHAUSTED` (a deadline walk longer than 3,660 days, for a calendar with almost no business days). The engines accept dates from 1970 to 2199; import accepts 2000 to 2099 as the PRD says. | CLAUDE.md non-negotiable 5: a new code needs a row first. | Throwing generic errors. |
+| D-038 | **`scripts/stack/lint.ts` is intake-sla's `scripts/desk/lint.ts` with its paths renamed.** Same banned identifiers and members, same one-`idiv` division rule, same syntax-tree walk. A test writes a file with six forbidden things to a temporary directory and checks the lint names each one. | A proven check; the plan names it. | Writing a new one. |
+| D-039 | **How the golden fixtures were written.** A scratch Python script holding only literals typed from the PRD (no expected value computed) wrote `fixtures/golden/*.json`; the script itself was not committed. The fixtures were committed (`e229737`) before any file under `src/lib/stack/` existed. The golden runner compares only the keys a case states. Three assertion keys are projections, not engine fields: `distinctToolCount` (OV-02, the length of `distinctToolIds`), `currentSeq`/`currentKind` (DC-04, from `currentDecision` after the append), and `validation` (SW-07, from `validateTool`). | PHASE-1-PLAN step 1.3. | Hand-typing JSON. |
+| D-040 | **The engines reproduced all 56 golden cases on their first run; no fixture, manifest or expected value changed after `e229737`.** | Recorded so a later change to `fixtures/golden/` is visibly a change. | |
+| D-041 | **The fake model's input for a renewal brief is `<toolId>@<now>`**; no brief fixture exists, so every brief comes from the template (AI-04). Tests prove a fixture brief is used only when it contains the display name, case-sensitive, and is at most 1,200 characters. | The PRD fixes the acceptance check, not the key. | Hashing the inputs. |
+| D-042 | **Phase 1 CI steps** (`stack:lint`, `stack:eval`, `fixtures:check`, `python3 -I tools/oracle.py --check`) were added after `npm run typecheck` in the existing `ci` job; no step was removed or reordered. The engine tests run inside the existing `npx vitest run`. | D-036. | A separate job. |
+| D-043 | **Two PRD wording points found while building, with no expected value affected:** the CSV reader also accepts a lone CR as a line end and drops a leading byte-order mark; a field that opens with a quote after leading spaces is read as quoted. Each has a test. | Real exports do both. | Refusing them as malformed. |
+
+## Phase 2 plan defaults
+
+Each is a **default awaiting Shane**; numbers are `PHASE-2-PLAN.md`'s.
+
+| ID | Default in force | Options offered |
+|---|---|---|
+| D-044 | **[1] An imported row matching a stored active tool is `DUPLICATE_TOOL`; the commit is refused.** | (b) it updates that tool. |
+| D-045 | **[2] Tool ids are slugs of vendor and product, `-2`, `-3` on a clash, over a uuid primary key.** | (b) uuid only. |
+| D-046 | **[3] One IANA zone per org turns the clock's instant into the civil `now`; UTC until set.** | (b) UTC for everyone. |
+| D-047 | **[4] A `Person` links to a `User` when their emails match, case folded.** | (b) an explicit link set by an admin. |
