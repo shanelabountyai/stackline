@@ -39,6 +39,15 @@ export function validateTool(t: Tool, taxonomy: Taxonomy): string | null {
   return null;
 }
 
+/** A new tool's id (D-045): vendor and product as a lower-case slug, `-2`, `-3` on a clash with `taken`. */
+export function slugFor(vendor: string, product: string, taken: ReadonlySet<string>): string {
+  const base = `${vendor} ${product}`.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60).replace(/-+$/, '') || 'tool';
+  if (!taken.has(base)) return base;
+  let n = 2;
+  while (taken.has(`${base}-${n}`)) n += 1;
+  return `${base}-${n}`;
+}
+
 export function validateIntegration(i: Integration, tools: readonly Tool[]): boolean {
   const ids = new Set(tools.map((t) => t.id));
   return ids.has(i.from) && ids.has(i.to) && i.from !== i.to;
