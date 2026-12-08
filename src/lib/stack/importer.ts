@@ -2,14 +2,14 @@
 import { normKey, type Taxonomy } from './config';
 import { parseCsv } from './csv';
 import { daysFromCivil, formatDate, isValidCivil } from './dates';
-import type { Person, Seats } from './inventory';
+import type { Person, Seats, Tool } from './inventory';
 import { parseMoney } from './money';
 
 export const REQUIRED_COLUMNS = ['vendor', 'product', 'capabilities', 'renewal_date', 'notice_days', 'annual_cost', 'licence_model'] as const;
 export const OPTIONAL_COLUMNS = ['owner_email', 'notice_basis', 'seats_purchased', 'seats_assigned', 'seats_active', 'auto_renew'] as const;
 const KNOWN = new Set<string>([...REQUIRED_COLUMNS, ...OPTIONAL_COLUMNS]);
 
-export type ImportIssue = { code: string; column: string | null; piece?: string; ofLine?: number };
+export type ImportIssue = { code: string; column: string | null; piece?: string; ofLine?: number; toolId?: string };
 export type FileIssue = { code: string; columns?: string[]; line?: number };
 export type ImportedTool = {
   vendor: string;
@@ -59,7 +59,13 @@ function parseBool(s: string): boolean | null {
 
 const empty = (summary = { dataRows: 0, ok: 0, withErrors: 0, warnings: 0, commitAllowed: false }) => summary;
 
-export function previewImport(text: string, taxonomy: Taxonomy, people: readonly Person[]): ImportPreview {
+/** `stored`: the org's tools; a row naming an active one is DUPLICATE_TOOL with its id (D-044). */
+export function previewImport(
+  text: string,
+  taxonomy: Taxonomy,
+  people: readonly Person[],
+  stored: readonly Pick<Tool, 'id' | 'vendor' | 'product' | 'status'>[] = [],
+): ImportPreview {
   const parsed = parseCsv(text);
   if (!parsed.ok) return { fileErrors: [{ code: 'CSV_MALFORMED', line: parsed.line }], fileWarnings: [], rows: [], summary: empty() };
   const [headerRec, ...body] = parsed.records;
@@ -78,6 +84,8 @@ export function previewImport(text: string, taxonomy: Taxonomy, people: readonly
   const col = new Map(header.map((h, i) => [h, i] as const));
   const peopleByEmail = new Map(people.map((p) => [p.email.trim().toLowerCase(), p] as const));
   const seenKeys = new Map<string, number>();
+  const dupKey = (vendor: string, product: string) => JSON.stringify([normKey(vendor), normKey(product)]);
+  const storedKeys = new Map(stored.filter((t) => t.status === 'active').map((t) => [dupKey(t.vendor, t.product), t.id] as const));
   const rows: ImportRow[] = [];
 
   for (const rec of body) {
@@ -169,9 +177,11 @@ export function previewImport(text: string, taxonomy: Taxonomy, people: readonly
     if (seats && !(seats.purchased >= seats.assigned && seats.assigned >= seats.active)) err('SEATS_INCONSISTENT', null);
 
     if (vendor !== '' && product !== '') {
-      const key = JSON.stringify([normKey(vendor), normKey(product)]);
+      const key = dupKey(vendor, product);
       const first = seenKeys.get(key);
-      if (first !== undefined) err('DUPLICATE_TOOL', null, { ofLine: first });
+      const storedId = storedKeys.get(key);
+      if (storedId !== undefined) err('DUPLICATE_TOOL', null, { toolId: storedId });
+      else if (first !== undefined) err('DUPLICATE_TOOL', null, { ofLine: first });
       else seenKeys.set(key, rec.line);
     }
 
