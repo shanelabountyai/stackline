@@ -32,7 +32,7 @@ migrations, so you merge it (D-009).
 | 4 | IM file previews as IM-10 and writes nothing; corrected file commits | integration test: IM-01 to IM-10 match, 0 rows written; 3 rows commit; recommit refused as `DUPLICATE_TOOL` |
 | 5 | Non-owner member gets `NOT_ALLOWED`; another org's row is `notFound()` like a missing id | integration test through the `recordDecision` action and the store; INV-04 in the harness |
 | 6 | Template invariants pass with the new actions discovered | `tests/invariants`: 25 files pass; a test asserts the 5 stack actions are discovered |
-| 7 | CI green incl. `prisma migrate deploy` on Postgres 17; Phase 3 plan written | CI: see the PR; plan written |
+| 7 | CI green incl. `prisma migrate deploy` on Postgres 17; Phase 3 plan written | PR #3 run 48158806571 at `adcd7ca`: `ci (off)` pass (`All migrations have been successfully applied.`, vitest `53 passed (53)` / `501 passed \| 26 skipped (527)`, `stack:eval: 56 cases, 56 match, 0 differ`, Playwright `13 passed`), `modules-removed` pass; plan written |
 
 ### Gate output (local, laptop, branch `phase-2`), as printed
 
