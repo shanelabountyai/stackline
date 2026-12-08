@@ -1,5 +1,64 @@
 # NEXT
 
+## ▶ 2026-12-08, Phase 2 built (Opus, Shane at the keyboard). Branch `phase-2`, draft PR against `phase-1`. **Not deployed.**
+
+**Next: Phase 3 (UI), not started.** Its plan is `docs/stackline/PHASE-3-PLAN.md`; decision 1 there (add
+`@axe-core/playwright`) needs your yes before Phase 3 can claim its accessibility criterion. This PR touches Prisma
+migrations, so you merge it (D-009).
+
+### What was built
+
+- **Schema** `prisma/schema/stack.prisma`: 6 org-owned tables (`StackPerson`, `StackTool`, `StackIntegration`,
+  `StackDecision`, `StackImportBatch`, `StackConfigVersion`), back-relations on `// app` lines in `core.prisma`.
+  No status, deadline, days-left, finding or savings column. Contract and capabilities are tool columns; the org's zone
+  is a calendar-document field (D-050).
+- **Migrations** `*_stack_init` (tables, CHECKs for the closed sets, `stack_append_only` trigger on decisions and
+  config versions, D-051; billing DROPs removed, D-055) and `*_rls_policies_stack` (generated, 24 tables).
+- **Engines** (pure): `previewImport` takes stored tools, so an active match is `DUPLICATE_TOOL` with `toolId`
+  (D-044, D-052); `slugFor` (D-045). 56/56 golden unchanged.
+- **Store** `src/app/stack/store.ts`: `loadStack`/`stackView` (rows to engine types, "now" as the org's civil date
+  through `Intl`, D-046), `decide`, `previewStackImport`, `commitStackImport`, `editStackTool`, `saveConfigVersion`.
+- **Actions** `src/app/o/[org]/stack/actions.ts`: `previewImport`, `commitImport`, `recordDecision`, `editTool`,
+  `saveConfigVersion` (D-053). Export hooks and harness rows for all 6 tables.
+- **Tests:** `tests/stack/structure.test.ts` (8), `tests/integration/stack-store.test.ts` (9), 3 engine tests.
+
+### Exit criteria (IMPLEMENTATION_PLAN Phase 2)
+
+| # | Criterion | Evidence |
+|---|---|---|
+| 1 | No derived column; orgId, RLS, export, harness row for every table | structure test, 8 pass (with a planted-column control) |
+| 2 | `StackDecision` refuses UPDATE and DELETE | integration test: both raise `StackDecision is append-only`; deleting a tool with decisions raises; org delete cascades |
+| 3 | Reference inventory stored and read back gives stack:eval's OV, OR, CAL, CS | integration test: every case of the four families, count-checked |
+| 4 | IM file previews as IM-10 and writes nothing; corrected file commits | integration test: IM-01 to IM-10 match, 0 rows written; 3 rows commit; recommit refused as `DUPLICATE_TOOL` |
+| 5 | Non-owner member gets `NOT_ALLOWED`; another org's row is `notFound()` like a missing id | integration test through the `recordDecision` action and the store; INV-04 in the harness |
+| 6 | Template invariants pass with the new actions discovered | `tests/invariants`: 25 files pass; a test asserts the 5 stack actions are discovered |
+| 7 | CI green incl. `prisma migrate deploy` on Postgres 17; Phase 3 plan written | CI: see the PR; plan written |
+
+### Gate output (local, laptop, branch `phase-2`), as printed
+
+| Step | Exit | What it printed |
+|---|---|---|
+| `npm run lint` | 0 | `✖ 1 problem (0 errors, 1 warning)` (the template's unused `orgId`, as in Phase 1) |
+| `npm run typecheck` | 0 | no errors |
+| `npm test` | 0 | `Test Files 53 passed (53)`, `Tests 501 passed \| 26 skipped (527)` |
+| `npx vitest run tests/invariants` | 0 | `Test Files 25 passed (25)`, `Tests 193 passed \| 26 skipped (219)` |
+| `npm run foundation:drift` | 0 | `foundation:drift: clean against v1.7.0 (modules removed: billing)` |
+| `npm run foundation:check-modules` | 0 | `modules removed (billing, notifications, sso, apikeys): validate, generate, typecheck, unit tests, build and drift all pass` |
+| `npm run stack:lint` | 0 | `stack:lint: 18 files under src/lib/stack, 0 problems` |
+| `npm run stack:eval` | 0 | `stack:eval: 56 cases, 56 match, 0 differ` |
+| `npm run fixtures:check` | 0 | `fixtures:check: 10 files, 0 problems` |
+| `python3 -I tools/oracle.py --check` | 0 | `oracle: self-tests pass; 1000 cases, seed 20261208; cases match; answers match` |
+
+Not run locally: `npm run build` with the full module set and `npm run test:e2e` (no UI changed; laptop rule: CI owns
+the sweep). `db:migrate:test` applied both migrations to the local `stackline_test`.
+
+### You:
+
+- **You:** review the Phase 2 PR and merge it when CI is green (it touches migrations, so the nightly loop leaves it).
+- **You:** answer PHASE-3-PLAN decision 1 (`@axe-core/playwright` as a dev dependency); the other three defaults stand
+  unless you change them.
+- **You:** still open from Phase 1: PRs #1 and #2 are drafts; the `CLONES.md` row. (Port 9400 is now in your port table.)
+
 ## ▶ 2026-12-08, chat with Shane: all 21 decisions accepted
 
 Shane went through each Decision for Shane with its options and a recommendation, and accepted every recommendation
