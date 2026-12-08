@@ -1,0 +1,52 @@
+{
+  "illustrative": true,
+  "rules": [
+    {
+      "phrases": [
+        "newsletter",
+        "newsletters"
+      ],
+      "capability": "email-campaigns"
+    },
+    {
+      "phrases": [
+        "landing page",
+        "landing pages"
+      ],
+      "capability": "forms-landing-pages"
+    },
+    {
+      "phrases": [
+        "webinar",
+        "webinars"
+      ],
+      "capability": "webinars"
+    },
+    {
+      "phrases": [
+        "social"
+      ],
+      "capability": "social-publishing"
+    },
+    {
+      "phrases": [
+        "analytics"
+      ],
+      "capability": "web-analytics"
+    },
+    {
+      "phrases": [
+        "asset",
+        "assets"
+      ],
+      "capability": "dam"
+    },
+    {
+      "phrases": [
+        "workflow",
+        "workflows"
+      ],
+      "capability": "marketing-automation"
+    }
+  ]
+}

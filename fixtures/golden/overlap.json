@@ -1,0 +1,91 @@
+{
+  "prd": "8.1",
+  "cases": [
+    {
+      "id": "OV-01",
+      "taxonomyPatch": {},
+      "expected": {
+        "findings": [
+          {
+            "capability": "email-campaigns",
+            "toolIds": [
+              "mailorra",
+              "sendquill"
+            ],
+            "costCents": 6600000
+          },
+          {
+            "capability": "forms-landing-pages",
+            "toolIds": [
+              "leadmoss",
+              "pathwyre"
+            ],
+            "costCents": 2760000
+          },
+          {
+            "capability": "marketing-automation",
+            "toolIds": [
+              "brimlark",
+              "mailorra"
+            ],
+            "costCents": 10800000
+          }
+        ],
+        "distinctToolIds": [
+          "brimlark",
+          "leadmoss",
+          "mailorra",
+          "pathwyre",
+          "sendquill"
+        ],
+        "distinctCostCents": 15360000
+      }
+    },
+    {
+      "id": "OV-02",
+      "taxonomyPatch": {
+        "web-analytics": {
+          "overlapExempt": false
+        }
+      },
+      "expected": {
+        "findings": [
+          {
+            "capability": "email-campaigns",
+            "toolIds": [
+              "mailorra",
+              "sendquill"
+            ],
+            "costCents": 6600000
+          },
+          {
+            "capability": "forms-landing-pages",
+            "toolIds": [
+              "leadmoss",
+              "pathwyre"
+            ],
+            "costCents": 2760000
+          },
+          {
+            "capability": "marketing-automation",
+            "toolIds": [
+              "brimlark",
+              "mailorra"
+            ],
+            "costCents": 10800000
+          },
+          {
+            "capability": "web-analytics",
+            "toolIds": [
+              "glintbay",
+              "tallyfen"
+            ],
+            "costCents": 2100000
+          }
+        ],
+        "distinctToolCount": 7,
+        "distinctCostCents": 17460000
+      }
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "prd": "10",
+  "cases": [
+    {
+      "id": "DC-01",
+      "trail": [],
+      "actor": {
+        "personId": "p-ben",
+        "role": "member"
+      },
+      "attempt": {
+        "toolId": "sendquill",
+        "renewalDate": "2027-04-01",
+        "kind": "renegotiate",
+        "reason": "Ask for 15 fewer seats at renewal"
+      },
+      "now": "2027-03-01",
+      "expected": {
+        "code": "ACCEPTED",
+        "seq": 1,
+        "supersedes": null
+      }
+    },
+    {
+      "id": "DC-02",
+      "trail": [],
+      "actor": {
+        "personId": "p-dee",
+        "role": "member"
+      },
+      "attempt": {
+        "toolId": "sendquill",
+        "renewalDate": "2027-04-01",
+        "kind": "cut",
+        "reason": "Nobody on my team uses it"
+      },
+      "now": "2027-03-01",
+      "expected": {
+        "code": "NOT_ALLOWED"
+      }
+    },
+    {
+      "id": "DC-03",
+      "trail": [],
+      "actor": {
+        "personId": "p-ben",
+        "role": "member"
+      },
+      "attempt": {
+        "toolId": "sendquill",
+        "renewalDate": "2027-04-01",
+        "kind": "keep",
+        "reason": "  cheaper "
+      },
+      "now": "2027-03-01",
+      "expected": {
+        "code": "REASON_REQUIRED"
+      }
+    },
+    {
+      "id": "DC-04",
+      "trail": [
+        {
+          "seq": 1,
+          "toolId": "sendquill",
+          "renewalDate": "2027-04-01",
+          "kind": "renegotiate",
+          "reason": "Ask for 15 fewer seats at renewal",
+          "actorPersonId": "p-ben",
+          "actorRole": "member",
+          "at": "2027-03-01",
+          "supersedes": null
+        }
+      ],
+      "actor": {
+        "personId": "p-ana",
+        "role": "admin"
+      },
+      "attempt": {
+        "toolId": "sendquill",
+        "renewalDate": "2027-04-01",
+        "kind": "cut",
+        "reason": "Consolidate onto Mailorra Campaigns"
+      },
+      "now": "2027-03-01",
+      "expected": {
+        "code": "ACCEPTED",
+        "seq": 2,
+        "supersedes": 1,
+        "currentSeq": 2,
+        "currentKind": "cut"
+      }
+    },
+    {
+      "id": "DC-05",
+      "trail": [],
+      "actor": {
+        "personId": "p-ben",
+        "role": "member"
+      },
+      "attempt": {
+        "toolId": "sendquill",
+        "renewalDate": "2026-04-01",
+        "kind": "keep",
+        "reason": "Renew as is for one more year"
+      },
+      "now": "2027-03-01",
+      "expected": {
+        "code": "STALE_RENEWAL"
+      }
+    },
+    {
+      "id": "DC-06",
+      "trail": [],
+      "actor": {
+        "personId": "p-ana",
+        "role": "admin"
+      },
+      "attempt": {
+        "toolId": "ferrowick",
+        "renewalDate": "2027-03-15",
+        "kind": "keep",
+        "reason": "Bring it back for the archive"
+      },
+      "now": "2027-03-01",
+      "expected": {
+        "code": "TOOL_RETIRED"
+      }
+    }
+  ]
+}

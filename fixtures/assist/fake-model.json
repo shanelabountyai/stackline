@@ -1,0 +1,15 @@
+{
+  "note": "Fixture responses for FakeModel (PRD 13). Not model output.",
+  "responses": [
+    {
+      "task": "categorise",
+      "input": "Sends newsletters and drip campaigns to subscribers.",
+      "output": "{\"capability\":\"email-campaigns\"}"
+    },
+    {
+      "task": "categorise",
+      "input": "Schedules posts across our social channels.",
+      "output": "{\"capability\":\"podcasting\"}"
+    }
+  ]
+}
