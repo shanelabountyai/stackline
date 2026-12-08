@@ -1,0 +1,14 @@
+{
+  "sha256": {
+    "assist.json": "5df88dd647792e4e54bd0da5d149e0159035773deef967e48ef9c39380c9684c",
+    "calendar.json": "0bd8430ab6205bae27cdb657afef9374a8c1f657d47149e7052e6c50ea4a1421",
+    "decisions.json": "7386bf22750358f9d70ccc92da71b6d22518af8849b42b282f2acc5e466881b3",
+    "import.json": "d48c2af849b42b79a57ab6455a006ba6b739ff6a77fef8d7bf3b998b9818af61",
+    "orphans.json": "113d5bf645f756ec24d294feb19412932e8aca86635a025b3a3b0c453ff9e13e",
+    "overlap.json": "4e325366121e2dd4630ef70cbdf4f5cdb0f84df202f4cdf895726f87c76131be",
+    "reference.json": "b8e07b6b8805725c0c97fa1b2a173981fbee238219946e3715cfd749274b19d4",
+    "renewal.json": "9ef2b026f7829d9f95ae29c6162d8e990bfc77fd119d6b77622c501df9b7a2d7",
+    "scenario.json": "ec9f2952fbd6c18446a35ecc2aeaf7c5514c3bfa49ce575c710708f30a999000",
+    "shelfware.json": "9461dd5e06f12c1b5d27dbc3c068390781fecf3afb2092e4cc897f5c339b5259"
+  }
+}

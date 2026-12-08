@@ -46,6 +46,11 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm run typecheck
+      # stackline Phase 1 (PHASE-1-PLAN step 1.17): engine purity, golden cases, fixture hashes, the Python oracle.
+      - run: npm run stack:lint
+      - run: npm run stack:eval
+      - run: npm run fixtures:check
+      - run: python3 -I tools/oracle.py --check
       - run: createdb stackline_test
       - run: npx prisma migrate deploy
       - name: RLS enforce leg — app role, system URL

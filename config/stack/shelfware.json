@@ -1,0 +1,6 @@
+{
+  "illustrative": true,
+  "minSeats": 5,
+  "unassignedThresholdBps": 2000,
+  "inactiveThresholdBps": 3000
+}

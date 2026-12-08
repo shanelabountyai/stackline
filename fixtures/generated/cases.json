@@ -1,0 +1,7006 @@
+{
+ "seed": 20261208,
+ "count": 1000,
+ "cases": [
+  {
+   "id": "G-0001",
+   "renewalDate": "2028-06-07",
+   "noticeDays": 87,
+   "noticeBasis": "calendar",
+   "now": "2028-06-09"
+  },
+  {
+   "id": "G-0002",
+   "renewalDate": "2028-07-02",
+   "noticeDays": 41,
+   "noticeBasis": "business",
+   "now": "2028-06-12"
+  },
+  {
+   "id": "G-0003",
+   "renewalDate": "2028-09-23",
+   "noticeDays": 30,
+   "noticeBasis": "business",
+   "now": "2028-05-03"
+  },
+  {
+   "id": "G-0004",
+   "renewalDate": "2028-06-14",
+   "noticeDays": 74,
+   "noticeBasis": "business",
+   "now": "2028-03-04"
+  },
+  {
+   "id": "G-0005",
+   "renewalDate": "2028-08-30",
+   "noticeDays": 48,
+   "noticeBasis": "business",
+   "now": "2028-08-23"
+  },
+  {
+   "id": "G-0006",
+   "renewalDate": "2027-02-28",
+   "noticeDays": 62,
+   "noticeBasis": "calendar",
+   "now": "2027-02-06"
+  },
+  {
+   "id": "G-0007",
+   "renewalDate": "2027-12-04",
+   "noticeDays": 109,
+   "noticeBasis": "calendar",
+   "now": "2027-06-20"
+  },
+  {
+   "id": "G-0008",
+   "renewalDate": "2027-03-13",
+   "noticeDays": 100,
+   "noticeBasis": "business",
+   "now": "2027-01-01"
+  },
+  {
+   "id": "G-0009",
+   "renewalDate": "2028-08-30",
+   "noticeDays": 8,
+   "noticeBasis": "calendar",
+   "now": "2028-07-27"
+  },
+  {
+   "id": "G-0010",
+   "renewalDate": "2027-01-30",
+   "noticeDays": 44,
+   "noticeBasis": "calendar",
+   "now": "2026-12-16"
+  },
+  {
+   "id": "G-0011",
+   "renewalDate": "2027-06-06",
+   "noticeDays": 12,
+   "noticeBasis": "calendar",
+   "now": "2027-05-04"
+  },
+  {
+   "id": "G-0012",
+   "renewalDate": "2027-02-01",
+   "noticeDays": 33,
+   "noticeBasis": "business",
+   "now": "2026-12-10"
+  },
+  {
+   "id": "G-0013",
+   "renewalDate": "2027-01-07",
+   "noticeDays": 84,
+   "noticeBasis": "business",
+   "now": "2026-10-27"
+  },
+  {
+   "id": "G-0014",
+   "renewalDate": "2028-02-24",
+   "noticeDays": 39,
+   "noticeBasis": "business",
+   "now": "2027-11-02"
+  },
+  {
+   "id": "G-0015",
+   "renewalDate": "2027-05-29",
+   "noticeDays": 36,
+   "noticeBasis": "business",
+   "now": "2026-11-30"
+  },
+  {
+   "id": "G-0016",
+   "renewalDate": "2027-03-03",
+   "noticeDays": 93,
+   "noticeBasis": "calendar",
+   "now": "2026-12-23"
+  },
+  {
+   "id": "G-0017",
+   "renewalDate": "2027-09-19",
+   "noticeDays": 10,
+   "noticeBasis": "calendar",
+   "now": "2027-03-29"
+  },
+  {
+   "id": "G-0018",
+   "renewalDate": "2027-06-20",
+   "noticeDays": 35,
+   "noticeBasis": "business",
+   "now": "2027-05-29"
+  },
+  {
+   "id": "G-0019",
+   "renewalDate": "2028-03-04",
+   "noticeDays": 24,
+   "noticeBasis": "calendar",
+   "now": "2027-10-18"
+  },
+  {
+   "id": "G-0020",
+   "renewalDate": "2028-05-08",
+   "noticeDays": 47,
+   "noticeBasis": "business",
+   "now": "2028-04-11"
+  },
+  {
+   "id": "G-0021",
+   "renewalDate": "2028-02-25",
+   "noticeDays": 89,
+   "noticeBasis": "business",
+   "now": "2027-10-08"
+  },
+  {
+   "id": "G-0022",
+   "renewalDate": "2028-05-29",
+   "noticeDays": 96,
+   "noticeBasis": "business",
+   "now": "2028-02-03"
+  },
+  {
+   "id": "G-0023",
+   "renewalDate": "2028-08-25",
+   "noticeDays": 99,
+   "noticeBasis": "business",
+   "now": "2028-09-01"
+  },
+  {
+   "id": "G-0024",
+   "renewalDate": "2028-06-18",
+   "noticeDays": 87,
+   "noticeBasis": "calendar",
+   "now": "2028-05-25"
+  },
+  {
+   "id": "G-0025",
+   "renewalDate": "2027-05-23",
+   "noticeDays": 12,
+   "noticeBasis": "calendar",
+   "now": "2027-06-02"
+  },
+  {
+   "id": "G-0026",
+   "renewalDate": "2027-05-08",
+   "noticeDays": 42,
+   "noticeBasis": "business",
+   "now": "2027-05-03"
+  },
+  {
+   "id": "G-0027",
+   "renewalDate": "2028-05-08",
+   "noticeDays": 3,
+   "noticeBasis": "business",
+   "now": "2027-10-29"
+  },
+  {
+   "id": "G-0028",
+   "renewalDate": "2027-08-24",
+   "noticeDays": 71,
+   "noticeBasis": "calendar",
+   "now": "2027-06-23"
+  },
+  {
+   "id": "G-0029",
+   "renewalDate": "2027-11-24",
+   "noticeDays": 116,
+   "noticeBasis": "calendar",
+   "now": "2027-08-15"
+  },
+  {
+   "id": "G-0030",
+   "renewalDate": "2027-06-11",
+   "noticeDays": 24,
+   "noticeBasis": "calendar",
+   "now": "2027-05-16"
+  },
+  {
+   "id": "G-0031",
+   "renewalDate": "2027-12-31",
+   "noticeDays": 66,
+   "noticeBasis": "business",
+   "now": "2028-01-08"
+  },
+  {
+   "id": "G-0032",
+   "renewalDate": "2028-04-20",
+   "noticeDays": 104,
+   "noticeBasis": "calendar",
+   "now": "2028-03-10"
+  },
+  {
+   "id": "G-0033",
+   "renewalDate": "2027-12-03",
+   "noticeDays": 92,
+   "noticeBasis": "calendar",
+   "now": "2027-05-23"
+  },
+  {
+   "id": "G-0034",
+   "renewalDate": "2028-06-20",
+   "noticeDays": 40,
+   "noticeBasis": "calendar",
+   "now": "2028-06-20"
+  },
+  {
+   "id": "G-0035",
+   "renewalDate": "2028-04-20",
+   "noticeDays": 35,
+   "noticeBasis": "business",
+   "now": "2028-03-01"
+  },
+  {
+   "id": "G-0036",
+   "renewalDate": "2028-06-05",
+   "noticeDays": 62,
+   "noticeBasis": "calendar",
+   "now": "2028-05-17"
+  },
+  {
+   "id": "G-0037",
+   "renewalDate": "2027-08-06",
+   "noticeDays": 15,
+   "noticeBasis": "calendar",
+   "now": "2027-04-03"
+  },
+  {
+   "id": "G-0038",
+   "renewalDate": "2028-07-08",
+   "noticeDays": 12,
+   "noticeBasis": "business",
+   "now": "2028-07-08"
+  },
+  {
+   "id": "G-0039",
+   "renewalDate": "2027-07-21",
+   "noticeDays": 99,
+   "noticeBasis": "calendar",
+   "now": "2027-01-23"
+  },
+  {
+   "id": "G-0040",
+   "renewalDate": "2027-12-22",
+   "noticeDays": 14,
+   "noticeBasis": "business",
+   "now": "2027-11-01"
+  },
+  {
+   "id": "G-0041",
+   "renewalDate": "2027-05-25",
+   "noticeDays": 112,
+   "noticeBasis": "business",
+   "now": "2027-02-11"
+  },
+  {
+   "id": "G-0042",
+   "renewalDate": "2028-09-06",
+   "noticeDays": 22,
+   "noticeBasis": "calendar",
+   "now": "2028-03-25"
+  },
+  {
+   "id": "G-0043",
+   "renewalDate": "2027-10-13",
+   "noticeDays": 82,
+   "noticeBasis": "business",
+   "now": "2027-04-29"
+  },
+  {
+   "id": "G-0044",
+   "renewalDate": "2028-12-21",
+   "noticeDays": 106,
+   "noticeBasis": "business",
+   "now": "2028-08-16"
+  },
+  {
+   "id": "G-0045",
+   "renewalDate": "2028-03-12",
+   "noticeDays": 24,
+   "noticeBasis": "calendar",
+   "now": "2028-01-02"
+  },
+  {
+   "id": "G-0046",
+   "renewalDate": "2028-03-30",
+   "noticeDays": 63,
+   "noticeBasis": "business",
+   "now": "2027-11-06"
+  },
+  {
+   "id": "G-0047",
+   "renewalDate": "2028-12-03",
+   "noticeDays": 3,
+   "noticeBasis": "calendar",
+   "now": "2028-10-24"
+  },
+  {
+   "id": "G-0048",
+   "renewalDate": "2027-05-28",
+   "noticeDays": 85,
+   "noticeBasis": "business",
+   "now": "2027-04-10"
+  },
+  {
+   "id": "G-0049",
+   "renewalDate": "2028-08-01",
+   "noticeDays": 82,
+   "noticeBasis": "business",
+   "now": "2028-06-30"
+  },
+  {
+   "id": "G-0050",
+   "renewalDate": "2027-10-11",
+   "noticeDays": 115,
+   "noticeBasis": "calendar",
+   "now": "2027-06-12"
+  },
+  {
+   "id": "G-0051",
+   "renewalDate": "2028-11-17",
+   "noticeDays": 40,
+   "noticeBasis": "business",
+   "now": "2028-08-17"
+  },
+  {
+   "id": "G-0052",
+   "renewalDate": "2028-12-24",
+   "noticeDays": 31,
+   "noticeBasis": "business",
+   "now": "2028-09-14"
+  },
+  {
+   "id": "G-0053",
+   "renewalDate": "2028-10-29",
+   "noticeDays": 61,
+   "noticeBasis": "business",
+   "now": "2028-09-06"
+  },
+  {
+   "id": "G-0054",
+   "renewalDate": "2027-06-25",
+   "noticeDays": 22,
+   "noticeBasis": "business",
+   "now": "2027-06-12"
+  },
+  {
+   "id": "G-0055",
+   "renewalDate": "2027-07-05",
+   "noticeDays": 73,
+   "noticeBasis": "calendar",
+   "now": "2027-04-24"
+  },
+  {
+   "id": "G-0056",
+   "renewalDate": "2027-06-07",
+   "noticeDays": 26,
+   "noticeBasis": "calendar",
+   "now": "2027-01-08"
+  },
+  {
+   "id": "G-0057",
+   "renewalDate": "2027-06-26",
+   "noticeDays": 105,
+   "noticeBasis": "calendar",
+   "now": "2027-05-04"
+  },
+  {
+   "id": "G-0058",
+   "renewalDate": "2027-12-29",
+   "noticeDays": 46,
+   "noticeBasis": "business",
+   "now": "2027-12-30"
+  },
+  {
+   "id": "G-0059",
+   "renewalDate": "2028-08-28",
+   "noticeDays": 17,
+   "noticeBasis": "business",
+   "now": "2028-07-03"
+  },
+  {
+   "id": "G-0060",
+   "renewalDate": "2028-06-13",
+   "noticeDays": 93,
+   "noticeBasis": "calendar",
+   "now": "2028-04-14"
+  },
+  {
+   "id": "G-0061",
+   "renewalDate": "2027-11-12",
+   "noticeDays": 42,
+   "noticeBasis": "calendar",
+   "now": "2027-10-28"
+  },
+  {
+   "id": "G-0062",
+   "renewalDate": "2027-06-03",
+   "noticeDays": 80,
+   "noticeBasis": "calendar",
+   "now": "2027-01-24"
+  },
+  {
+   "id": "G-0063",
+   "renewalDate": "2027-01-12",
+   "noticeDays": 60,
+   "noticeBasis": "business",
+   "now": "2027-01-11"
+  },
+  {
+   "id": "G-0064",
+   "renewalDate": "2028-08-18",
+   "noticeDays": 75,
+   "noticeBasis": "calendar",
+   "now": "2028-07-06"
+  },
+  {
+   "id": "G-0065",
+   "renewalDate": "2028-07-20",
+   "noticeDays": 81,
+   "noticeBasis": "business",
+   "now": "2028-05-06"
+  },
+  {
+   "id": "G-0066",
+   "renewalDate": "2027-02-22",
+   "noticeDays": 24,
+   "noticeBasis": "business",
+   "now": "2026-12-13"
+  },
+  {
+   "id": "G-0067",
+   "renewalDate": "2028-02-05",
+   "noticeDays": 12,
+   "noticeBasis": "business",
+   "now": "2027-12-09"
+  },
+  {
+   "id": "G-0068",
+   "renewalDate": "2027-09-27",
+   "noticeDays": 50,
+   "noticeBasis": "business",
+   "now": "2027-05-07"
+  },
+  {
+   "id": "G-0069",
+   "renewalDate": "2027-08-30",
+   "noticeDays": 92,
+   "noticeBasis": "calendar",
+   "now": "2027-02-26"
+  },
+  {
+   "id": "G-0070",
+   "renewalDate": "2027-06-06",
+   "noticeDays": 5,
+   "noticeBasis": "business",
+   "now": "2026-12-26"
+  },
+  {
+   "id": "G-0071",
+   "renewalDate": "2027-03-04",
+   "noticeDays": 90,
+   "noticeBasis": "calendar",
+   "now": "2027-03-03"
+  },
+  {
+   "id": "G-0072",
+   "renewalDate": "2027-02-07",
+   "noticeDays": 48,
+   "noticeBasis": "business",
+   "now": "2026-10-28"
+  },
+  {
+   "id": "G-0073",
+   "renewalDate": "2028-07-13",
+   "noticeDays": 27,
+   "noticeBasis": "calendar",
+   "now": "2028-06-21"
+  },
+  {
+   "id": "G-0074",
+   "renewalDate": "2028-09-10",
+   "noticeDays": 88,
+   "noticeBasis": "calendar",
+   "now": "2028-09-15"
+  },
+  {
+   "id": "G-0075",
+   "renewalDate": "2027-06-12",
+   "noticeDays": 21,
+   "noticeBasis": "business",
+   "now": "2027-05-17"
+  },
+  {
+   "id": "G-0076",
+   "renewalDate": "2027-04-19",
+   "noticeDays": 96,
+   "noticeBasis": "calendar",
+   "now": "2026-12-12"
+  },
+  {
+   "id": "G-0077",
+   "renewalDate": "2027-08-01",
+   "noticeDays": 25,
+   "noticeBasis": "calendar",
+   "now": "2027-02-13"
+  },
+  {
+   "id": "G-0078",
+   "renewalDate": "2028-05-15",
+   "noticeDays": 67,
+   "noticeBasis": "business",
+   "now": "2028-03-02"
+  },
+  {
+   "id": "G-0079",
+   "renewalDate": "2028-02-16",
+   "noticeDays": 53,
+   "noticeBasis": "calendar",
+   "now": "2028-01-27"
+  },
+  {
+   "id": "G-0080",
+   "renewalDate": "2028-02-26",
+   "noticeDays": 52,
+   "noticeBasis": "business",
+   "now": "2028-02-20"
+  },
+  {
+   "id": "G-0081",
+   "renewalDate": "2027-11-27",
+   "noticeDays": 90,
+   "noticeBasis": "business",
+   "now": "2027-10-22"
+  },
+  {
+   "id": "G-0082",
+   "renewalDate": "2027-01-31",
+   "noticeDays": 78,
+   "noticeBasis": "calendar",
+   "now": "2026-10-24"
+  },
+  {
+   "id": "G-0083",
+   "renewalDate": "2028-09-17",
+   "noticeDays": 14,
+   "noticeBasis": "calendar",
+   "now": "2028-09-27"
+  },
+  {
+   "id": "G-0084",
+   "renewalDate": "2028-09-08",
+   "noticeDays": 43,
+   "noticeBasis": "business",
+   "now": "2028-05-01"
+  },
+  {
+   "id": "G-0085",
+   "renewalDate": "2028-08-02",
+   "noticeDays": 68,
+   "noticeBasis": "business",
+   "now": "2028-03-31"
+  },
+  {
+   "id": "G-0086",
+   "renewalDate": "2027-01-08",
+   "noticeDays": 120,
+   "noticeBasis": "calendar",
+   "now": "2026-10-02"
+  },
+  {
+   "id": "G-0087",
+   "renewalDate": "2027-10-12",
+   "noticeDays": 66,
+   "noticeBasis": "business",
+   "now": "2027-10-03"
+  },
+  {
+   "id": "G-0088",
+   "renewalDate": "2028-09-28",
+   "noticeDays": 46,
+   "noticeBasis": "calendar",
+   "now": "2028-04-21"
+  },
+  {
+   "id": "G-0089",
+   "renewalDate": "2028-06-27",
+   "noticeDays": 6,
+   "noticeBasis": "calendar",
+   "now": "2028-02-14"
+  },
+  {
+   "id": "G-0090",
+   "renewalDate": "2027-10-23",
+   "noticeDays": 100,
+   "noticeBasis": "calendar",
+   "now": "2027-09-16"
+  },
+  {
+   "id": "G-0091",
+   "renewalDate": "2028-12-16",
+   "noticeDays": 10,
+   "noticeBasis": "calendar",
+   "now": "2028-12-08"
+  },
+  {
+   "id": "G-0092",
+   "renewalDate": "2028-03-15",
+   "noticeDays": 112,
+   "noticeBasis": "calendar",
+   "now": "2027-10-02"
+  },
+  {
+   "id": "G-0093",
+   "renewalDate": "2027-09-07",
+   "noticeDays": 102,
+   "noticeBasis": "business",
+   "now": "2027-06-22"
+  },
+  {
+   "id": "G-0094",
+   "renewalDate": "2027-01-09",
+   "noticeDays": 115,
+   "noticeBasis": "business",
+   "now": "2026-09-02"
+  },
+  {
+   "id": "G-0095",
+   "renewalDate": "2028-07-26",
+   "noticeDays": 25,
+   "noticeBasis": "business",
+   "now": "2028-05-21"
+  },
+  {
+   "id": "G-0096",
+   "renewalDate": "2028-02-02",
+   "noticeDays": 67,
+   "noticeBasis": "calendar",
+   "now": "2027-07-25"
+  },
+  {
+   "id": "G-0097",
+   "renewalDate": "2028-02-18",
+   "noticeDays": 70,
+   "noticeBasis": "business",
+   "now": "2028-02-04"
+  },
+  {
+   "id": "G-0098",
+   "renewalDate": "2028-07-14",
+   "noticeDays": 100,
+   "noticeBasis": "calendar",
+   "now": "2028-07-24"
+  },
+  {
+   "id": "G-0099",
+   "renewalDate": "2027-03-23",
+   "noticeDays": 75,
+   "noticeBasis": "calendar",
+   "now": "2026-09-20"
+  },
+  {
+   "id": "G-0100",
+   "renewalDate": "2027-04-09",
+   "noticeDays": 55,
+   "noticeBasis": "business",
+   "now": "2027-03-27"
+  },
+  {
+   "id": "G-0101",
+   "renewalDate": "2028-04-02",
+   "noticeDays": 24,
+   "noticeBasis": "business",
+   "now": "2028-03-19"
+  },
+  {
+   "id": "G-0102",
+   "renewalDate": "2028-07-02",
+   "noticeDays": 112,
+   "noticeBasis": "calendar",
+   "now": "2028-01-30"
+  },
+  {
+   "id": "G-0103",
+   "renewalDate": "2028-08-20",
+   "noticeDays": 105,
+   "noticeBasis": "calendar",
+   "now": "2028-03-16"
+  },
+  {
+   "id": "G-0104",
+   "renewalDate": "2027-06-23",
+   "noticeDays": 34,
+   "noticeBasis": "business",
+   "now": "2027-03-04"
+  },
+  {
+   "id": "G-0105",
+   "renewalDate": "2027-12-14",
+   "noticeDays": 4,
+   "noticeBasis": "calendar",
+   "now": "2027-12-23"
+  },
+  {
+   "id": "G-0106",
+   "renewalDate": "2028-11-19",
+   "noticeDays": 87,
+   "noticeBasis": "calendar",
+   "now": "2028-08-24"
+  },
+  {
+   "id": "G-0107",
+   "renewalDate": "2027-04-19",
+   "noticeDays": 58,
+   "noticeBasis": "calendar",
+   "now": "2027-04-01"
+  },
+  {
+   "id": "G-0108",
+   "renewalDate": "2027-04-02",
+   "noticeDays": 6,
+   "noticeBasis": "calendar",
+   "now": "2027-03-01"
+  },
+  {
+   "id": "G-0109",
+   "renewalDate": "2028-09-27",
+   "noticeDays": 25,
+   "noticeBasis": "business",
+   "now": "2028-07-15"
+  },
+  {
+   "id": "G-0110",
+   "renewalDate": "2027-03-04",
+   "noticeDays": 83,
+   "noticeBasis": "calendar",
+   "now": "2027-01-05"
+  },
+  {
+   "id": "G-0111",
+   "renewalDate": "2028-11-18",
+   "noticeDays": 71,
+   "noticeBasis": "calendar",
+   "now": "2028-06-02"
+  },
+  {
+   "id": "G-0112",
+   "renewalDate": "2028-04-09",
+   "noticeDays": 84,
+   "noticeBasis": "business",
+   "now": "2027-10-30"
+  },
+  {
+   "id": "G-0113",
+   "renewalDate": "2028-12-10",
+   "noticeDays": 120,
+   "noticeBasis": "calendar",
+   "now": "2028-07-16"
+  },
+  {
+   "id": "G-0114",
+   "renewalDate": "2028-05-28",
+   "noticeDays": 60,
+   "noticeBasis": "calendar",
+   "now": "2027-12-09"
+  },
+  {
+   "id": "G-0115",
+   "renewalDate": "2027-09-12",
+   "noticeDays": 38,
+   "noticeBasis": "business",
+   "now": "2027-04-17"
+  },
+  {
+   "id": "G-0116",
+   "renewalDate": "2028-12-02",
+   "noticeDays": 35,
+   "noticeBasis": "calendar",
+   "now": "2028-09-17"
+  },
+  {
+   "id": "G-0117",
+   "renewalDate": "2028-03-11",
+   "noticeDays": 88,
+   "noticeBasis": "business",
+   "now": "2027-09-05"
+  },
+  {
+   "id": "G-0118",
+   "renewalDate": "2027-12-31",
+   "noticeDays": 110,
+   "noticeBasis": "calendar",
+   "now": "2027-06-15"
+  },
+  {
+   "id": "G-0119",
+   "renewalDate": "2028-08-09",
+   "noticeDays": 115,
+   "noticeBasis": "business",
+   "now": "2028-08-04"
+  },
+  {
+   "id": "G-0120",
+   "renewalDate": "2027-01-26",
+   "noticeDays": 63,
+   "noticeBasis": "calendar",
+   "now": "2026-08-22"
+  },
+  {
+   "id": "G-0121",
+   "renewalDate": "2027-08-23",
+   "noticeDays": 11,
+   "noticeBasis": "business",
+   "now": "2027-05-16"
+  },
+  {
+   "id": "G-0122",
+   "renewalDate": "2028-09-24",
+   "noticeDays": 3,
+   "noticeBasis": "business",
+   "now": "2028-06-18"
+  },
+  {
+   "id": "G-0123",
+   "renewalDate": "2027-02-21",
+   "noticeDays": 10,
+   "noticeBasis": "calendar",
+   "now": "2027-01-06"
+  },
+  {
+   "id": "G-0124",
+   "renewalDate": "2028-02-16",
+   "noticeDays": 88,
+   "noticeBasis": "calendar",
+   "now": "2027-09-16"
+  },
+  {
+   "id": "G-0125",
+   "renewalDate": "2027-11-14",
+   "noticeDays": 94,
+   "noticeBasis": "business",
+   "now": "2027-08-02"
+  },
+  {
+   "id": "G-0126",
+   "renewalDate": "2027-01-10",
+   "noticeDays": 74,
+   "noticeBasis": "business",
+   "now": "2026-11-03"
+  },
+  {
+   "id": "G-0127",
+   "renewalDate": "2027-04-13",
+   "noticeDays": 29,
+   "noticeBasis": "business",
+   "now": "2027-02-06"
+  },
+  {
+   "id": "G-0128",
+   "renewalDate": "2028-02-17",
+   "noticeDays": 42,
+   "noticeBasis": "calendar",
+   "now": "2027-10-01"
+  },
+  {
+   "id": "G-0129",
+   "renewalDate": "2027-01-09",
+   "noticeDays": 22,
+   "noticeBasis": "calendar",
+   "now": "2026-09-30"
+  },
+  {
+   "id": "G-0130",
+   "renewalDate": "2027-11-19",
+   "noticeDays": 37,
+   "noticeBasis": "calendar",
+   "now": "2027-09-18"
+  },
+  {
+   "id": "G-0131",
+   "renewalDate": "2028-01-17",
+   "noticeDays": 117,
+   "noticeBasis": "business",
+   "now": "2027-10-06"
+  },
+  {
+   "id": "G-0132",
+   "renewalDate": "2028-06-19",
+   "noticeDays": 29,
+   "noticeBasis": "business",
+   "now": "2028-03-31"
+  },
+  {
+   "id": "G-0133",
+   "renewalDate": "2028-11-04",
+   "noticeDays": 77,
+   "noticeBasis": "calendar",
+   "now": "2028-05-14"
+  },
+  {
+   "id": "G-0134",
+   "renewalDate": "2028-08-25",
+   "noticeDays": 71,
+   "noticeBasis": "calendar",
+   "now": "2028-02-07"
+  },
+  {
+   "id": "G-0135",
+   "renewalDate": "2028-05-17",
+   "noticeDays": 68,
+   "noticeBasis": "calendar",
+   "now": "2028-01-29"
+  },
+  {
+   "id": "G-0136",
+   "renewalDate": "2028-06-03",
+   "noticeDays": 70,
+   "noticeBasis": "business",
+   "now": "2028-01-30"
+  },
+  {
+   "id": "G-0137",
+   "renewalDate": "2028-12-19",
+   "noticeDays": 7,
+   "noticeBasis": "business",
+   "now": "2028-10-30"
+  },
+  {
+   "id": "G-0138",
+   "renewalDate": "2028-11-06",
+   "noticeDays": 44,
+   "noticeBasis": "calendar",
+   "now": "2028-11-08"
+  },
+  {
+   "id": "G-0139",
+   "renewalDate": "2027-04-12",
+   "noticeDays": 46,
+   "noticeBasis": "calendar",
+   "now": "2026-10-08"
+  },
+  {
+   "id": "G-0140",
+   "renewalDate": "2028-06-02",
+   "noticeDays": 83,
+   "noticeBasis": "calendar",
+   "now": "2028-04-01"
+  },
+  {
+   "id": "G-0141",
+   "renewalDate": "2027-05-07",
+   "noticeDays": 78,
+   "noticeBasis": "business",
+   "now": "2026-11-01"
+  },
+  {
+   "id": "G-0142",
+   "renewalDate": "2027-06-26",
+   "noticeDays": 90,
+   "noticeBasis": "calendar",
+   "now": "2027-01-10"
+  },
+  {
+   "id": "G-0143",
+   "renewalDate": "2027-11-07",
+   "noticeDays": 45,
+   "noticeBasis": "business",
+   "now": "2027-04-24"
+  },
+  {
+   "id": "G-0144",
+   "renewalDate": "2028-04-03",
+   "noticeDays": 94,
+   "noticeBasis": "calendar",
+   "now": "2027-10-14"
+  },
+  {
+   "id": "G-0145",
+   "renewalDate": "2027-01-29",
+   "noticeDays": 31,
+   "noticeBasis": "business",
+   "now": "2026-10-07"
+  },
+  {
+   "id": "G-0146",
+   "renewalDate": "2027-04-11",
+   "noticeDays": 56,
+   "noticeBasis": "business",
+   "now": "2027-02-24"
+  },
+  {
+   "id": "G-0147",
+   "renewalDate": "2027-10-10",
+   "noticeDays": 30,
+   "noticeBasis": "business",
+   "now": "2027-04-02"
+  },
+  {
+   "id": "G-0148",
+   "renewalDate": "2027-01-29",
+   "noticeDays": 12,
+   "noticeBasis": "business",
+   "now": "2026-10-29"
+  },
+  {
+   "id": "G-0149",
+   "renewalDate": "2028-10-05",
+   "noticeDays": 107,
+   "noticeBasis": "business",
+   "now": "2028-04-28"
+  },
+  {
+   "id": "G-0150",
+   "renewalDate": "2027-06-20",
+   "noticeDays": 12,
+   "noticeBasis": "calendar",
+   "now": "2027-06-19"
+  },
+  {
+   "id": "G-0151",
+   "renewalDate": "2027-01-26",
+   "noticeDays": 111,
+   "noticeBasis": "calendar",
+   "now": "2026-09-25"
+  },
+  {
+   "id": "G-0152",
+   "renewalDate": "2027-10-24",
+   "noticeDays": 102,
+   "noticeBasis": "business",
+   "now": "2027-07-06"
+  },
+  {
+   "id": "G-0153",
+   "renewalDate": "2028-08-25",
+   "noticeDays": 25,
+   "noticeBasis": "calendar",
+   "now": "2028-04-06"
+  },
+  {
+   "id": "G-0154",
+   "renewalDate": "2027-10-23",
+   "noticeDays": 34,
+   "noticeBasis": "calendar",
+   "now": "2027-05-07"
+  },
+  {
+   "id": "G-0155",
+   "renewalDate": "2027-08-28",
+   "noticeDays": 52,
+   "noticeBasis": "business",
+   "now": "2027-04-25"
+  },
+  {
+   "id": "G-0156",
+   "renewalDate": "2027-01-26",
+   "noticeDays": 54,
+   "noticeBasis": "business",
+   "now": "2026-12-17"
+  },
+  {
+   "id": "G-0157",
+   "renewalDate": "2028-05-10",
+   "noticeDays": 59,
+   "noticeBasis": "business",
+   "now": "2028-05-15"
+  },
+  {
+   "id": "G-0158",
+   "renewalDate": "2027-12-23",
+   "noticeDays": 91,
+   "noticeBasis": "business",
+   "now": "2027-10-13"
+  },
+  {
+   "id": "G-0159",
+   "renewalDate": "2028-05-09",
+   "noticeDays": 47,
+   "noticeBasis": "business",
+   "now": "2027-11-21"
+  },
+  {
+   "id": "G-0160",
+   "renewalDate": "2027-02-23",
+   "noticeDays": 100,
+   "noticeBasis": "business",
+   "now": "2026-11-19"
+  },
+  {
+   "id": "G-0161",
+   "renewalDate": "2027-11-26",
+   "noticeDays": 107,
+   "noticeBasis": "calendar",
+   "now": "2027-11-25"
+  },
+  {
+   "id": "G-0162",
+   "renewalDate": "2028-11-09",
+   "noticeDays": 79,
+   "noticeBasis": "calendar",
+   "now": "2028-08-05"
+  },
+  {
+   "id": "G-0163",
+   "renewalDate": "2027-02-04",
+   "noticeDays": 6,
+   "noticeBasis": "calendar",
+   "now": "2026-08-07"
+  },
+  {
+   "id": "G-0164",
+   "renewalDate": "2027-06-27",
+   "noticeDays": 9,
+   "noticeBasis": "calendar",
+   "now": "2027-04-20"
+  },
+  {
+   "id": "G-0165",
+   "renewalDate": "2028-10-16",
+   "noticeDays": 65,
+   "noticeBasis": "calendar",
+   "now": "2028-10-08"
+  },
+  {
+   "id": "G-0166",
+   "renewalDate": "2027-05-06",
+   "noticeDays": 93,
+   "noticeBasis": "business",
+   "now": "2026-11-18"
+  },
+  {
+   "id": "G-0167",
+   "renewalDate": "2027-05-23",
+   "noticeDays": 35,
+   "noticeBasis": "business",
+   "now": "2027-05-20"
+  },
+  {
+   "id": "G-0168",
+   "renewalDate": "2028-10-11",
+   "noticeDays": 25,
+   "noticeBasis": "business",
+   "now": "2028-04-11"
+  },
+  {
+   "id": "G-0169",
+   "renewalDate": "2027-08-05",
+   "noticeDays": 83,
+   "noticeBasis": "business",
+   "now": "2027-03-14"
+  },
+  {
+   "id": "G-0170",
+   "renewalDate": "2028-08-23",
+   "noticeDays": 108,
+   "noticeBasis": "business",
+   "now": "2028-07-06"
+  },
+  {
+   "id": "G-0171",
+   "renewalDate": "2027-05-20",
+   "noticeDays": 11,
+   "noticeBasis": "calendar",
+   "now": "2026-11-30"
+  },
+  {
+   "id": "G-0172",
+   "renewalDate": "2028-05-14",
+   "noticeDays": 51,
+   "noticeBasis": "business",
+   "now": "2028-02-28"
+  },
+  {
+   "id": "G-0173",
+   "renewalDate": "2027-02-05",
+   "noticeDays": 76,
+   "noticeBasis": "calendar",
+   "now": "2026-09-05"
+  },
+  {
+   "id": "G-0174",
+   "renewalDate": "2028-08-18",
+   "noticeDays": 81,
+   "noticeBasis": "business",
+   "now": "2028-03-02"
+  },
+  {
+   "id": "G-0175",
+   "renewalDate": "2028-05-02",
+   "noticeDays": 100,
+   "noticeBasis": "calendar",
+   "now": "2028-03-27"
+  },
+  {
+   "id": "G-0176",
+   "renewalDate": "2027-09-08",
+   "noticeDays": 20,
+   "noticeBasis": "calendar",
+   "now": "2027-07-12"
+  },
+  {
+   "id": "G-0177",
+   "renewalDate": "2027-04-06",
+   "noticeDays": 30,
+   "noticeBasis": "business",
+   "now": "2026-10-13"
+  },
+  {
+   "id": "G-0178",
+   "renewalDate": "2028-09-12",
+   "noticeDays": 32,
+   "noticeBasis": "business",
+   "now": "2028-08-31"
+  },
+  {
+   "id": "G-0179",
+   "renewalDate": "2027-08-30",
+   "noticeDays": 116,
+   "noticeBasis": "business",
+   "now": "2027-06-07"
+  },
+  {
+   "id": "G-0180",
+   "renewalDate": "2027-11-27",
+   "noticeDays": 65,
+   "noticeBasis": "calendar",
+   "now": "2027-11-20"
+  },
+  {
+   "id": "G-0181",
+   "renewalDate": "2027-07-08",
+   "noticeDays": 58,
+   "noticeBasis": "calendar",
+   "now": "2027-06-03"
+  },
+  {
+   "id": "G-0182",
+   "renewalDate": "2027-05-15",
+   "noticeDays": 110,
+   "noticeBasis": "calendar",
+   "now": "2027-05-09"
+  },
+  {
+   "id": "G-0183",
+   "renewalDate": "2027-08-07",
+   "noticeDays": 71,
+   "noticeBasis": "business",
+   "now": "2027-05-08"
+  },
+  {
+   "id": "G-0184",
+   "renewalDate": "2027-11-04",
+   "noticeDays": 70,
+   "noticeBasis": "business",
+   "now": "2027-07-21"
+  },
+  {
+   "id": "G-0185",
+   "renewalDate": "2027-11-19",
+   "noticeDays": 45,
+   "noticeBasis": "business",
+   "now": "2027-09-18"
+  },
+  {
+   "id": "G-0186",
+   "renewalDate": "2028-04-06",
+   "noticeDays": 54,
+   "noticeBasis": "business",
+   "now": "2028-02-26"
+  },
+  {
+   "id": "G-0187",
+   "renewalDate": "2028-03-07",
+   "noticeDays": 1,
+   "noticeBasis": "business",
+   "now": "2027-11-25"
+  },
+  {
+   "id": "G-0188",
+   "renewalDate": "2027-02-24",
+   "noticeDays": 7,
+   "noticeBasis": "calendar",
+   "now": "2026-08-17"
+  },
+  {
+   "id": "G-0189",
+   "renewalDate": "2028-10-07",
+   "noticeDays": 92,
+   "noticeBasis": "business",
+   "now": "2028-04-15"
+  },
+  {
+   "id": "G-0190",
+   "renewalDate": "2028-07-24",
+   "noticeDays": 2,
+   "noticeBasis": "calendar",
+   "now": "2028-07-26"
+  },
+  {
+   "id": "G-0191",
+   "renewalDate": "2028-11-20",
+   "noticeDays": 50,
+   "noticeBasis": "calendar",
+   "now": "2028-08-04"
+  },
+  {
+   "id": "G-0192",
+   "renewalDate": "2028-08-02",
+   "noticeDays": 88,
+   "noticeBasis": "business",
+   "now": "2028-03-14"
+  },
+  {
+   "id": "G-0193",
+   "renewalDate": "2028-04-03",
+   "noticeDays": 70,
+   "noticeBasis": "business",
+   "now": "2028-02-01"
+  },
+  {
+   "id": "G-0194",
+   "renewalDate": "2027-05-21",
+   "noticeDays": 71,
+   "noticeBasis": "business",
+   "now": "2027-05-17"
+  },
+  {
+   "id": "G-0195",
+   "renewalDate": "2027-08-14",
+   "noticeDays": 9,
+   "noticeBasis": "business",
+   "now": "2027-02-23"
+  },
+  {
+   "id": "G-0196",
+   "renewalDate": "2027-01-16",
+   "noticeDays": 14,
+   "noticeBasis": "calendar",
+   "now": "2027-01-04"
+  },
+  {
+   "id": "G-0197",
+   "renewalDate": "2028-08-21",
+   "noticeDays": 94,
+   "noticeBasis": "calendar",
+   "now": "2028-05-08"
+  },
+  {
+   "id": "G-0198",
+   "renewalDate": "2028-01-12",
+   "noticeDays": 33,
+   "noticeBasis": "calendar",
+   "now": "2027-09-05"
+  },
+  {
+   "id": "G-0199",
+   "renewalDate": "2028-06-21",
+   "noticeDays": 56,
+   "noticeBasis": "business",
+   "now": "2028-05-14"
+  },
+  {
+   "id": "G-0200",
+   "renewalDate": "2028-07-23",
+   "noticeDays": 88,
+   "noticeBasis": "business",
+   "now": "2028-04-26"
+  },
+  {
+   "id": "G-0201",
+   "renewalDate": "2028-07-06",
+   "noticeDays": 43,
+   "noticeBasis": "business",
+   "now": "2028-04-14"
+  },
+  {
+   "id": "G-0202",
+   "renewalDate": "2027-03-02",
+   "noticeDays": 69,
+   "noticeBasis": "business",
+   "now": "2026-10-14"
+  },
+  {
+   "id": "G-0203",
+   "renewalDate": "2027-04-18",
+   "noticeDays": 51,
+   "noticeBasis": "calendar",
+   "now": "2027-03-30"
+  },
+  {
+   "id": "G-0204",
+   "renewalDate": "2027-08-30",
+   "noticeDays": 69,
+   "noticeBasis": "calendar",
+   "now": "2027-07-12"
+  },
+  {
+   "id": "G-0205",
+   "renewalDate": "2028-04-28",
+   "noticeDays": 31,
+   "noticeBasis": "calendar",
+   "now": "2028-03-03"
+  },
+  {
+   "id": "G-0206",
+   "renewalDate": "2028-08-07",
+   "noticeDays": 120,
+   "noticeBasis": "business",
+   "now": "2028-03-16"
+  },
+  {
+   "id": "G-0207",
+   "renewalDate": "2027-03-27",
+   "noticeDays": 119,
+   "noticeBasis": "business",
+   "now": "2026-10-20"
+  },
+  {
+   "id": "G-0208",
+   "renewalDate": "2028-08-21",
+   "noticeDays": 75,
+   "noticeBasis": "calendar",
+   "now": "2028-06-15"
+  },
+  {
+   "id": "G-0209",
+   "renewalDate": "2028-10-14",
+   "noticeDays": 59,
+   "noticeBasis": "business",
+   "now": "2028-07-11"
+  },
+  {
+   "id": "G-0210",
+   "renewalDate": "2027-06-28",
+   "noticeDays": 19,
+   "noticeBasis": "business",
+   "now": "2027-02-27"
+  },
+  {
+   "id": "G-0211",
+   "renewalDate": "2028-11-03",
+   "noticeDays": 23,
+   "noticeBasis": "business",
+   "now": "2028-08-06"
+  },
+  {
+   "id": "G-0212",
+   "renewalDate": "2027-12-04",
+   "noticeDays": 63,
+   "noticeBasis": "calendar",
+   "now": "2027-06-08"
+  },
+  {
+   "id": "G-0213",
+   "renewalDate": "2027-10-09",
+   "noticeDays": 8,
+   "noticeBasis": "business",
+   "now": "2027-06-05"
+  },
+  {
+   "id": "G-0214",
+   "renewalDate": "2028-05-02",
+   "noticeDays": 1,
+   "noticeBasis": "calendar",
+   "now": "2027-12-23"
+  },
+  {
+   "id": "G-0215",
+   "renewalDate": "2027-01-27",
+   "noticeDays": 111,
+   "noticeBasis": "calendar",
+   "now": "2026-09-24"
+  },
+  {
+   "id": "G-0216",
+   "renewalDate": "2028-01-02",
+   "noticeDays": 59,
+   "noticeBasis": "business",
+   "now": "2027-12-23"
+  },
+  {
+   "id": "G-0217",
+   "renewalDate": "2027-01-15",
+   "noticeDays": 69,
+   "noticeBasis": "calendar",
+   "now": "2026-09-25"
+  },
+  {
+   "id": "G-0218",
+   "renewalDate": "2027-04-28",
+   "noticeDays": 89,
+   "noticeBasis": "business",
+   "now": "2026-12-03"
+  },
+  {
+   "id": "G-0219",
+   "renewalDate": "2027-04-21",
+   "noticeDays": 61,
+   "noticeBasis": "business",
+   "now": "2026-10-16"
+  },
+  {
+   "id": "G-0220",
+   "renewalDate": "2027-07-18",
+   "noticeDays": 49,
+   "noticeBasis": "calendar",
+   "now": "2027-04-21"
+  },
+  {
+   "id": "G-0221",
+   "renewalDate": "2028-05-20",
+   "noticeDays": 93,
+   "noticeBasis": "business",
+   "now": "2027-12-08"
+  },
+  {
+   "id": "G-0222",
+   "renewalDate": "2028-02-10",
+   "noticeDays": 87,
+   "noticeBasis": "calendar",
+   "now": "2028-01-20"
+  },
+  {
+   "id": "G-0223",
+   "renewalDate": "2027-10-05",
+   "noticeDays": 83,
+   "noticeBasis": "business",
+   "now": "2027-04-12"
+  },
+  {
+   "id": "G-0224",
+   "renewalDate": "2028-09-16",
+   "noticeDays": 36,
+   "noticeBasis": "business",
+   "now": "2028-09-21"
+  },
+  {
+   "id": "G-0225",
+   "renewalDate": "2028-04-25",
+   "noticeDays": 59,
+   "noticeBasis": "calendar",
+   "now": "2028-03-04"
+  },
+  {
+   "id": "G-0226",
+   "renewalDate": "2028-05-08",
+   "noticeDays": 37,
+   "noticeBasis": "calendar",
+   "now": "2028-01-13"
+  },
+  {
+   "id": "G-0227",
+   "renewalDate": "2027-11-24",
+   "noticeDays": 117,
+   "noticeBasis": "business",
+   "now": "2027-11-18"
+  },
+  {
+   "id": "G-0228",
+   "renewalDate": "2027-03-16",
+   "noticeDays": 1,
+   "noticeBasis": "business",
+   "now": "2026-12-18"
+  },
+  {
+   "id": "G-0229",
+   "renewalDate": "2027-11-19",
+   "noticeDays": 77,
+   "noticeBasis": "business",
+   "now": "2027-07-08"
+  },
+  {
+   "id": "G-0230",
+   "renewalDate": "2028-07-07",
+   "noticeDays": 22,
+   "noticeBasis": "calendar",
+   "now": "2028-05-15"
+  },
+  {
+   "id": "G-0231",
+   "renewalDate": "2027-11-10",
+   "noticeDays": 101,
+   "noticeBasis": "calendar",
+   "now": "2027-06-14"
+  },
+  {
+   "id": "G-0232",
+   "renewalDate": "2027-09-27",
+   "noticeDays": 64,
+   "noticeBasis": "calendar",
+   "now": "2027-06-24"
+  },
+  {
+   "id": "G-0233",
+   "renewalDate": "2028-02-26",
+   "noticeDays": 74,
+   "noticeBasis": "business",
+   "now": "2027-09-13"
+  },
+  {
+   "id": "G-0234",
+   "renewalDate": "2028-06-20",
+   "noticeDays": 105,
+   "noticeBasis": "business",
+   "now": "2027-12-21"
+  },
+  {
+   "id": "G-0235",
+   "renewalDate": "2028-12-02",
+   "noticeDays": 106,
+   "noticeBasis": "calendar",
+   "now": "2028-08-08"
+  },
+  {
+   "id": "G-0236",
+   "renewalDate": "2027-08-31",
+   "noticeDays": 120,
+   "noticeBasis": "business",
+   "now": "2027-02-28"
+  },
+  {
+   "id": "G-0237",
+   "renewalDate": "2027-11-22",
+   "noticeDays": 24,
+   "noticeBasis": "business",
+   "now": "2027-09-29"
+  },
+  {
+   "id": "G-0238",
+   "renewalDate": "2027-09-08",
+   "noticeDays": 70,
+   "noticeBasis": "calendar",
+   "now": "2027-06-15"
+  },
+  {
+   "id": "G-0239",
+   "renewalDate": "2027-04-25",
+   "noticeDays": 31,
+   "noticeBasis": "business",
+   "now": "2027-02-01"
+  },
+  {
+   "id": "G-0240",
+   "renewalDate": "2027-05-29",
+   "noticeDays": 17,
+   "noticeBasis": "calendar",
+   "now": "2026-11-19"
+  },
+  {
+   "id": "G-0241",
+   "renewalDate": "2028-08-02",
+   "noticeDays": 54,
+   "noticeBasis": "calendar",
+   "now": "2028-04-06"
+  },
+  {
+   "id": "G-0242",
+   "renewalDate": "2028-07-18",
+   "noticeDays": 86,
+   "noticeBasis": "business",
+   "now": "2028-07-12"
+  },
+  {
+   "id": "G-0243",
+   "renewalDate": "2028-11-21",
+   "noticeDays": 80,
+   "noticeBasis": "calendar",
+   "now": "2028-08-31"
+  },
+  {
+   "id": "G-0244",
+   "renewalDate": "2027-03-25",
+   "noticeDays": 100,
+   "noticeBasis": "calendar",
+   "now": "2026-09-12"
+  },
+  {
+   "id": "G-0245",
+   "renewalDate": "2027-06-25",
+   "noticeDays": 22,
+   "noticeBasis": "business",
+   "now": "2027-03-09"
+  },
+  {
+   "id": "G-0246",
+   "renewalDate": "2027-06-25",
+   "noticeDays": 57,
+   "noticeBasis": "calendar",
+   "now": "2027-01-24"
+  },
+  {
+   "id": "G-0247",
+   "renewalDate": "2027-06-06",
+   "noticeDays": 95,
+   "noticeBasis": "business",
+   "now": "2027-05-12"
+  },
+  {
+   "id": "G-0248",
+   "renewalDate": "2028-06-18",
+   "noticeDays": 50,
+   "noticeBasis": "calendar",
+   "now": "2028-02-17"
+  },
+  {
+   "id": "G-0249",
+   "renewalDate": "2028-08-05",
+   "noticeDays": 89,
+   "noticeBasis": "business",
+   "now": "2028-06-18"
+  },
+  {
+   "id": "G-0250",
+   "renewalDate": "2028-04-05",
+   "noticeDays": 90,
+   "noticeBasis": "business",
+   "now": "2027-12-07"
+  },
+  {
+   "id": "G-0251",
+   "renewalDate": "2028-09-08",
+   "noticeDays": 33,
+   "noticeBasis": "business",
+   "now": "2028-03-11"
+  },
+  {
+   "id": "G-0252",
+   "renewalDate": "2028-04-25",
+   "noticeDays": 6,
+   "noticeBasis": "calendar",
+   "now": "2028-01-19"
+  },
+  {
+   "id": "G-0253",
+   "renewalDate": "2028-02-10",
+   "noticeDays": 78,
+   "noticeBasis": "calendar",
+   "now": "2027-12-08"
+  },
+  {
+   "id": "G-0254",
+   "renewalDate": "2028-03-28",
+   "noticeDays": 109,
+   "noticeBasis": "business",
+   "now": "2027-12-18"
+  },
+  {
+   "id": "G-0255",
+   "renewalDate": "2028-02-29",
+   "noticeDays": 38,
+   "noticeBasis": "calendar",
+   "now": "2027-09-21"
+  },
+  {
+   "id": "G-0256",
+   "renewalDate": "2028-01-23",
+   "noticeDays": 35,
+   "noticeBasis": "business",
+   "now": "2027-11-07"
+  },
+  {
+   "id": "G-0257",
+   "renewalDate": "2028-03-14",
+   "noticeDays": 115,
+   "noticeBasis": "business",
+   "now": "2028-02-13"
+  },
+  {
+   "id": "G-0258",
+   "renewalDate": "2028-02-08",
+   "noticeDays": 35,
+   "noticeBasis": "business",
+   "now": "2027-09-20"
+  },
+  {
+   "id": "G-0259",
+   "renewalDate": "2027-09-05",
+   "noticeDays": 63,
+   "noticeBasis": "calendar",
+   "now": "2027-05-18"
+  },
+  {
+   "id": "G-0260",
+   "renewalDate": "2027-05-18",
+   "noticeDays": 63,
+   "noticeBasis": "business",
+   "now": "2027-04-22"
+  },
+  {
+   "id": "G-0261",
+   "renewalDate": "2028-10-19",
+   "noticeDays": 67,
+   "noticeBasis": "business",
+   "now": "2028-08-23"
+  },
+  {
+   "id": "G-0262",
+   "renewalDate": "2028-02-10",
+   "noticeDays": 17,
+   "noticeBasis": "business",
+   "now": "2027-11-14"
+  },
+  {
+   "id": "G-0263",
+   "renewalDate": "2027-11-22",
+   "noticeDays": 22,
+   "noticeBasis": "calendar",
+   "now": "2027-06-01"
+  },
+  {
+   "id": "G-0264",
+   "renewalDate": "2028-04-02",
+   "noticeDays": 11,
+   "noticeBasis": "calendar",
+   "now": "2027-09-28"
+  },
+  {
+   "id": "G-0265",
+   "renewalDate": "2027-01-16",
+   "noticeDays": 13,
+   "noticeBasis": "business",
+   "now": "2026-08-16"
+  },
+  {
+   "id": "G-0266",
+   "renewalDate": "2028-04-21",
+   "noticeDays": 103,
+   "noticeBasis": "calendar",
+   "now": "2028-02-25"
+  },
+  {
+   "id": "G-0267",
+   "renewalDate": "2028-10-18",
+   "noticeDays": 79,
+   "noticeBasis": "business",
+   "now": "2028-05-18"
+  },
+  {
+   "id": "G-0268",
+   "renewalDate": "2027-12-06",
+   "noticeDays": 46,
+   "noticeBasis": "business",
+   "now": "2027-11-04"
+  },
+  {
+   "id": "G-0269",
+   "renewalDate": "2027-11-20",
+   "noticeDays": 35,
+   "noticeBasis": "calendar",
+   "now": "2027-11-19"
+  },
+  {
+   "id": "G-0270",
+   "renewalDate": "2028-04-25",
+   "noticeDays": 107,
+   "noticeBasis": "business",
+   "now": "2028-04-23"
+  },
+  {
+   "id": "G-0271",
+   "renewalDate": "2027-01-29",
+   "noticeDays": 70,
+   "noticeBasis": "business",
+   "now": "2027-01-11"
+  },
+  {
+   "id": "G-0272",
+   "renewalDate": "2028-10-29",
+   "noticeDays": 96,
+   "noticeBasis": "calendar",
+   "now": "2028-08-05"
+  },
+  {
+   "id": "G-0273",
+   "renewalDate": "2028-02-11",
+   "noticeDays": 101,
+   "noticeBasis": "calendar",
+   "now": "2028-01-05"
+  },
+  {
+   "id": "G-0274",
+   "renewalDate": "2028-04-22",
+   "noticeDays": 100,
+   "noticeBasis": "calendar",
+   "now": "2028-04-12"
+  },
+  {
+   "id": "G-0275",
+   "renewalDate": "2028-10-16",
+   "noticeDays": 71,
+   "noticeBasis": "business",
+   "now": "2028-05-31"
+  },
+  {
+   "id": "G-0276",
+   "renewalDate": "2028-05-14",
+   "noticeDays": 60,
+   "noticeBasis": "calendar",
+   "now": "2027-11-15"
+  },
+  {
+   "id": "G-0277",
+   "renewalDate": "2028-07-05",
+   "noticeDays": 119,
+   "noticeBasis": "business",
+   "now": "2028-05-29"
+  },
+  {
+   "id": "G-0278",
+   "renewalDate": "2028-05-29",
+   "noticeDays": 65,
+   "noticeBasis": "calendar",
+   "now": "2028-06-08"
+  },
+  {
+   "id": "G-0279",
+   "renewalDate": "2028-12-23",
+   "noticeDays": 31,
+   "noticeBasis": "calendar",
+   "now": "2028-09-24"
+  },
+  {
+   "id": "G-0280",
+   "renewalDate": "2028-03-21",
+   "noticeDays": 69,
+   "noticeBasis": "calendar",
+   "now": "2028-01-11"
+  },
+  {
+   "id": "G-0281",
+   "renewalDate": "2028-02-14",
+   "noticeDays": 71,
+   "noticeBasis": "business",
+   "now": "2027-12-29"
+  },
+  {
+   "id": "G-0282",
+   "renewalDate": "2027-12-06",
+   "noticeDays": 67,
+   "noticeBasis": "calendar",
+   "now": "2027-07-09"
+  },
+  {
+   "id": "G-0283",
+   "renewalDate": "2028-09-21",
+   "noticeDays": 83,
+   "noticeBasis": "calendar",
+   "now": "2028-06-21"
+  },
+  {
+   "id": "G-0284",
+   "renewalDate": "2027-01-15",
+   "noticeDays": 34,
+   "noticeBasis": "business",
+   "now": "2026-09-20"
+  },
+  {
+   "id": "G-0285",
+   "renewalDate": "2028-06-07",
+   "noticeDays": 3,
+   "noticeBasis": "business",
+   "now": "2028-02-11"
+  },
+  {
+   "id": "G-0286",
+   "renewalDate": "2027-06-05",
+   "noticeDays": 103,
+   "noticeBasis": "business",
+   "now": "2027-04-14"
+  },
+  {
+   "id": "G-0287",
+   "renewalDate": "2027-06-30",
+   "noticeDays": 106,
+   "noticeBasis": "calendar",
+   "now": "2026-12-21"
+  },
+  {
+   "id": "G-0288",
+   "renewalDate": "2028-03-05",
+   "noticeDays": 107,
+   "noticeBasis": "business",
+   "now": "2027-11-25"
+  },
+  {
+   "id": "G-0289",
+   "renewalDate": "2028-11-05",
+   "noticeDays": 71,
+   "noticeBasis": "calendar",
+   "now": "2028-06-19"
+  },
+  {
+   "id": "G-0290",
+   "renewalDate": "2028-01-17",
+   "noticeDays": 103,
+   "noticeBasis": "business",
+   "now": "2027-08-20"
+  },
+  {
+   "id": "G-0291",
+   "renewalDate": "2027-01-24",
+   "noticeDays": 92,
+   "noticeBasis": "calendar",
+   "now": "2026-09-26"
+  },
+  {
+   "id": "G-0292",
+   "renewalDate": "2028-12-03",
+   "noticeDays": 51,
+   "noticeBasis": "calendar",
+   "now": "2028-06-09"
+  },
+  {
+   "id": "G-0293",
+   "renewalDate": "2027-02-10",
+   "noticeDays": 118,
+   "noticeBasis": "calendar",
+   "now": "2026-11-12"
+  },
+  {
+   "id": "G-0294",
+   "renewalDate": "2028-12-23",
+   "noticeDays": 13,
+   "noticeBasis": "calendar",
+   "now": "2028-10-09"
+  },
+  {
+   "id": "G-0295",
+   "renewalDate": "2028-02-20",
+   "noticeDays": 47,
+   "noticeBasis": "business",
+   "now": "2027-09-24"
+  },
+  {
+   "id": "G-0296",
+   "renewalDate": "2027-01-10",
+   "noticeDays": 70,
+   "noticeBasis": "business",
+   "now": "2026-12-06"
+  },
+  {
+   "id": "G-0297",
+   "renewalDate": "2027-01-03",
+   "noticeDays": 79,
+   "noticeBasis": "business",
+   "now": "2026-08-21"
+  },
+  {
+   "id": "G-0298",
+   "renewalDate": "2027-03-09",
+   "noticeDays": 71,
+   "noticeBasis": "calendar",
+   "now": "2026-12-19"
+  },
+  {
+   "id": "G-0299",
+   "renewalDate": "2027-11-12",
+   "noticeDays": 26,
+   "noticeBasis": "business",
+   "now": "2027-05-15"
+  },
+  {
+   "id": "G-0300",
+   "renewalDate": "2028-10-31",
+   "noticeDays": 50,
+   "noticeBasis": "business",
+   "now": "2028-06-15"
+  },
+  {
+   "id": "G-0301",
+   "renewalDate": "2028-12-14",
+   "noticeDays": 114,
+   "noticeBasis": "business",
+   "now": "2028-10-11"
+  },
+  {
+   "id": "G-0302",
+   "renewalDate": "2027-08-03",
+   "noticeDays": 32,
+   "noticeBasis": "calendar",
+   "now": "2027-07-24"
+  },
+  {
+   "id": "G-0303",
+   "renewalDate": "2027-02-10",
+   "noticeDays": 52,
+   "noticeBasis": "calendar",
+   "now": "2026-12-28"
+  },
+  {
+   "id": "G-0304",
+   "renewalDate": "2028-06-02",
+   "noticeDays": 110,
+   "noticeBasis": "calendar",
+   "now": "2027-12-23"
+  },
+  {
+   "id": "G-0305",
+   "renewalDate": "2027-07-23",
+   "noticeDays": 14,
+   "noticeBasis": "calendar",
+   "now": "2027-03-09"
+  },
+  {
+   "id": "G-0306",
+   "renewalDate": "2027-11-21",
+   "noticeDays": 48,
+   "noticeBasis": "calendar",
+   "now": "2027-10-07"
+  },
+  {
+   "id": "G-0307",
+   "renewalDate": "2028-01-20",
+   "noticeDays": 1,
+   "noticeBasis": "business",
+   "now": "2027-08-16"
+  },
+  {
+   "id": "G-0308",
+   "renewalDate": "2028-03-15",
+   "noticeDays": 111,
+   "noticeBasis": "business",
+   "now": "2028-01-05"
+  },
+  {
+   "id": "G-0309",
+   "renewalDate": "2027-03-02",
+   "noticeDays": 58,
+   "noticeBasis": "calendar",
+   "now": "2027-03-03"
+  },
+  {
+   "id": "G-0310",
+   "renewalDate": "2027-02-28",
+   "noticeDays": 83,
+   "noticeBasis": "calendar",
+   "now": "2026-12-30"
+  },
+  {
+   "id": "G-0311",
+   "renewalDate": "2028-01-13",
+   "noticeDays": 12,
+   "noticeBasis": "business",
+   "now": "2027-08-25"
+  },
+  {
+   "id": "G-0312",
+   "renewalDate": "2027-01-29",
+   "noticeDays": 54,
+   "noticeBasis": "calendar",
+   "now": "2027-01-03"
+  },
+  {
+   "id": "G-0313",
+   "renewalDate": "2028-02-25",
+   "noticeDays": 46,
+   "noticeBasis": "calendar",
+   "now": "2027-11-08"
+  },
+  {
+   "id": "G-0314",
+   "renewalDate": "2028-06-24",
+   "noticeDays": 44,
+   "noticeBasis": "calendar",
+   "now": "2028-04-06"
+  },
+  {
+   "id": "G-0315",
+   "renewalDate": "2028-07-08",
+   "noticeDays": 119,
+   "noticeBasis": "calendar",
+   "now": "2028-04-19"
+  },
+  {
+   "id": "G-0316",
+   "renewalDate": "2028-09-17",
+   "noticeDays": 55,
+   "noticeBasis": "business",
+   "now": "2028-09-20"
+  },
+  {
+   "id": "G-0317",
+   "renewalDate": "2027-02-19",
+   "noticeDays": 32,
+   "noticeBasis": "calendar",
+   "now": "2027-02-09"
+  },
+  {
+   "id": "G-0318",
+   "renewalDate": "2028-02-06",
+   "noticeDays": 14,
+   "noticeBasis": "business",
+   "now": "2027-11-07"
+  },
+  {
+   "id": "G-0319",
+   "renewalDate": "2027-02-13",
+   "noticeDays": 113,
+   "noticeBasis": "business",
+   "now": "2026-08-22"
+  },
+  {
+   "id": "G-0320",
+   "renewalDate": "2027-01-10",
+   "noticeDays": 65,
+   "noticeBasis": "business",
+   "now": "2026-12-31"
+  },
+  {
+   "id": "G-0321",
+   "renewalDate": "2028-11-18",
+   "noticeDays": 68,
+   "noticeBasis": "calendar",
+   "now": "2028-05-10"
+  },
+  {
+   "id": "G-0322",
+   "renewalDate": "2027-11-24",
+   "noticeDays": 20,
+   "noticeBasis": "business",
+   "now": "2027-06-12"
+  },
+  {
+   "id": "G-0323",
+   "renewalDate": "2028-02-22",
+   "noticeDays": 43,
+   "noticeBasis": "calendar",
+   "now": "2027-12-10"
+  },
+  {
+   "id": "G-0324",
+   "renewalDate": "2027-12-08",
+   "noticeDays": 75,
+   "noticeBasis": "business",
+   "now": "2027-07-27"
+  },
+  {
+   "id": "G-0325",
+   "renewalDate": "2028-07-14",
+   "noticeDays": 85,
+   "noticeBasis": "business",
+   "now": "2028-04-12"
+  },
+  {
+   "id": "G-0326",
+   "renewalDate": "2027-09-23",
+   "noticeDays": 14,
+   "noticeBasis": "calendar",
+   "now": "2027-06-25"
+  },
+  {
+   "id": "G-0327",
+   "renewalDate": "2027-02-08",
+   "noticeDays": 41,
+   "noticeBasis": "business",
+   "now": "2026-08-27"
+  },
+  {
+   "id": "G-0328",
+   "renewalDate": "2028-02-20",
+   "noticeDays": 110,
+   "noticeBasis": "business",
+   "now": "2027-10-28"
+  },
+  {
+   "id": "G-0329",
+   "renewalDate": "2027-07-23",
+   "noticeDays": 116,
+   "noticeBasis": "calendar",
+   "now": "2027-01-07"
+  },
+  {
+   "id": "G-0330",
+   "renewalDate": "2027-02-15",
+   "noticeDays": 49,
+   "noticeBasis": "business",
+   "now": "2026-11-05"
+  },
+  {
+   "id": "G-0331",
+   "renewalDate": "2028-09-22",
+   "noticeDays": 113,
+   "noticeBasis": "calendar",
+   "now": "2028-04-26"
+  },
+  {
+   "id": "G-0332",
+   "renewalDate": "2028-07-14",
+   "noticeDays": 65,
+   "noticeBasis": "business",
+   "now": "2028-02-08"
+  },
+  {
+   "id": "G-0333",
+   "renewalDate": "2027-01-22",
+   "noticeDays": 67,
+   "noticeBasis": "business",
+   "now": "2027-01-10"
+  },
+  {
+   "id": "G-0334",
+   "renewalDate": "2028-09-06",
+   "noticeDays": 109,
+   "noticeBasis": "calendar",
+   "now": "2028-05-02"
+  },
+  {
+   "id": "G-0335",
+   "renewalDate": "2027-05-21",
+   "noticeDays": 96,
+   "noticeBasis": "calendar",
+   "now": "2026-12-25"
+  },
+  {
+   "id": "G-0336",
+   "renewalDate": "2028-06-06",
+   "noticeDays": 39,
+   "noticeBasis": "business",
+   "now": "2028-04-06"
+  },
+  {
+   "id": "G-0337",
+   "renewalDate": "2027-08-22",
+   "noticeDays": 78,
+   "noticeBasis": "calendar",
+   "now": "2027-07-08"
+  },
+  {
+   "id": "G-0338",
+   "renewalDate": "2028-09-05",
+   "noticeDays": 30,
+   "noticeBasis": "business",
+   "now": "2028-08-04"
+  },
+  {
+   "id": "G-0339",
+   "renewalDate": "2028-09-29",
+   "noticeDays": 41,
+   "noticeBasis": "business",
+   "now": "2028-05-03"
+  },
+  {
+   "id": "G-0340",
+   "renewalDate": "2028-05-22",
+   "noticeDays": 92,
+   "noticeBasis": "business",
+   "now": "2028-03-03"
+  },
+  {
+   "id": "G-0341",
+   "renewalDate": "2028-08-14",
+   "noticeDays": 66,
+   "noticeBasis": "business",
+   "now": "2028-05-05"
+  },
+  {
+   "id": "G-0342",
+   "renewalDate": "2027-04-30",
+   "noticeDays": 37,
+   "noticeBasis": "business",
+   "now": "2026-12-07"
+  },
+  {
+   "id": "G-0343",
+   "renewalDate": "2028-04-02",
+   "noticeDays": 103,
+   "noticeBasis": "calendar",
+   "now": "2027-11-25"
+  },
+  {
+   "id": "G-0344",
+   "renewalDate": "2028-08-31",
+   "noticeDays": 24,
+   "noticeBasis": "business",
+   "now": "2028-03-29"
+  },
+  {
+   "id": "G-0345",
+   "renewalDate": "2028-10-15",
+   "noticeDays": 54,
+   "noticeBasis": "business",
+   "now": "2028-04-02"
+  },
+  {
+   "id": "G-0346",
+   "renewalDate": "2028-09-28",
+   "noticeDays": 67,
+   "noticeBasis": "calendar",
+   "now": "2028-08-20"
+  },
+  {
+   "id": "G-0347",
+   "renewalDate": "2027-09-29",
+   "noticeDays": 16,
+   "noticeBasis": "business",
+   "now": "2027-06-14"
+  },
+  {
+   "id": "G-0348",
+   "renewalDate": "2028-12-22",
+   "noticeDays": 91,
+   "noticeBasis": "calendar",
+   "now": "2028-08-20"
+  },
+  {
+   "id": "G-0349",
+   "renewalDate": "2027-08-23",
+   "noticeDays": 69,
+   "noticeBasis": "calendar",
+   "now": "2027-04-07"
+  },
+  {
+   "id": "G-0350",
+   "renewalDate": "2028-01-18",
+   "noticeDays": 69,
+   "noticeBasis": "calendar",
+   "now": "2027-10-26"
+  },
+  {
+   "id": "G-0351",
+   "renewalDate": "2027-05-19",
+   "noticeDays": 86,
+   "noticeBasis": "business",
+   "now": "2027-01-21"
+  },
+  {
+   "id": "G-0352",
+   "renewalDate": "2027-02-01",
+   "noticeDays": 62,
+   "noticeBasis": "calendar",
+   "now": "2027-01-30"
+  },
+  {
+   "id": "G-0353",
+   "renewalDate": "2028-07-31",
+   "noticeDays": 109,
+   "noticeBasis": "calendar",
+   "now": "2028-02-23"
+  },
+  {
+   "id": "G-0354",
+   "renewalDate": "2027-11-15",
+   "noticeDays": 111,
+   "noticeBasis": "business",
+   "now": "2027-11-19"
+  },
+  {
+   "id": "G-0355",
+   "renewalDate": "2027-12-06",
+   "noticeDays": 16,
+   "noticeBasis": "calendar",
+   "now": "2027-11-01"
+  },
+  {
+   "id": "G-0356",
+   "renewalDate": "2028-09-27",
+   "noticeDays": 55,
+   "noticeBasis": "calendar",
+   "now": "2028-05-29"
+  },
+  {
+   "id": "G-0357",
+   "renewalDate": "2028-04-06",
+   "noticeDays": 63,
+   "noticeBasis": "calendar",
+   "now": "2028-03-21"
+  },
+  {
+   "id": "G-0358",
+   "renewalDate": "2027-11-20",
+   "noticeDays": 28,
+   "noticeBasis": "business",
+   "now": "2027-09-04"
+  },
+  {
+   "id": "G-0359",
+   "renewalDate": "2027-06-15",
+   "noticeDays": 8,
+   "noticeBasis": "business",
+   "now": "2027-01-25"
+  },
+  {
+   "id": "G-0360",
+   "renewalDate": "2028-08-23",
+   "noticeDays": 92,
+   "noticeBasis": "business",
+   "now": "2028-02-28"
+  },
+  {
+   "id": "G-0361",
+   "renewalDate": "2027-10-15",
+   "noticeDays": 5,
+   "noticeBasis": "calendar",
+   "now": "2027-04-10"
+  },
+  {
+   "id": "G-0362",
+   "renewalDate": "2028-04-18",
+   "noticeDays": 38,
+   "noticeBasis": "business",
+   "now": "2028-01-23"
+  },
+  {
+   "id": "G-0363",
+   "renewalDate": "2028-05-04",
+   "noticeDays": 5,
+   "noticeBasis": "calendar",
+   "now": "2028-04-07"
+  },
+  {
+   "id": "G-0364",
+   "renewalDate": "2027-04-09",
+   "noticeDays": 59,
+   "noticeBasis": "business",
+   "now": "2026-10-07"
+  },
+  {
+   "id": "G-0365",
+   "renewalDate": "2028-06-06",
+   "noticeDays": 114,
+   "noticeBasis": "calendar",
+   "now": "2028-06-01"
+  },
+  {
+   "id": "G-0366",
+   "renewalDate": "2028-02-04",
+   "noticeDays": 4,
+   "noticeBasis": "business",
+   "now": "2027-12-13"
+  },
+  {
+   "id": "G-0367",
+   "renewalDate": "2027-01-17",
+   "noticeDays": 86,
+   "noticeBasis": "calendar",
+   "now": "2026-07-02"
+  },
+  {
+   "id": "G-0368",
+   "renewalDate": "2027-11-16",
+   "noticeDays": 99,
+   "noticeBasis": "business",
+   "now": "2027-07-12"
+  },
+  {
+   "id": "G-0369",
+   "renewalDate": "2027-06-21",
+   "noticeDays": 59,
+   "noticeBasis": "calendar",
+   "now": "2027-03-03"
+  },
+  {
+   "id": "G-0370",
+   "renewalDate": "2027-10-14",
+   "noticeDays": 113,
+   "noticeBasis": "calendar",
+   "now": "2027-10-08"
+  },
+  {
+   "id": "G-0371",
+   "renewalDate": "2027-05-09",
+   "noticeDays": 31,
+   "noticeBasis": "business",
+   "now": "2027-02-20"
+  },
+  {
+   "id": "G-0372",
+   "renewalDate": "2027-06-21",
+   "noticeDays": 74,
+   "noticeBasis": "calendar",
+   "now": "2027-04-10"
+  },
+  {
+   "id": "G-0373",
+   "renewalDate": "2027-12-15",
+   "noticeDays": 78,
+   "noticeBasis": "calendar",
+   "now": "2027-07-31"
+  },
+  {
+   "id": "G-0374",
+   "renewalDate": "2028-06-25",
+   "noticeDays": 37,
+   "noticeBasis": "calendar",
+   "now": "2028-01-23"
+  },
+  {
+   "id": "G-0375",
+   "renewalDate": "2027-10-26",
+   "noticeDays": 67,
+   "noticeBasis": "business",
+   "now": "2027-06-20"
+  },
+  {
+   "id": "G-0376",
+   "renewalDate": "2028-11-05",
+   "noticeDays": 101,
+   "noticeBasis": "business",
+   "now": "2028-10-20"
+  },
+  {
+   "id": "G-0377",
+   "renewalDate": "2027-11-25",
+   "noticeDays": 63,
+   "noticeBasis": "calendar",
+   "now": "2027-12-02"
+  },
+  {
+   "id": "G-0378",
+   "renewalDate": "2027-01-23",
+   "noticeDays": 38,
+   "noticeBasis": "business",
+   "now": "2026-10-20"
+  },
+  {
+   "id": "G-0379",
+   "renewalDate": "2027-12-28",
+   "noticeDays": 40,
+   "noticeBasis": "business",
+   "now": "2027-10-05"
+  },
+  {
+   "id": "G-0380",
+   "renewalDate": "2028-09-25",
+   "noticeDays": 62,
+   "noticeBasis": "business",
+   "now": "2028-05-18"
+  },
+  {
+   "id": "G-0381",
+   "renewalDate": "2028-08-19",
+   "noticeDays": 37,
+   "noticeBasis": "calendar",
+   "now": "2028-02-05"
+  },
+  {
+   "id": "G-0382",
+   "renewalDate": "2027-09-07",
+   "noticeDays": 103,
+   "noticeBasis": "business",
+   "now": "2027-08-26"
+  },
+  {
+   "id": "G-0383",
+   "renewalDate": "2027-09-18",
+   "noticeDays": 10,
+   "noticeBasis": "business",
+   "now": "2027-08-26"
+  },
+  {
+   "id": "G-0384",
+   "renewalDate": "2027-04-13",
+   "noticeDays": 66,
+   "noticeBasis": "calendar",
+   "now": "2027-01-03"
+  },
+  {
+   "id": "G-0385",
+   "renewalDate": "2028-01-06",
+   "noticeDays": 85,
+   "noticeBasis": "business",
+   "now": "2027-10-31"
+  },
+  {
+   "id": "G-0386",
+   "renewalDate": "2028-07-01",
+   "noticeDays": 65,
+   "noticeBasis": "business",
+   "now": "2028-03-25"
+  },
+  {
+   "id": "G-0387",
+   "renewalDate": "2027-05-11",
+   "noticeDays": 41,
+   "noticeBasis": "business",
+   "now": "2027-03-14"
+  },
+  {
+   "id": "G-0388",
+   "renewalDate": "2027-05-16",
+   "noticeDays": 81,
+   "noticeBasis": "business",
+   "now": "2027-01-16"
+  },
+  {
+   "id": "G-0389",
+   "renewalDate": "2027-01-11",
+   "noticeDays": 72,
+   "noticeBasis": "calendar",
+   "now": "2026-07-08"
+  },
+  {
+   "id": "G-0390",
+   "renewalDate": "2027-08-07",
+   "noticeDays": 51,
+   "noticeBasis": "business",
+   "now": "2027-02-11"
+  },
+  {
+   "id": "G-0391",
+   "renewalDate": "2028-05-24",
+   "noticeDays": 16,
+   "noticeBasis": "calendar",
+   "now": "2028-01-11"
+  },
+  {
+   "id": "G-0392",
+   "renewalDate": "2028-08-16",
+   "noticeDays": 35,
+   "noticeBasis": "calendar",
+   "now": "2028-06-02"
+  },
+  {
+   "id": "G-0393",
+   "renewalDate": "2028-06-01",
+   "noticeDays": 8,
+   "noticeBasis": "business",
+   "now": "2028-03-31"
+  },
+  {
+   "id": "G-0394",
+   "renewalDate": "2027-10-14",
+   "noticeDays": 96,
+   "noticeBasis": "business",
+   "now": "2027-05-28"
+  },
+  {
+   "id": "G-0395",
+   "renewalDate": "2028-08-13",
+   "noticeDays": 58,
+   "noticeBasis": "business",
+   "now": "2028-02-03"
+  },
+  {
+   "id": "G-0396",
+   "renewalDate": "2027-05-04",
+   "noticeDays": 39,
+   "noticeBasis": "calendar",
+   "now": "2027-04-02"
+  },
+  {
+   "id": "G-0397",
+   "renewalDate": "2027-04-30",
+   "noticeDays": 76,
+   "noticeBasis": "calendar",
+   "now": "2027-04-23"
+  },
+  {
+   "id": "G-0398",
+   "renewalDate": "2027-08-14",
+   "noticeDays": 18,
+   "noticeBasis": "business",
+   "now": "2027-07-10"
+  },
+  {
+   "id": "G-0399",
+   "renewalDate": "2028-06-23",
+   "noticeDays": 119,
+   "noticeBasis": "calendar",
+   "now": "2028-02-12"
+  },
+  {
+   "id": "G-0400",
+   "renewalDate": "2027-04-06",
+   "noticeDays": 50,
+   "noticeBasis": "business",
+   "now": "2027-02-04"
+  },
+  {
+   "id": "G-0401",
+   "renewalDate": "2028-07-14",
+   "noticeDays": 85,
+   "noticeBasis": "calendar",
+   "now": "2028-04-28"
+  },
+  {
+   "id": "G-0402",
+   "renewalDate": "2028-12-11",
+   "noticeDays": 105,
+   "noticeBasis": "calendar",
+   "now": "2028-09-28"
+  },
+  {
+   "id": "G-0403",
+   "renewalDate": "2028-03-03",
+   "noticeDays": 6,
+   "noticeBasis": "business",
+   "now": "2027-10-16"
+  },
+  {
+   "id": "G-0404",
+   "renewalDate": "2027-10-29",
+   "noticeDays": 18,
+   "noticeBasis": "calendar",
+   "now": "2027-06-27"
+  },
+  {
+   "id": "G-0405",
+   "renewalDate": "2027-06-24",
+   "noticeDays": 18,
+   "noticeBasis": "business",
+   "now": "2027-05-18"
+  },
+  {
+   "id": "G-0406",
+   "renewalDate": "2027-08-21",
+   "noticeDays": 66,
+   "noticeBasis": "calendar",
+   "now": "2027-02-19"
+  },
+  {
+   "id": "G-0407",
+   "renewalDate": "2028-07-23",
+   "noticeDays": 86,
+   "noticeBasis": "business",
+   "now": "2028-06-19"
+  },
+  {
+   "id": "G-0408",
+   "renewalDate": "2028-10-25",
+   "noticeDays": 83,
+   "noticeBasis": "business",
+   "now": "2028-08-01"
+  },
+  {
+   "id": "G-0409",
+   "renewalDate": "2027-11-10",
+   "noticeDays": 111,
+   "noticeBasis": "calendar",
+   "now": "2027-09-15"
+  },
+  {
+   "id": "G-0410",
+   "renewalDate": "2027-02-20",
+   "noticeDays": 99,
+   "noticeBasis": "calendar",
+   "now": "2027-02-02"
+  },
+  {
+   "id": "G-0411",
+   "renewalDate": "2028-11-24",
+   "noticeDays": 85,
+   "noticeBasis": "business",
+   "now": "2028-10-07"
+  },
+  {
+   "id": "G-0412",
+   "renewalDate": "2028-03-29",
+   "noticeDays": 62,
+   "noticeBasis": "calendar",
+   "now": "2028-02-10"
+  },
+  {
+   "id": "G-0413",
+   "renewalDate": "2027-05-03",
+   "noticeDays": 60,
+   "noticeBasis": "business",
+   "now": "2027-03-02"
+  },
+  {
+   "id": "G-0414",
+   "renewalDate": "2027-05-14",
+   "noticeDays": 37,
+   "noticeBasis": "calendar",
+   "now": "2026-11-13"
+  },
+  {
+   "id": "G-0415",
+   "renewalDate": "2028-11-08",
+   "noticeDays": 71,
+   "noticeBasis": "calendar",
+   "now": "2028-10-03"
+  },
+  {
+   "id": "G-0416",
+   "renewalDate": "2027-12-27",
+   "noticeDays": 66,
+   "noticeBasis": "calendar",
+   "now": "2027-11-28"
+  },
+  {
+   "id": "G-0417",
+   "renewalDate": "2027-10-22",
+   "noticeDays": 25,
+   "noticeBasis": "business",
+   "now": "2027-07-26"
+  },
+  {
+   "id": "G-0418",
+   "renewalDate": "2028-05-03",
+   "noticeDays": 20,
+   "noticeBasis": "business",
+   "now": "2028-04-26"
+  },
+  {
+   "id": "G-0419",
+   "renewalDate": "2027-06-02",
+   "noticeDays": 4,
+   "noticeBasis": "calendar",
+   "now": "2027-02-02"
+  },
+  {
+   "id": "G-0420",
+   "renewalDate": "2028-06-16",
+   "noticeDays": 61,
+   "noticeBasis": "business",
+   "now": "2028-02-14"
+  },
+  {
+   "id": "G-0421",
+   "renewalDate": "2028-02-03",
+   "noticeDays": 96,
+   "noticeBasis": "business",
+   "now": "2027-10-20"
+  },
+  {
+   "id": "G-0422",
+   "renewalDate": "2028-12-12",
+   "noticeDays": 50,
+   "noticeBasis": "business",
+   "now": "2028-08-29"
+  },
+  {
+   "id": "G-0423",
+   "renewalDate": "2028-01-04",
+   "noticeDays": 20,
+   "noticeBasis": "calendar",
+   "now": "2027-07-07"
+  },
+  {
+   "id": "G-0424",
+   "renewalDate": "2027-07-01",
+   "noticeDays": 64,
+   "noticeBasis": "calendar",
+   "now": "2027-02-24"
+  },
+  {
+   "id": "G-0425",
+   "renewalDate": "2027-03-12",
+   "noticeDays": 110,
+   "noticeBasis": "calendar",
+   "now": "2027-01-09"
+  },
+  {
+   "id": "G-0426",
+   "renewalDate": "2027-11-18",
+   "noticeDays": 65,
+   "noticeBasis": "calendar",
+   "now": "2027-06-09"
+  },
+  {
+   "id": "G-0427",
+   "renewalDate": "2027-08-17",
+   "noticeDays": 80,
+   "noticeBasis": "calendar",
+   "now": "2027-01-30"
+  },
+  {
+   "id": "G-0428",
+   "renewalDate": "2028-12-05",
+   "noticeDays": 7,
+   "noticeBasis": "calendar",
+   "now": "2028-07-28"
+  },
+  {
+   "id": "G-0429",
+   "renewalDate": "2027-12-24",
+   "noticeDays": 98,
+   "noticeBasis": "calendar",
+   "now": "2027-08-05"
+  },
+  {
+   "id": "G-0430",
+   "renewalDate": "2027-09-22",
+   "noticeDays": 66,
+   "noticeBasis": "calendar",
+   "now": "2027-04-23"
+  },
+  {
+   "id": "G-0431",
+   "renewalDate": "2028-05-26",
+   "noticeDays": 30,
+   "noticeBasis": "business",
+   "now": "2028-04-14"
+  },
+  {
+   "id": "G-0432",
+   "renewalDate": "2028-02-26",
+   "noticeDays": 45,
+   "noticeBasis": "calendar",
+   "now": "2027-10-08"
+  },
+  {
+   "id": "G-0433",
+   "renewalDate": "2028-09-02",
+   "noticeDays": 114,
+   "noticeBasis": "business",
+   "now": "2028-08-13"
+  },
+  {
+   "id": "G-0434",
+   "renewalDate": "2027-05-25",
+   "noticeDays": 31,
+   "noticeBasis": "business",
+   "now": "2027-05-07"
+  },
+  {
+   "id": "G-0435",
+   "renewalDate": "2028-10-11",
+   "noticeDays": 2,
+   "noticeBasis": "business",
+   "now": "2028-04-03"
+  },
+  {
+   "id": "G-0436",
+   "renewalDate": "2028-06-16",
+   "noticeDays": 62,
+   "noticeBasis": "business",
+   "now": "2027-12-30"
+  },
+  {
+   "id": "G-0437",
+   "renewalDate": "2028-05-04",
+   "noticeDays": 89,
+   "noticeBasis": "business",
+   "now": "2028-02-25"
+  },
+  {
+   "id": "G-0438",
+   "renewalDate": "2027-11-18",
+   "noticeDays": 4,
+   "noticeBasis": "calendar",
+   "now": "2027-07-17"
+  },
+  {
+   "id": "G-0439",
+   "renewalDate": "2028-06-22",
+   "noticeDays": 102,
+   "noticeBasis": "business",
+   "now": "2028-06-12"
+  },
+  {
+   "id": "G-0440",
+   "renewalDate": "2028-09-07",
+   "noticeDays": 25,
+   "noticeBasis": "calendar",
+   "now": "2028-07-03"
+  },
+  {
+   "id": "G-0441",
+   "renewalDate": "2027-04-27",
+   "noticeDays": 72,
+   "noticeBasis": "calendar",
+   "now": "2026-11-13"
+  },
+  {
+   "id": "G-0442",
+   "renewalDate": "2028-06-17",
+   "noticeDays": 60,
+   "noticeBasis": "calendar",
+   "now": "2028-02-28"
+  },
+  {
+   "id": "G-0443",
+   "renewalDate": "2027-08-31",
+   "noticeDays": 73,
+   "noticeBasis": "calendar",
+   "now": "2027-09-05"
+  },
+  {
+   "id": "G-0444",
+   "renewalDate": "2028-07-11",
+   "noticeDays": 23,
+   "noticeBasis": "calendar",
+   "now": "2028-03-27"
+  },
+  {
+   "id": "G-0445",
+   "renewalDate": "2028-08-09",
+   "noticeDays": 68,
+   "noticeBasis": "business",
+   "now": "2028-02-20"
+  },
+  {
+   "id": "G-0446",
+   "renewalDate": "2027-07-21",
+   "noticeDays": 22,
+   "noticeBasis": "business",
+   "now": "2027-03-30"
+  },
+  {
+   "id": "G-0447",
+   "renewalDate": "2027-08-19",
+   "noticeDays": 92,
+   "noticeBasis": "business",
+   "now": "2027-03-26"
+  },
+  {
+   "id": "G-0448",
+   "renewalDate": "2027-08-31",
+   "noticeDays": 100,
+   "noticeBasis": "calendar",
+   "now": "2027-06-12"
+  },
+  {
+   "id": "G-0449",
+   "renewalDate": "2028-05-24",
+   "noticeDays": 66,
+   "noticeBasis": "calendar",
+   "now": "2028-03-09"
+  },
+  {
+   "id": "G-0450",
+   "renewalDate": "2028-05-07",
+   "noticeDays": 112,
+   "noticeBasis": "business",
+   "now": "2028-01-02"
+  },
+  {
+   "id": "G-0451",
+   "renewalDate": "2027-04-03",
+   "noticeDays": 85,
+   "noticeBasis": "business",
+   "now": "2027-04-11"
+  },
+  {
+   "id": "G-0452",
+   "renewalDate": "2028-11-20",
+   "noticeDays": 44,
+   "noticeBasis": "business",
+   "now": "2028-11-26"
+  },
+  {
+   "id": "G-0453",
+   "renewalDate": "2027-04-15",
+   "noticeDays": 52,
+   "noticeBasis": "business",
+   "now": "2027-01-26"
+  },
+  {
+   "id": "G-0454",
+   "renewalDate": "2028-01-25",
+   "noticeDays": 23,
+   "noticeBasis": "business",
+   "now": "2027-10-26"
+  },
+  {
+   "id": "G-0455",
+   "renewalDate": "2027-04-19",
+   "noticeDays": 120,
+   "noticeBasis": "calendar",
+   "now": "2026-10-16"
+  },
+  {
+   "id": "G-0456",
+   "renewalDate": "2027-05-30",
+   "noticeDays": 2,
+   "noticeBasis": "calendar",
+   "now": "2027-03-25"
+  },
+  {
+   "id": "G-0457",
+   "renewalDate": "2028-09-15",
+   "noticeDays": 111,
+   "noticeBasis": "calendar",
+   "now": "2028-06-24"
+  },
+  {
+   "id": "G-0458",
+   "renewalDate": "2028-06-28",
+   "noticeDays": 94,
+   "noticeBasis": "calendar",
+   "now": "2028-02-23"
+  },
+  {
+   "id": "G-0459",
+   "renewalDate": "2027-09-29",
+   "noticeDays": 4,
+   "noticeBasis": "calendar",
+   "now": "2027-10-04"
+  },
+  {
+   "id": "G-0460",
+   "renewalDate": "2028-07-08",
+   "noticeDays": 31,
+   "noticeBasis": "business",
+   "now": "2028-02-02"
+  },
+  {
+   "id": "G-0461",
+   "renewalDate": "2027-01-18",
+   "noticeDays": 93,
+   "noticeBasis": "calendar",
+   "now": "2026-08-20"
+  },
+  {
+   "id": "G-0462",
+   "renewalDate": "2028-05-05",
+   "noticeDays": 50,
+   "noticeBasis": "business",
+   "now": "2028-04-10"
+  },
+  {
+   "id": "G-0463",
+   "renewalDate": "2028-07-20",
+   "noticeDays": 98,
+   "noticeBasis": "calendar",
+   "now": "2028-06-06"
+  },
+  {
+   "id": "G-0464",
+   "renewalDate": "2027-06-08",
+   "noticeDays": 39,
+   "noticeBasis": "calendar",
+   "now": "2027-05-18"
+  },
+  {
+   "id": "G-0465",
+   "renewalDate": "2027-11-08",
+   "noticeDays": 80,
+   "noticeBasis": "calendar",
+   "now": "2027-08-30"
+  },
+  {
+   "id": "G-0466",
+   "renewalDate": "2027-07-05",
+   "noticeDays": 5,
+   "noticeBasis": "calendar",
+   "now": "2027-06-12"
+  },
+  {
+   "id": "G-0467",
+   "renewalDate": "2027-07-14",
+   "noticeDays": 24,
+   "noticeBasis": "calendar",
+   "now": "2027-07-11"
+  },
+  {
+   "id": "G-0468",
+   "renewalDate": "2028-07-19",
+   "noticeDays": 107,
+   "noticeBasis": "calendar",
+   "now": "2028-02-07"
+  },
+  {
+   "id": "G-0469",
+   "renewalDate": "2028-08-18",
+   "noticeDays": 56,
+   "noticeBasis": "business",
+   "now": "2028-03-09"
+  },
+  {
+   "id": "G-0470",
+   "renewalDate": "2027-08-23",
+   "noticeDays": 64,
+   "noticeBasis": "business",
+   "now": "2027-02-21"
+  },
+  {
+   "id": "G-0471",
+   "renewalDate": "2028-07-20",
+   "noticeDays": 11,
+   "noticeBasis": "calendar",
+   "now": "2028-02-14"
+  },
+  {
+   "id": "G-0472",
+   "renewalDate": "2028-08-29",
+   "noticeDays": 119,
+   "noticeBasis": "calendar",
+   "now": "2028-07-09"
+  },
+  {
+   "id": "G-0473",
+   "renewalDate": "2027-08-20",
+   "noticeDays": 25,
+   "noticeBasis": "calendar",
+   "now": "2027-03-13"
+  },
+  {
+   "id": "G-0474",
+   "renewalDate": "2027-11-11",
+   "noticeDays": 44,
+   "noticeBasis": "calendar",
+   "now": "2027-07-05"
+  },
+  {
+   "id": "G-0475",
+   "renewalDate": "2028-10-31",
+   "noticeDays": 43,
+   "noticeBasis": "business",
+   "now": "2028-08-31"
+  },
+  {
+   "id": "G-0476",
+   "renewalDate": "2027-03-27",
+   "noticeDays": 116,
+   "noticeBasis": "calendar",
+   "now": "2027-03-25"
+  },
+  {
+   "id": "G-0477",
+   "renewalDate": "2028-07-17",
+   "noticeDays": 53,
+   "noticeBasis": "business",
+   "now": "2028-06-28"
+  },
+  {
+   "id": "G-0478",
+   "renewalDate": "2028-06-09",
+   "noticeDays": 10,
+   "noticeBasis": "calendar",
+   "now": "2028-06-10"
+  },
+  {
+   "id": "G-0479",
+   "renewalDate": "2028-11-22",
+   "noticeDays": 76,
+   "noticeBasis": "calendar",
+   "now": "2028-06-29"
+  },
+  {
+   "id": "G-0480",
+   "renewalDate": "2027-10-14",
+   "noticeDays": 23,
+   "noticeBasis": "business",
+   "now": "2027-05-16"
+  },
+  {
+   "id": "G-0481",
+   "renewalDate": "2028-07-31",
+   "noticeDays": 36,
+   "noticeBasis": "business",
+   "now": "2028-01-13"
+  },
+  {
+   "id": "G-0482",
+   "renewalDate": "2028-10-25",
+   "noticeDays": 33,
+   "noticeBasis": "calendar",
+   "now": "2028-05-29"
+  },
+  {
+   "id": "G-0483",
+   "renewalDate": "2028-04-05",
+   "noticeDays": 10,
+   "noticeBasis": "calendar",
+   "now": "2028-03-17"
+  },
+  {
+   "id": "G-0484",
+   "renewalDate": "2027-11-27",
+   "noticeDays": 106,
+   "noticeBasis": "business",
+   "now": "2027-12-02"
+  },
+  {
+   "id": "G-0485",
+   "renewalDate": "2027-03-11",
+   "noticeDays": 111,
+   "noticeBasis": "calendar",
+   "now": "2027-02-07"
+  },
+  {
+   "id": "G-0486",
+   "renewalDate": "2027-03-12",
+   "noticeDays": 32,
+   "noticeBasis": "calendar",
+   "now": "2027-02-17"
+  },
+  {
+   "id": "G-0487",
+   "renewalDate": "2027-03-02",
+   "noticeDays": 46,
+   "noticeBasis": "business",
+   "now": "2027-01-17"
+  },
+  {
+   "id": "G-0488",
+   "renewalDate": "2028-01-13",
+   "noticeDays": 61,
+   "noticeBasis": "business",
+   "now": "2027-10-27"
+  },
+  {
+   "id": "G-0489",
+   "renewalDate": "2027-08-26",
+   "noticeDays": 62,
+   "noticeBasis": "calendar",
+   "now": "2027-04-08"
+  },
+  {
+   "id": "G-0490",
+   "renewalDate": "2028-10-30",
+   "noticeDays": 68,
+   "noticeBasis": "business",
+   "now": "2028-09-07"
+  },
+  {
+   "id": "G-0491",
+   "renewalDate": "2028-05-04",
+   "noticeDays": 95,
+   "noticeBasis": "business",
+   "now": "2028-05-11"
+  },
+  {
+   "id": "G-0492",
+   "renewalDate": "2028-10-26",
+   "noticeDays": 102,
+   "noticeBasis": "business",
+   "now": "2028-08-14"
+  },
+  {
+   "id": "G-0493",
+   "renewalDate": "2027-05-01",
+   "noticeDays": 117,
+   "noticeBasis": "business",
+   "now": "2027-05-09"
+  },
+  {
+   "id": "G-0494",
+   "renewalDate": "2028-02-02",
+   "noticeDays": 86,
+   "noticeBasis": "business",
+   "now": "2027-11-15"
+  },
+  {
+   "id": "G-0495",
+   "renewalDate": "2028-12-20",
+   "noticeDays": 6,
+   "noticeBasis": "calendar",
+   "now": "2028-06-12"
+  },
+  {
+   "id": "G-0496",
+   "renewalDate": "2028-04-11",
+   "noticeDays": 15,
+   "noticeBasis": "business",
+   "now": "2028-01-29"
+  },
+  {
+   "id": "G-0497",
+   "renewalDate": "2027-09-17",
+   "noticeDays": 12,
+   "noticeBasis": "calendar",
+   "now": "2027-09-09"
+  },
+  {
+   "id": "G-0498",
+   "renewalDate": "2028-08-08",
+   "noticeDays": 95,
+   "noticeBasis": "calendar",
+   "now": "2028-01-22"
+  },
+  {
+   "id": "G-0499",
+   "renewalDate": "2027-10-25",
+   "noticeDays": 98,
+   "noticeBasis": "business",
+   "now": "2027-09-04"
+  },
+  {
+   "id": "G-0500",
+   "renewalDate": "2027-02-27",
+   "noticeDays": 107,
+   "noticeBasis": "business",
+   "now": "2026-10-02"
+  },
+  {
+   "id": "G-0501",
+   "renewalDate": "2028-01-20",
+   "noticeDays": 97,
+   "noticeBasis": "business",
+   "now": "2027-08-25"
+  },
+  {
+   "id": "G-0502",
+   "renewalDate": "2028-09-01",
+   "noticeDays": 57,
+   "noticeBasis": "calendar",
+   "now": "2028-03-07"
+  },
+  {
+   "id": "G-0503",
+   "renewalDate": "2028-05-31",
+   "noticeDays": 39,
+   "noticeBasis": "calendar",
+   "now": "2028-05-15"
+  },
+  {
+   "id": "G-0504",
+   "renewalDate": "2027-05-29",
+   "noticeDays": 37,
+   "noticeBasis": "business",
+   "now": "2026-12-28"
+  },
+  {
+   "id": "G-0505",
+   "renewalDate": "2027-09-15",
+   "noticeDays": 47,
+   "noticeBasis": "calendar",
+   "now": "2027-04-04"
+  },
+  {
+   "id": "G-0506",
+   "renewalDate": "2028-02-23",
+   "noticeDays": 51,
+   "noticeBasis": "calendar",
+   "now": "2027-12-17"
+  },
+  {
+   "id": "G-0507",
+   "renewalDate": "2028-04-01",
+   "noticeDays": 22,
+   "noticeBasis": "calendar",
+   "now": "2028-02-22"
+  },
+  {
+   "id": "G-0508",
+   "renewalDate": "2027-05-01",
+   "noticeDays": 12,
+   "noticeBasis": "business",
+   "now": "2027-04-26"
+  },
+  {
+   "id": "G-0509",
+   "renewalDate": "2028-02-17",
+   "noticeDays": 59,
+   "noticeBasis": "business",
+   "now": "2028-02-08"
+  },
+  {
+   "id": "G-0510",
+   "renewalDate": "2027-10-31",
+   "noticeDays": 12,
+   "noticeBasis": "business",
+   "now": "2027-07-18"
+  },
+  {
+   "id": "G-0511",
+   "renewalDate": "2027-05-06",
+   "noticeDays": 43,
+   "noticeBasis": "calendar",
+   "now": "2027-03-31"
+  },
+  {
+   "id": "G-0512",
+   "renewalDate": "2027-10-15",
+   "noticeDays": 103,
+   "noticeBasis": "calendar",
+   "now": "2027-06-17"
+  },
+  {
+   "id": "G-0513",
+   "renewalDate": "2028-12-22",
+   "noticeDays": 92,
+   "noticeBasis": "calendar",
+   "now": "2028-08-24"
+  },
+  {
+   "id": "G-0514",
+   "renewalDate": "2027-10-30",
+   "noticeDays": 7,
+   "noticeBasis": "business",
+   "now": "2027-07-30"
+  },
+  {
+   "id": "G-0515",
+   "renewalDate": "2028-11-18",
+   "noticeDays": 2,
+   "noticeBasis": "calendar",
+   "now": "2028-08-18"
+  },
+  {
+   "id": "G-0516",
+   "renewalDate": "2027-12-27",
+   "noticeDays": 43,
+   "noticeBasis": "calendar",
+   "now": "2027-11-04"
+  },
+  {
+   "id": "G-0517",
+   "renewalDate": "2028-12-25",
+   "noticeDays": 94,
+   "noticeBasis": "business",
+   "now": "2028-10-31"
+  },
+  {
+   "id": "G-0518",
+   "renewalDate": "2028-02-07",
+   "noticeDays": 78,
+   "noticeBasis": "business",
+   "now": "2027-12-19"
+  },
+  {
+   "id": "G-0519",
+   "renewalDate": "2028-03-13",
+   "noticeDays": 110,
+   "noticeBasis": "business",
+   "now": "2028-02-14"
+  },
+  {
+   "id": "G-0520",
+   "renewalDate": "2027-04-18",
+   "noticeDays": 42,
+   "noticeBasis": "business",
+   "now": "2027-03-18"
+  },
+  {
+   "id": "G-0521",
+   "renewalDate": "2028-05-12",
+   "noticeDays": 76,
+   "noticeBasis": "business",
+   "now": "2027-11-08"
+  },
+  {
+   "id": "G-0522",
+   "renewalDate": "2028-03-13",
+   "noticeDays": 92,
+   "noticeBasis": "business",
+   "now": "2027-12-10"
+  },
+  {
+   "id": "G-0523",
+   "renewalDate": "2028-12-17",
+   "noticeDays": 37,
+   "noticeBasis": "calendar",
+   "now": "2028-06-30"
+  },
+  {
+   "id": "G-0524",
+   "renewalDate": "2028-01-22",
+   "noticeDays": 15,
+   "noticeBasis": "calendar",
+   "now": "2027-11-11"
+  },
+  {
+   "id": "G-0525",
+   "renewalDate": "2027-09-29",
+   "noticeDays": 66,
+   "noticeBasis": "business",
+   "now": "2027-09-14"
+  },
+  {
+   "id": "G-0526",
+   "renewalDate": "2027-09-29",
+   "noticeDays": 95,
+   "noticeBasis": "calendar",
+   "now": "2027-04-24"
+  },
+  {
+   "id": "G-0527",
+   "renewalDate": "2028-06-23",
+   "noticeDays": 84,
+   "noticeBasis": "calendar",
+   "now": "2028-03-09"
+  },
+  {
+   "id": "G-0528",
+   "renewalDate": "2028-07-04",
+   "noticeDays": 79,
+   "noticeBasis": "calendar",
+   "now": "2028-06-10"
+  },
+  {
+   "id": "G-0529",
+   "renewalDate": "2027-05-18",
+   "noticeDays": 14,
+   "noticeBasis": "calendar",
+   "now": "2026-12-13"
+  },
+  {
+   "id": "G-0530",
+   "renewalDate": "2028-09-30",
+   "noticeDays": 7,
+   "noticeBasis": "calendar",
+   "now": "2028-03-26"
+  },
+  {
+   "id": "G-0531",
+   "renewalDate": "2027-12-02",
+   "noticeDays": 24,
+   "noticeBasis": "business",
+   "now": "2027-07-19"
+  },
+  {
+   "id": "G-0532",
+   "renewalDate": "2027-12-20",
+   "noticeDays": 94,
+   "noticeBasis": "calendar",
+   "now": "2027-10-01"
+  },
+  {
+   "id": "G-0533",
+   "renewalDate": "2027-05-07",
+   "noticeDays": 95,
+   "noticeBasis": "calendar",
+   "now": "2027-03-31"
+  },
+  {
+   "id": "G-0534",
+   "renewalDate": "2027-01-06",
+   "noticeDays": 37,
+   "noticeBasis": "calendar",
+   "now": "2026-07-24"
+  },
+  {
+   "id": "G-0535",
+   "renewalDate": "2027-01-20",
+   "noticeDays": 108,
+   "noticeBasis": "calendar",
+   "now": "2026-09-11"
+  },
+  {
+   "id": "G-0536",
+   "renewalDate": "2027-02-23",
+   "noticeDays": 31,
+   "noticeBasis": "calendar",
+   "now": "2026-10-02"
+  },
+  {
+   "id": "G-0537",
+   "renewalDate": "2027-12-24",
+   "noticeDays": 90,
+   "noticeBasis": "calendar",
+   "now": "2027-11-07"
+  },
+  {
+   "id": "G-0538",
+   "renewalDate": "2027-08-04",
+   "noticeDays": 24,
+   "noticeBasis": "business",
+   "now": "2027-08-09"
+  },
+  {
+   "id": "G-0539",
+   "renewalDate": "2027-02-15",
+   "noticeDays": 51,
+   "noticeBasis": "business",
+   "now": "2026-12-26"
+  },
+  {
+   "id": "G-0540",
+   "renewalDate": "2028-09-09",
+   "noticeDays": 93,
+   "noticeBasis": "calendar",
+   "now": "2028-09-19"
+  },
+  {
+   "id": "G-0541",
+   "renewalDate": "2027-03-12",
+   "noticeDays": 114,
+   "noticeBasis": "calendar",
+   "now": "2027-02-10"
+  },
+  {
+   "id": "G-0542",
+   "renewalDate": "2027-09-24",
+   "noticeDays": 25,
+   "noticeBasis": "business",
+   "now": "2027-07-25"
+  },
+  {
+   "id": "G-0543",
+   "renewalDate": "2027-09-12",
+   "noticeDays": 10,
+   "noticeBasis": "calendar",
+   "now": "2027-05-20"
+  },
+  {
+   "id": "G-0544",
+   "renewalDate": "2027-12-19",
+   "noticeDays": 2,
+   "noticeBasis": "calendar",
+   "now": "2027-12-05"
+  },
+  {
+   "id": "G-0545",
+   "renewalDate": "2028-11-07",
+   "noticeDays": 29,
+   "noticeBasis": "calendar",
+   "now": "2028-10-23"
+  },
+  {
+   "id": "G-0546",
+   "renewalDate": "2027-11-21",
+   "noticeDays": 111,
+   "noticeBasis": "business",
+   "now": "2027-10-02"
+  },
+  {
+   "id": "G-0547",
+   "renewalDate": "2027-09-22",
+   "noticeDays": 84,
+   "noticeBasis": "calendar",
+   "now": "2027-05-16"
+  },
+  {
+   "id": "G-0548",
+   "renewalDate": "2027-02-20",
+   "noticeDays": 86,
+   "noticeBasis": "business",
+   "now": "2027-02-23"
+  },
+  {
+   "id": "G-0549",
+   "renewalDate": "2028-04-22",
+   "noticeDays": 86,
+   "noticeBasis": "calendar",
+   "now": "2027-11-10"
+  },
+  {
+   "id": "G-0550",
+   "renewalDate": "2027-05-09",
+   "noticeDays": 119,
+   "noticeBasis": "business",
+   "now": "2026-11-21"
+  },
+  {
+   "id": "G-0551",
+   "renewalDate": "2027-01-25",
+   "noticeDays": 81,
+   "noticeBasis": "business",
+   "now": "2027-01-06"
+  },
+  {
+   "id": "G-0552",
+   "renewalDate": "2027-04-22",
+   "noticeDays": 25,
+   "noticeBasis": "business",
+   "now": "2027-01-28"
+  },
+  {
+   "id": "G-0553",
+   "renewalDate": "2028-06-08",
+   "noticeDays": 55,
+   "noticeBasis": "business",
+   "now": "2028-02-11"
+  },
+  {
+   "id": "G-0554",
+   "renewalDate": "2028-12-27",
+   "noticeDays": 35,
+   "noticeBasis": "business",
+   "now": "2028-11-08"
+  },
+  {
+   "id": "G-0555",
+   "renewalDate": "2027-12-17",
+   "noticeDays": 38,
+   "noticeBasis": "calendar",
+   "now": "2027-09-20"
+  },
+  {
+   "id": "G-0556",
+   "renewalDate": "2028-06-21",
+   "noticeDays": 80,
+   "noticeBasis": "business",
+   "now": "2028-02-04"
+  },
+  {
+   "id": "G-0557",
+   "renewalDate": "2027-05-18",
+   "noticeDays": 112,
+   "noticeBasis": "business",
+   "now": "2027-04-29"
+  },
+  {
+   "id": "G-0558",
+   "renewalDate": "2028-04-07",
+   "noticeDays": 43,
+   "noticeBasis": "calendar",
+   "now": "2028-04-08"
+  },
+  {
+   "id": "G-0559",
+   "renewalDate": "2028-10-25",
+   "noticeDays": 110,
+   "noticeBasis": "business",
+   "now": "2028-07-10"
+  },
+  {
+   "id": "G-0560",
+   "renewalDate": "2027-06-24",
+   "noticeDays": 101,
+   "noticeBasis": "business",
+   "now": "2027-05-29"
+  },
+  {
+   "id": "G-0561",
+   "renewalDate": "2028-08-13",
+   "noticeDays": 20,
+   "noticeBasis": "calendar",
+   "now": "2028-08-22"
+  },
+  {
+   "id": "G-0562",
+   "renewalDate": "2027-12-24",
+   "noticeDays": 21,
+   "noticeBasis": "business",
+   "now": "2027-09-22"
+  },
+  {
+   "id": "G-0563",
+   "renewalDate": "2028-08-29",
+   "noticeDays": 39,
+   "noticeBasis": "calendar",
+   "now": "2028-08-12"
+  },
+  {
+   "id": "G-0564",
+   "renewalDate": "2028-08-09",
+   "noticeDays": 55,
+   "noticeBasis": "calendar",
+   "now": "2028-05-30"
+  },
+  {
+   "id": "G-0565",
+   "renewalDate": "2028-10-06",
+   "noticeDays": 71,
+   "noticeBasis": "calendar",
+   "now": "2028-07-25"
+  },
+  {
+   "id": "G-0566",
+   "renewalDate": "2028-12-22",
+   "noticeDays": 60,
+   "noticeBasis": "calendar",
+   "now": "2028-12-24"
+  },
+  {
+   "id": "G-0567",
+   "renewalDate": "2028-02-23",
+   "noticeDays": 57,
+   "noticeBasis": "business",
+   "now": "2028-02-19"
+  },
+  {
+   "id": "G-0568",
+   "renewalDate": "2027-08-30",
+   "noticeDays": 50,
+   "noticeBasis": "business",
+   "now": "2027-07-19"
+  },
+  {
+   "id": "G-0569",
+   "renewalDate": "2028-08-13",
+   "noticeDays": 19,
+   "noticeBasis": "business",
+   "now": "2028-01-28"
+  },
+  {
+   "id": "G-0570",
+   "renewalDate": "2027-02-02",
+   "noticeDays": 80,
+   "noticeBasis": "calendar",
+   "now": "2026-07-27"
+  },
+  {
+   "id": "G-0571",
+   "renewalDate": "2027-04-06",
+   "noticeDays": 10,
+   "noticeBasis": "business",
+   "now": "2026-11-13"
+  },
+  {
+   "id": "G-0572",
+   "renewalDate": "2027-08-14",
+   "noticeDays": 7,
+   "noticeBasis": "business",
+   "now": "2027-05-12"
+  },
+  {
+   "id": "G-0573",
+   "renewalDate": "2028-05-16",
+   "noticeDays": 60,
+   "noticeBasis": "business",
+   "now": "2028-01-31"
+  },
+  {
+   "id": "G-0574",
+   "renewalDate": "2028-04-02",
+   "noticeDays": 12,
+   "noticeBasis": "business",
+   "now": "2028-02-23"
+  },
+  {
+   "id": "G-0575",
+   "renewalDate": "2028-03-02",
+   "noticeDays": 63,
+   "noticeBasis": "calendar",
+   "now": "2028-02-13"
+  },
+  {
+   "id": "G-0576",
+   "renewalDate": "2027-07-28",
+   "noticeDays": 20,
+   "noticeBasis": "business",
+   "now": "2027-03-30"
+  },
+  {
+   "id": "G-0577",
+   "renewalDate": "2028-06-02",
+   "noticeDays": 49,
+   "noticeBasis": "business",
+   "now": "2027-12-22"
+  },
+  {
+   "id": "G-0578",
+   "renewalDate": "2028-10-24",
+   "noticeDays": 17,
+   "noticeBasis": "business",
+   "now": "2028-07-30"
+  },
+  {
+   "id": "G-0579",
+   "renewalDate": "2027-11-05",
+   "noticeDays": 60,
+   "noticeBasis": "calendar",
+   "now": "2027-10-20"
+  },
+  {
+   "id": "G-0580",
+   "renewalDate": "2028-06-10",
+   "noticeDays": 117,
+   "noticeBasis": "business",
+   "now": "2028-03-22"
+  },
+  {
+   "id": "G-0581",
+   "renewalDate": "2027-05-23",
+   "noticeDays": 35,
+   "noticeBasis": "business",
+   "now": "2027-02-19"
+  },
+  {
+   "id": "G-0582",
+   "renewalDate": "2027-09-05",
+   "noticeDays": 105,
+   "noticeBasis": "calendar",
+   "now": "2027-05-13"
+  },
+  {
+   "id": "G-0583",
+   "renewalDate": "2028-03-19",
+   "noticeDays": 21,
+   "noticeBasis": "calendar",
+   "now": "2027-09-23"
+  },
+  {
+   "id": "G-0584",
+   "renewalDate": "2028-07-02",
+   "noticeDays": 96,
+   "noticeBasis": "calendar",
+   "now": "2028-02-21"
+  },
+  {
+   "id": "G-0585",
+   "renewalDate": "2027-06-17",
+   "noticeDays": 54,
+   "noticeBasis": "business",
+   "now": "2026-12-26"
+  },
+  {
+   "id": "G-0586",
+   "renewalDate": "2027-07-26",
+   "noticeDays": 105,
+   "noticeBasis": "business",
+   "now": "2027-07-28"
+  },
+  {
+   "id": "G-0587",
+   "renewalDate": "2027-01-14",
+   "noticeDays": 21,
+   "noticeBasis": "business",
+   "now": "2026-11-30"
+  },
+  {
+   "id": "G-0588",
+   "renewalDate": "2027-10-17",
+   "noticeDays": 61,
+   "noticeBasis": "business",
+   "now": "2027-10-14"
+  },
+  {
+   "id": "G-0589",
+   "renewalDate": "2028-06-17",
+   "noticeDays": 100,
+   "noticeBasis": "business",
+   "now": "2028-01-02"
+  },
+  {
+   "id": "G-0590",
+   "renewalDate": "2028-03-22",
+   "noticeDays": 109,
+   "noticeBasis": "business",
+   "now": "2027-09-11"
+  },
+  {
+   "id": "G-0591",
+   "renewalDate": "2027-01-21",
+   "noticeDays": 101,
+   "noticeBasis": "business",
+   "now": "2026-09-13"
+  },
+  {
+   "id": "G-0592",
+   "renewalDate": "2027-02-03",
+   "noticeDays": 73,
+   "noticeBasis": "calendar",
+   "now": "2026-07-25"
+  },
+  {
+   "id": "G-0593",
+   "renewalDate": "2028-01-01",
+   "noticeDays": 77,
+   "noticeBasis": "business",
+   "now": "2027-12-30"
+  },
+  {
+   "id": "G-0594",
+   "renewalDate": "2028-08-07",
+   "noticeDays": 64,
+   "noticeBasis": "business",
+   "now": "2028-06-18"
+  },
+  {
+   "id": "G-0595",
+   "renewalDate": "2028-01-26",
+   "noticeDays": 37,
+   "noticeBasis": "business",
+   "now": "2027-11-04"
+  },
+  {
+   "id": "G-0596",
+   "renewalDate": "2027-03-01",
+   "noticeDays": 77,
+   "noticeBasis": "calendar",
+   "now": "2026-12-11"
+  },
+  {
+   "id": "G-0597",
+   "renewalDate": "2027-09-25",
+   "noticeDays": 11,
+   "noticeBasis": "business",
+   "now": "2027-05-15"
+  },
+  {
+   "id": "G-0598",
+   "renewalDate": "2027-06-27",
+   "noticeDays": 115,
+   "noticeBasis": "business",
+   "now": "2027-04-14"
+  },
+  {
+   "id": "G-0599",
+   "renewalDate": "2028-11-08",
+   "noticeDays": 120,
+   "noticeBasis": "calendar",
+   "now": "2028-07-28"
+  },
+  {
+   "id": "G-0600",
+   "renewalDate": "2028-10-04",
+   "noticeDays": 27,
+   "noticeBasis": "calendar",
+   "now": "2028-07-19"
+  },
+  {
+   "id": "G-0601",
+   "renewalDate": "2028-10-26",
+   "noticeDays": 31,
+   "noticeBasis": "business",
+   "now": "2028-04-26"
+  },
+  {
+   "id": "G-0602",
+   "renewalDate": "2027-04-22",
+   "noticeDays": 111,
+   "noticeBasis": "business",
+   "now": "2027-03-04"
+  },
+  {
+   "id": "G-0603",
+   "renewalDate": "2027-03-03",
+   "noticeDays": 28,
+   "noticeBasis": "calendar",
+   "now": "2026-12-21"
+  },
+  {
+   "id": "G-0604",
+   "renewalDate": "2028-12-19",
+   "noticeDays": 36,
+   "noticeBasis": "business",
+   "now": "2028-06-30"
+  },
+  {
+   "id": "G-0605",
+   "renewalDate": "2027-03-03",
+   "noticeDays": 24,
+   "noticeBasis": "business",
+   "now": "2026-11-06"
+  },
+  {
+   "id": "G-0606",
+   "renewalDate": "2028-04-24",
+   "noticeDays": 82,
+   "noticeBasis": "business",
+   "now": "2028-02-10"
+  },
+  {
+   "id": "G-0607",
+   "renewalDate": "2028-04-04",
+   "noticeDays": 87,
+   "noticeBasis": "business",
+   "now": "2028-03-06"
+  },
+  {
+   "id": "G-0608",
+   "renewalDate": "2027-06-02",
+   "noticeDays": 108,
+   "noticeBasis": "calendar",
+   "now": "2026-12-23"
+  },
+  {
+   "id": "G-0609",
+   "renewalDate": "2027-08-18",
+   "noticeDays": 8,
+   "noticeBasis": "calendar",
+   "now": "2027-02-22"
+  },
+  {
+   "id": "G-0610",
+   "renewalDate": "2028-03-30",
+   "noticeDays": 98,
+   "noticeBasis": "calendar",
+   "now": "2028-04-08"
+  },
+  {
+   "id": "G-0611",
+   "renewalDate": "2027-10-20",
+   "noticeDays": 92,
+   "noticeBasis": "business",
+   "now": "2027-05-08"
+  },
+  {
+   "id": "G-0612",
+   "renewalDate": "2028-02-05",
+   "noticeDays": 84,
+   "noticeBasis": "business",
+   "now": "2028-01-09"
+  },
+  {
+   "id": "G-0613",
+   "renewalDate": "2027-10-06",
+   "noticeDays": 104,
+   "noticeBasis": "business",
+   "now": "2027-09-13"
+  },
+  {
+   "id": "G-0614",
+   "renewalDate": "2027-04-11",
+   "noticeDays": 99,
+   "noticeBasis": "calendar",
+   "now": "2027-04-18"
+  },
+  {
+   "id": "G-0615",
+   "renewalDate": "2027-12-23",
+   "noticeDays": 83,
+   "noticeBasis": "calendar",
+   "now": "2027-12-09"
+  },
+  {
+   "id": "G-0616",
+   "renewalDate": "2027-05-31",
+   "noticeDays": 23,
+   "noticeBasis": "business",
+   "now": "2027-05-18"
+  },
+  {
+   "id": "G-0617",
+   "renewalDate": "2027-01-29",
+   "noticeDays": 27,
+   "noticeBasis": "business",
+   "now": "2026-09-12"
+  },
+  {
+   "id": "G-0618",
+   "renewalDate": "2027-08-23",
+   "noticeDays": 27,
+   "noticeBasis": "business",
+   "now": "2027-05-28"
+  },
+  {
+   "id": "G-0619",
+   "renewalDate": "2028-05-12",
+   "noticeDays": 91,
+   "noticeBasis": "business",
+   "now": "2028-05-16"
+  },
+  {
+   "id": "G-0620",
+   "renewalDate": "2028-09-01",
+   "noticeDays": 100,
+   "noticeBasis": "calendar",
+   "now": "2028-08-23"
+  },
+  {
+   "id": "G-0621",
+   "renewalDate": "2027-02-05",
+   "noticeDays": 52,
+   "noticeBasis": "business",
+   "now": "2026-11-04"
+  },
+  {
+   "id": "G-0622",
+   "renewalDate": "2028-04-27",
+   "noticeDays": 84,
+   "noticeBasis": "calendar",
+   "now": "2028-03-13"
+  },
+  {
+   "id": "G-0623",
+   "renewalDate": "2027-12-26",
+   "noticeDays": 102,
+   "noticeBasis": "business",
+   "now": "2027-10-13"
+  },
+  {
+   "id": "G-0624",
+   "renewalDate": "2027-11-19",
+   "noticeDays": 82,
+   "noticeBasis": "calendar",
+   "now": "2027-11-20"
+  },
+  {
+   "id": "G-0625",
+   "renewalDate": "2027-11-21",
+   "noticeDays": 74,
+   "noticeBasis": "calendar",
+   "now": "2027-11-21"
+  },
+  {
+   "id": "G-0626",
+   "renewalDate": "2028-05-26",
+   "noticeDays": 71,
+   "noticeBasis": "business",
+   "now": "2028-05-28"
+  },
+  {
+   "id": "G-0627",
+   "renewalDate": "2027-08-28",
+   "noticeDays": 34,
+   "noticeBasis": "business",
+   "now": "2027-03-13"
+  },
+  {
+   "id": "G-0628",
+   "renewalDate": "2028-07-24",
+   "noticeDays": 31,
+   "noticeBasis": "calendar",
+   "now": "2028-03-03"
+  },
+  {
+   "id": "G-0629",
+   "renewalDate": "2028-12-18",
+   "noticeDays": 20,
+   "noticeBasis": "business",
+   "now": "2028-10-28"
+  },
+  {
+   "id": "G-0630",
+   "renewalDate": "2027-09-15",
+   "noticeDays": 50,
+   "noticeBasis": "calendar",
+   "now": "2027-04-20"
+  },
+  {
+   "id": "G-0631",
+   "renewalDate": "2028-11-18",
+   "noticeDays": 31,
+   "noticeBasis": "business",
+   "now": "2028-05-03"
+  },
+  {
+   "id": "G-0632",
+   "renewalDate": "2028-07-03",
+   "noticeDays": 115,
+   "noticeBasis": "business",
+   "now": "2028-01-08"
+  },
+  {
+   "id": "G-0633",
+   "renewalDate": "2028-12-07",
+   "noticeDays": 5,
+   "noticeBasis": "calendar",
+   "now": "2028-05-31"
+  },
+  {
+   "id": "G-0634",
+   "renewalDate": "2027-09-01",
+   "noticeDays": 88,
+   "noticeBasis": "business",
+   "now": "2027-03-17"
+  },
+  {
+   "id": "G-0635",
+   "renewalDate": "2028-01-20",
+   "noticeDays": 63,
+   "noticeBasis": "business",
+   "now": "2027-08-02"
+  },
+  {
+   "id": "G-0636",
+   "renewalDate": "2027-05-16",
+   "noticeDays": 80,
+   "noticeBasis": "business",
+   "now": "2026-12-21"
+  },
+  {
+   "id": "G-0637",
+   "renewalDate": "2028-05-28",
+   "noticeDays": 34,
+   "noticeBasis": "business",
+   "now": "2028-02-26"
+  },
+  {
+   "id": "G-0638",
+   "renewalDate": "2027-11-02",
+   "noticeDays": 83,
+   "noticeBasis": "calendar",
+   "now": "2027-04-16"
+  },
+  {
+   "id": "G-0639",
+   "renewalDate": "2028-02-25",
+   "noticeDays": 33,
+   "noticeBasis": "calendar",
+   "now": "2027-12-09"
+  },
+  {
+   "id": "G-0640",
+   "renewalDate": "2027-05-25",
+   "noticeDays": 112,
+   "noticeBasis": "calendar",
+   "now": "2026-12-18"
+  },
+  {
+   "id": "G-0641",
+   "renewalDate": "2027-09-13",
+   "noticeDays": 72,
+   "noticeBasis": "calendar",
+   "now": "2027-05-01"
+  },
+  {
+   "id": "G-0642",
+   "renewalDate": "2028-11-16",
+   "noticeDays": 63,
+   "noticeBasis": "business",
+   "now": "2028-08-03"
+  },
+  {
+   "id": "G-0643",
+   "renewalDate": "2027-10-31",
+   "noticeDays": 71,
+   "noticeBasis": "business",
+   "now": "2027-07-25"
+  },
+  {
+   "id": "G-0644",
+   "renewalDate": "2028-04-15",
+   "noticeDays": 55,
+   "noticeBasis": "business",
+   "now": "2028-01-27"
+  },
+  {
+   "id": "G-0645",
+   "renewalDate": "2027-07-22",
+   "noticeDays": 73,
+   "noticeBasis": "business",
+   "now": "2027-01-27"
+  },
+  {
+   "id": "G-0646",
+   "renewalDate": "2028-10-09",
+   "noticeDays": 51,
+   "noticeBasis": "business",
+   "now": "2028-05-01"
+  },
+  {
+   "id": "G-0647",
+   "renewalDate": "2028-03-05",
+   "noticeDays": 32,
+   "noticeBasis": "calendar",
+   "now": "2028-02-19"
+  },
+  {
+   "id": "G-0648",
+   "renewalDate": "2028-11-18",
+   "noticeDays": 75,
+   "noticeBasis": "calendar",
+   "now": "2028-06-30"
+  },
+  {
+   "id": "G-0649",
+   "renewalDate": "2027-04-27",
+   "noticeDays": 54,
+   "noticeBasis": "calendar",
+   "now": "2026-12-18"
+  },
+  {
+   "id": "G-0650",
+   "renewalDate": "2028-03-30",
+   "noticeDays": 104,
+   "noticeBasis": "calendar",
+   "now": "2027-12-12"
+  },
+  {
+   "id": "G-0651",
+   "renewalDate": "2028-04-10",
+   "noticeDays": 112,
+   "noticeBasis": "calendar",
+   "now": "2028-04-08"
+  },
+  {
+   "id": "G-0652",
+   "renewalDate": "2027-09-04",
+   "noticeDays": 32,
+   "noticeBasis": "business",
+   "now": "2027-04-11"
+  },
+  {
+   "id": "G-0653",
+   "renewalDate": "2027-12-22",
+   "noticeDays": 45,
+   "noticeBasis": "calendar",
+   "now": "2027-10-14"
+  },
+  {
+   "id": "G-0654",
+   "renewalDate": "2027-02-07",
+   "noticeDays": 5,
+   "noticeBasis": "calendar",
+   "now": "2026-07-24"
+  },
+  {
+   "id": "G-0655",
+   "renewalDate": "2027-10-17",
+   "noticeDays": 77,
+   "noticeBasis": "calendar",
+   "now": "2027-06-01"
+  },
+  {
+   "id": "G-0656",
+   "renewalDate": "2027-05-11",
+   "noticeDays": 45,
+   "noticeBasis": "business",
+   "now": "2027-04-04"
+  },
+  {
+   "id": "G-0657",
+   "renewalDate": "2028-09-12",
+   "noticeDays": 65,
+   "noticeBasis": "calendar",
+   "now": "2028-09-01"
+  },
+  {
+   "id": "G-0658",
+   "renewalDate": "2028-04-25",
+   "noticeDays": 117,
+   "noticeBasis": "calendar",
+   "now": "2028-04-13"
+  },
+  {
+   "id": "G-0659",
+   "renewalDate": "2027-01-29",
+   "noticeDays": 98,
+   "noticeBasis": "business",
+   "now": "2026-09-12"
+  },
+  {
+   "id": "G-0660",
+   "renewalDate": "2028-08-08",
+   "noticeDays": 42,
+   "noticeBasis": "business",
+   "now": "2028-05-20"
+  },
+  {
+   "id": "G-0661",
+   "renewalDate": "2028-06-29",
+   "noticeDays": 57,
+   "noticeBasis": "business",
+   "now": "2028-02-17"
+  },
+  {
+   "id": "G-0662",
+   "renewalDate": "2027-02-20",
+   "noticeDays": 96,
+   "noticeBasis": "business",
+   "now": "2026-10-21"
+  },
+  {
+   "id": "G-0663",
+   "renewalDate": "2028-03-17",
+   "noticeDays": 120,
+   "noticeBasis": "calendar",
+   "now": "2028-01-02"
+  },
+  {
+   "id": "G-0664",
+   "renewalDate": "2028-03-14",
+   "noticeDays": 49,
+   "noticeBasis": "calendar",
+   "now": "2028-02-11"
+  },
+  {
+   "id": "G-0665",
+   "renewalDate": "2028-11-10",
+   "noticeDays": 57,
+   "noticeBasis": "calendar",
+   "now": "2028-09-06"
+  },
+  {
+   "id": "G-0666",
+   "renewalDate": "2028-08-05",
+   "noticeDays": 99,
+   "noticeBasis": "calendar",
+   "now": "2028-02-06"
+  },
+  {
+   "id": "G-0667",
+   "renewalDate": "2027-07-08",
+   "noticeDays": 58,
+   "noticeBasis": "calendar",
+   "now": "2027-03-13"
+  },
+  {
+   "id": "G-0668",
+   "renewalDate": "2028-02-01",
+   "noticeDays": 74,
+   "noticeBasis": "calendar",
+   "now": "2027-10-16"
+  },
+  {
+   "id": "G-0669",
+   "renewalDate": "2027-07-06",
+   "noticeDays": 46,
+   "noticeBasis": "calendar",
+   "now": "2027-07-09"
+  },
+  {
+   "id": "G-0670",
+   "renewalDate": "2027-06-09",
+   "noticeDays": 98,
+   "noticeBasis": "calendar",
+   "now": "2026-12-09"
+  },
+  {
+   "id": "G-0671",
+   "renewalDate": "2028-08-01",
+   "noticeDays": 52,
+   "noticeBasis": "business",
+   "now": "2028-06-23"
+  },
+  {
+   "id": "G-0672",
+   "renewalDate": "2027-07-27",
+   "noticeDays": 66,
+   "noticeBasis": "calendar",
+   "now": "2027-07-28"
+  },
+  {
+   "id": "G-0673",
+   "renewalDate": "2028-11-20",
+   "noticeDays": 112,
+   "noticeBasis": "business",
+   "now": "2028-08-10"
+  },
+  {
+   "id": "G-0674",
+   "renewalDate": "2027-01-09",
+   "noticeDays": 119,
+   "noticeBasis": "calendar",
+   "now": "2026-12-06"
+  },
+  {
+   "id": "G-0675",
+   "renewalDate": "2027-03-23",
+   "noticeDays": 84,
+   "noticeBasis": "business",
+   "now": "2027-01-27"
+  },
+  {
+   "id": "G-0676",
+   "renewalDate": "2027-12-10",
+   "noticeDays": 100,
+   "noticeBasis": "calendar",
+   "now": "2027-06-29"
+  },
+  {
+   "id": "G-0677",
+   "renewalDate": "2027-11-23",
+   "noticeDays": 108,
+   "noticeBasis": "calendar",
+   "now": "2027-09-17"
+  },
+  {
+   "id": "G-0678",
+   "renewalDate": "2027-09-01",
+   "noticeDays": 40,
+   "noticeBasis": "business",
+   "now": "2027-04-15"
+  },
+  {
+   "id": "G-0679",
+   "renewalDate": "2028-02-21",
+   "noticeDays": 21,
+   "noticeBasis": "calendar",
+   "now": "2028-02-19"
+  },
+  {
+   "id": "G-0680",
+   "renewalDate": "2027-04-13",
+   "noticeDays": 7,
+   "noticeBasis": "calendar",
+   "now": "2027-04-15"
+  },
+  {
+   "id": "G-0681",
+   "renewalDate": "2027-01-17",
+   "noticeDays": 91,
+   "noticeBasis": "calendar",
+   "now": "2026-09-13"
+  },
+  {
+   "id": "G-0682",
+   "renewalDate": "2028-06-07",
+   "noticeDays": 100,
+   "noticeBasis": "calendar",
+   "now": "2028-02-13"
+  },
+  {
+   "id": "G-0683",
+   "renewalDate": "2027-04-04",
+   "noticeDays": 115,
+   "noticeBasis": "business",
+   "now": "2027-03-04"
+  },
+  {
+   "id": "G-0684",
+   "renewalDate": "2027-08-15",
+   "noticeDays": 62,
+   "noticeBasis": "business",
+   "now": "2027-06-09"
+  },
+  {
+   "id": "G-0685",
+   "renewalDate": "2028-08-07",
+   "noticeDays": 97,
+   "noticeBasis": "business",
+   "now": "2028-08-16"
+  },
+  {
+   "id": "G-0686",
+   "renewalDate": "2028-08-29",
+   "noticeDays": 119,
+   "noticeBasis": "business",
+   "now": "2028-06-21"
+  },
+  {
+   "id": "G-0687",
+   "renewalDate": "2028-08-10",
+   "noticeDays": 118,
+   "noticeBasis": "calendar",
+   "now": "2028-02-15"
+  },
+  {
+   "id": "G-0688",
+   "renewalDate": "2027-06-28",
+   "noticeDays": 17,
+   "noticeBasis": "business",
+   "now": "2027-03-28"
+  },
+  {
+   "id": "G-0689",
+   "renewalDate": "2028-07-06",
+   "noticeDays": 23,
+   "noticeBasis": "business",
+   "now": "2028-03-12"
+  },
+  {
+   "id": "G-0690",
+   "renewalDate": "2027-08-29",
+   "noticeDays": 37,
+   "noticeBasis": "calendar",
+   "now": "2027-05-07"
+  },
+  {
+   "id": "G-0691",
+   "renewalDate": "2027-06-24",
+   "noticeDays": 113,
+   "noticeBasis": "calendar",
+   "now": "2027-06-14"
+  },
+  {
+   "id": "G-0692",
+   "renewalDate": "2028-12-18",
+   "noticeDays": 31,
+   "noticeBasis": "calendar",
+   "now": "2028-11-15"
+  },
+  {
+   "id": "G-0693",
+   "renewalDate": "2028-11-07",
+   "noticeDays": 55,
+   "noticeBasis": "calendar",
+   "now": "2028-09-09"
+  },
+  {
+   "id": "G-0694",
+   "renewalDate": "2027-03-15",
+   "noticeDays": 24,
+   "noticeBasis": "business",
+   "now": "2026-08-30"
+  },
+  {
+   "id": "G-0695",
+   "renewalDate": "2027-10-30",
+   "noticeDays": 115,
+   "noticeBasis": "business",
+   "now": "2027-04-27"
+  },
+  {
+   "id": "G-0696",
+   "renewalDate": "2028-05-28",
+   "noticeDays": 117,
+   "noticeBasis": "calendar",
+   "now": "2028-04-25"
+  },
+  {
+   "id": "G-0697",
+   "renewalDate": "2027-10-19",
+   "noticeDays": 60,
+   "noticeBasis": "business",
+   "now": "2027-05-23"
+  },
+  {
+   "id": "G-0698",
+   "renewalDate": "2028-06-13",
+   "noticeDays": 105,
+   "noticeBasis": "calendar",
+   "now": "2027-12-16"
+  },
+  {
+   "id": "G-0699",
+   "renewalDate": "2028-02-08",
+   "noticeDays": 74,
+   "noticeBasis": "calendar",
+   "now": "2027-12-06"
+  },
+  {
+   "id": "G-0700",
+   "renewalDate": "2028-01-14",
+   "noticeDays": 47,
+   "noticeBasis": "business",
+   "now": "2027-07-10"
+  },
+  {
+   "id": "G-0701",
+   "renewalDate": "2028-05-12",
+   "noticeDays": 79,
+   "noticeBasis": "calendar",
+   "now": "2027-10-25"
+  },
+  {
+   "id": "G-0702",
+   "renewalDate": "2028-07-02",
+   "noticeDays": 27,
+   "noticeBasis": "business",
+   "now": "2028-04-29"
+  },
+  {
+   "id": "G-0703",
+   "renewalDate": "2027-06-15",
+   "noticeDays": 57,
+   "noticeBasis": "business",
+   "now": "2027-01-14"
+  },
+  {
+   "id": "G-0704",
+   "renewalDate": "2027-12-17",
+   "noticeDays": 55,
+   "noticeBasis": "calendar",
+   "now": "2027-06-17"
+  },
+  {
+   "id": "G-0705",
+   "renewalDate": "2027-01-23",
+   "noticeDays": 92,
+   "noticeBasis": "calendar",
+   "now": "2026-10-22"
+  },
+  {
+   "id": "G-0706",
+   "renewalDate": "2028-02-20",
+   "noticeDays": 75,
+   "noticeBasis": "business",
+   "now": "2027-11-12"
+  },
+  {
+   "id": "G-0707",
+   "renewalDate": "2027-03-19",
+   "noticeDays": 13,
+   "noticeBasis": "calendar",
+   "now": "2026-09-05"
+  },
+  {
+   "id": "G-0708",
+   "renewalDate": "2027-05-12",
+   "noticeDays": 78,
+   "noticeBasis": "calendar",
+   "now": "2026-12-20"
+  },
+  {
+   "id": "G-0709",
+   "renewalDate": "2027-02-16",
+   "noticeDays": 37,
+   "noticeBasis": "business",
+   "now": "2026-12-08"
+  },
+  {
+   "id": "G-0710",
+   "renewalDate": "2027-05-10",
+   "noticeDays": 63,
+   "noticeBasis": "calendar",
+   "now": "2026-11-22"
+  },
+  {
+   "id": "G-0711",
+   "renewalDate": "2028-07-11",
+   "noticeDays": 35,
+   "noticeBasis": "business",
+   "now": "2028-05-25"
+  },
+  {
+   "id": "G-0712",
+   "renewalDate": "2028-12-28",
+   "noticeDays": 111,
+   "noticeBasis": "business",
+   "now": "2029-01-07"
+  },
+  {
+   "id": "G-0713",
+   "renewalDate": "2028-07-31",
+   "noticeDays": 109,
+   "noticeBasis": "business",
+   "now": "2028-08-06"
+  },
+  {
+   "id": "G-0714",
+   "renewalDate": "2028-06-12",
+   "noticeDays": 12,
+   "noticeBasis": "business",
+   "now": "2027-11-29"
+  },
+  {
+   "id": "G-0715",
+   "renewalDate": "2027-07-07",
+   "noticeDays": 18,
+   "noticeBasis": "calendar",
+   "now": "2027-02-09"
+  },
+  {
+   "id": "G-0716",
+   "renewalDate": "2027-06-09",
+   "noticeDays": 46,
+   "noticeBasis": "calendar",
+   "now": "2027-05-19"
+  },
+  {
+   "id": "G-0717",
+   "renewalDate": "2028-08-26",
+   "noticeDays": 51,
+   "noticeBasis": "calendar",
+   "now": "2028-07-30"
+  },
+  {
+   "id": "G-0718",
+   "renewalDate": "2027-12-23",
+   "noticeDays": 42,
+   "noticeBasis": "calendar",
+   "now": "2027-12-30"
+  },
+  {
+   "id": "G-0719",
+   "renewalDate": "2027-12-25",
+   "noticeDays": 57,
+   "noticeBasis": "business",
+   "now": "2027-07-01"
+  },
+  {
+   "id": "G-0720",
+   "renewalDate": "2028-01-03",
+   "noticeDays": 113,
+   "noticeBasis": "business",
+   "now": "2027-10-11"
+  },
+  {
+   "id": "G-0721",
+   "renewalDate": "2027-03-10",
+   "noticeDays": 102,
+   "noticeBasis": "business",
+   "now": "2026-10-03"
+  },
+  {
+   "id": "G-0722",
+   "renewalDate": "2027-04-22",
+   "noticeDays": 110,
+   "noticeBasis": "calendar",
+   "now": "2026-11-07"
+  },
+  {
+   "id": "G-0723",
+   "renewalDate": "2028-03-07",
+   "noticeDays": 29,
+   "noticeBasis": "business",
+   "now": "2028-02-08"
+  },
+  {
+   "id": "G-0724",
+   "renewalDate": "2027-01-17",
+   "noticeDays": 41,
+   "noticeBasis": "business",
+   "now": "2026-12-27"
+  },
+  {
+   "id": "G-0725",
+   "renewalDate": "2028-09-02",
+   "noticeDays": 61,
+   "noticeBasis": "business",
+   "now": "2028-04-08"
+  },
+  {
+   "id": "G-0726",
+   "renewalDate": "2027-04-17",
+   "noticeDays": 58,
+   "noticeBasis": "calendar",
+   "now": "2027-04-19"
+  },
+  {
+   "id": "G-0727",
+   "renewalDate": "2028-03-28",
+   "noticeDays": 56,
+   "noticeBasis": "business",
+   "now": "2028-01-15"
+  },
+  {
+   "id": "G-0728",
+   "renewalDate": "2028-01-07",
+   "noticeDays": 87,
+   "noticeBasis": "business",
+   "now": "2027-10-02"
+  },
+  {
+   "id": "G-0729",
+   "renewalDate": "2028-12-03",
+   "noticeDays": 70,
+   "noticeBasis": "business",
+   "now": "2028-11-12"
+  },
+  {
+   "id": "G-0730",
+   "renewalDate": "2027-05-13",
+   "noticeDays": 59,
+   "noticeBasis": "calendar",
+   "now": "2027-03-23"
+  },
+  {
+   "id": "G-0731",
+   "renewalDate": "2028-05-24",
+   "noticeDays": 41,
+   "noticeBasis": "business",
+   "now": "2027-11-11"
+  },
+  {
+   "id": "G-0732",
+   "renewalDate": "2027-01-13",
+   "noticeDays": 13,
+   "noticeBasis": "business",
+   "now": "2027-01-15"
+  },
+  {
+   "id": "G-0733",
+   "renewalDate": "2027-07-18",
+   "noticeDays": 88,
+   "noticeBasis": "business",
+   "now": "2027-07-02"
+  },
+  {
+   "id": "G-0734",
+   "renewalDate": "2028-09-22",
+   "noticeDays": 109,
+   "noticeBasis": "calendar",
+   "now": "2028-03-27"
+  },
+  {
+   "id": "G-0735",
+   "renewalDate": "2028-09-19",
+   "noticeDays": 7,
+   "noticeBasis": "business",
+   "now": "2028-07-05"
+  },
+  {
+   "id": "G-0736",
+   "renewalDate": "2027-05-19",
+   "noticeDays": 44,
+   "noticeBasis": "business",
+   "now": "2027-05-17"
+  },
+  {
+   "id": "G-0737",
+   "renewalDate": "2027-01-23",
+   "noticeDays": 31,
+   "noticeBasis": "calendar",
+   "now": "2027-01-14"
+  },
+  {
+   "id": "G-0738",
+   "renewalDate": "2027-07-14",
+   "noticeDays": 91,
+   "noticeBasis": "calendar",
+   "now": "2027-02-07"
+  },
+  {
+   "id": "G-0739",
+   "renewalDate": "2027-12-27",
+   "noticeDays": 108,
+   "noticeBasis": "business",
+   "now": "2027-09-29"
+  },
+  {
+   "id": "G-0740",
+   "renewalDate": "2027-05-08",
+   "noticeDays": 84,
+   "noticeBasis": "calendar",
+   "now": "2026-11-14"
+  },
+  {
+   "id": "G-0741",
+   "renewalDate": "2028-03-21",
+   "noticeDays": 96,
+   "noticeBasis": "business",
+   "now": "2028-03-06"
+  },
+  {
+   "id": "G-0742",
+   "renewalDate": "2027-07-27",
+   "noticeDays": 76,
+   "noticeBasis": "business",
+   "now": "2027-05-22"
+  },
+  {
+   "id": "G-0743",
+   "renewalDate": "2027-12-12",
+   "noticeDays": 52,
+   "noticeBasis": "calendar",
+   "now": "2027-07-22"
+  },
+  {
+   "id": "G-0744",
+   "renewalDate": "2027-07-31",
+   "noticeDays": 116,
+   "noticeBasis": "business",
+   "now": "2027-01-17"
+  },
+  {
+   "id": "G-0745",
+   "renewalDate": "2027-10-07",
+   "noticeDays": 79,
+   "noticeBasis": "business",
+   "now": "2027-09-09"
+  },
+  {
+   "id": "G-0746",
+   "renewalDate": "2028-04-26",
+   "noticeDays": 3,
+   "noticeBasis": "business",
+   "now": "2027-11-18"
+  },
+  {
+   "id": "G-0747",
+   "renewalDate": "2028-05-14",
+   "noticeDays": 71,
+   "noticeBasis": "calendar",
+   "now": "2027-11-18"
+  },
+  {
+   "id": "G-0748",
+   "renewalDate": "2027-08-16",
+   "noticeDays": 15,
+   "noticeBasis": "calendar",
+   "now": "2027-02-12"
+  },
+  {
+   "id": "G-0749",
+   "renewalDate": "2028-09-18",
+   "noticeDays": 51,
+   "noticeBasis": "calendar",
+   "now": "2028-03-20"
+  },
+  {
+   "id": "G-0750",
+   "renewalDate": "2027-09-27",
+   "noticeDays": 3,
+   "noticeBasis": "business",
+   "now": "2027-05-18"
+  },
+  {
+   "id": "G-0751",
+   "renewalDate": "2028-12-28",
+   "noticeDays": 78,
+   "noticeBasis": "calendar",
+   "now": "2028-10-10"
+  },
+  {
+   "id": "G-0752",
+   "renewalDate": "2027-03-13",
+   "noticeDays": 84,
+   "noticeBasis": "business",
+   "now": "2026-12-26"
+  },
+  {
+   "id": "G-0753",
+   "renewalDate": "2028-07-09",
+   "noticeDays": 5,
+   "noticeBasis": "calendar",
+   "now": "2028-02-15"
+  },
+  {
+   "id": "G-0754",
+   "renewalDate": "2027-06-20",
+   "noticeDays": 31,
+   "noticeBasis": "business",
+   "now": "2027-01-02"
+  },
+  {
+   "id": "G-0755",
+   "renewalDate": "2028-12-27",
+   "noticeDays": 114,
+   "noticeBasis": "calendar",
+   "now": "2028-09-18"
+  },
+  {
+   "id": "G-0756",
+   "renewalDate": "2027-01-31",
+   "noticeDays": 60,
+   "noticeBasis": "business",
+   "now": "2026-12-28"
+  },
+  {
+   "id": "G-0757",
+   "renewalDate": "2028-04-17",
+   "noticeDays": 26,
+   "noticeBasis": "calendar",
+   "now": "2027-12-07"
+  },
+  {
+   "id": "G-0758",
+   "renewalDate": "2027-06-06",
+   "noticeDays": 43,
+   "noticeBasis": "calendar",
+   "now": "2026-12-02"
+  },
+  {
+   "id": "G-0759",
+   "renewalDate": "2028-03-24",
+   "noticeDays": 89,
+   "noticeBasis": "business",
+   "now": "2028-01-01"
+  },
+  {
+   "id": "G-0760",
+   "renewalDate": "2028-06-26",
+   "noticeDays": 5,
+   "noticeBasis": "business",
+   "now": "2027-12-13"
+  },
+  {
+   "id": "G-0761",
+   "renewalDate": "2028-06-07",
+   "noticeDays": 107,
+   "noticeBasis": "calendar",
+   "now": "2028-03-01"
+  },
+  {
+   "id": "G-0762",
+   "renewalDate": "2028-11-26",
+   "noticeDays": 9,
+   "noticeBasis": "calendar",
+   "now": "2028-11-11"
+  },
+  {
+   "id": "G-0763",
+   "renewalDate": "2027-07-05",
+   "noticeDays": 16,
+   "noticeBasis": "calendar",
+   "now": "2027-04-03"
+  },
+  {
+   "id": "G-0764",
+   "renewalDate": "2028-07-29",
+   "noticeDays": 28,
+   "noticeBasis": "business",
+   "now": "2028-03-02"
+  },
+  {
+   "id": "G-0765",
+   "renewalDate": "2028-09-15",
+   "noticeDays": 60,
+   "noticeBasis": "calendar",
+   "now": "2028-08-01"
+  },
+  {
+   "id": "G-0766",
+   "renewalDate": "2028-05-27",
+   "noticeDays": 68,
+   "noticeBasis": "business",
+   "now": "2027-12-13"
+  },
+  {
+   "id": "G-0767",
+   "renewalDate": "2027-05-04",
+   "noticeDays": 80,
+   "noticeBasis": "business",
+   "now": "2027-02-10"
+  },
+  {
+   "id": "G-0768",
+   "renewalDate": "2027-06-26",
+   "noticeDays": 115,
+   "noticeBasis": "business",
+   "now": "2027-05-05"
+  },
+  {
+   "id": "G-0769",
+   "renewalDate": "2028-12-17",
+   "noticeDays": 53,
+   "noticeBasis": "business",
+   "now": "2028-11-09"
+  },
+  {
+   "id": "G-0770",
+   "renewalDate": "2027-04-16",
+   "noticeDays": 75,
+   "noticeBasis": "calendar",
+   "now": "2026-11-16"
+  },
+  {
+   "id": "G-0771",
+   "renewalDate": "2028-09-22",
+   "noticeDays": 18,
+   "noticeBasis": "business",
+   "now": "2028-10-02"
+  },
+  {
+   "id": "G-0772",
+   "renewalDate": "2028-11-20",
+   "noticeDays": 95,
+   "noticeBasis": "business",
+   "now": "2028-07-17"
+  },
+  {
+   "id": "G-0773",
+   "renewalDate": "2028-02-14",
+   "noticeDays": 84,
+   "noticeBasis": "business",
+   "now": "2028-02-23"
+  },
+  {
+   "id": "G-0774",
+   "renewalDate": "2027-10-30",
+   "noticeDays": 30,
+   "noticeBasis": "business",
+   "now": "2027-07-12"
+  },
+  {
+   "id": "G-0775",
+   "renewalDate": "2028-04-23",
+   "noticeDays": 67,
+   "noticeBasis": "business",
+   "now": "2028-01-31"
+  },
+  {
+   "id": "G-0776",
+   "renewalDate": "2027-09-04",
+   "noticeDays": 84,
+   "noticeBasis": "business",
+   "now": "2027-04-08"
+  },
+  {
+   "id": "G-0777",
+   "renewalDate": "2028-03-12",
+   "noticeDays": 103,
+   "noticeBasis": "calendar",
+   "now": "2027-11-29"
+  },
+  {
+   "id": "G-0778",
+   "renewalDate": "2027-09-13",
+   "noticeDays": 64,
+   "noticeBasis": "business",
+   "now": "2027-04-24"
+  },
+  {
+   "id": "G-0779",
+   "renewalDate": "2027-12-07",
+   "noticeDays": 72,
+   "noticeBasis": "calendar",
+   "now": "2027-07-30"
+  },
+  {
+   "id": "G-0780",
+   "renewalDate": "2028-05-11",
+   "noticeDays": 88,
+   "noticeBasis": "business",
+   "now": "2028-01-20"
+  },
+  {
+   "id": "G-0781",
+   "renewalDate": "2028-05-20",
+   "noticeDays": 9,
+   "noticeBasis": "business",
+   "now": "2027-11-29"
+  },
+  {
+   "id": "G-0782",
+   "renewalDate": "2027-02-21",
+   "noticeDays": 14,
+   "noticeBasis": "business",
+   "now": "2026-11-12"
+  },
+  {
+   "id": "G-0783",
+   "renewalDate": "2027-04-20",
+   "noticeDays": 43,
+   "noticeBasis": "business",
+   "now": "2027-04-01"
+  },
+  {
+   "id": "G-0784",
+   "renewalDate": "2028-10-20",
+   "noticeDays": 37,
+   "noticeBasis": "business",
+   "now": "2028-06-07"
+  },
+  {
+   "id": "G-0785",
+   "renewalDate": "2028-09-09",
+   "noticeDays": 69,
+   "noticeBasis": "business",
+   "now": "2028-04-14"
+  },
+  {
+   "id": "G-0786",
+   "renewalDate": "2027-03-17",
+   "noticeDays": 54,
+   "noticeBasis": "business",
+   "now": "2026-11-16"
+  },
+  {
+   "id": "G-0787",
+   "renewalDate": "2028-12-09",
+   "noticeDays": 2,
+   "noticeBasis": "business",
+   "now": "2028-11-25"
+  },
+  {
+   "id": "G-0788",
+   "renewalDate": "2028-12-30",
+   "noticeDays": 108,
+   "noticeBasis": "business",
+   "now": "2028-12-18"
+  },
+  {
+   "id": "G-0789",
+   "renewalDate": "2027-12-30",
+   "noticeDays": 118,
+   "noticeBasis": "calendar",
+   "now": "2027-08-29"
+  },
+  {
+   "id": "G-0790",
+   "renewalDate": "2027-05-12",
+   "noticeDays": 99,
+   "noticeBasis": "business",
+   "now": "2027-01-02"
+  },
+  {
+   "id": "G-0791",
+   "renewalDate": "2027-09-20",
+   "noticeDays": 27,
+   "noticeBasis": "calendar",
+   "now": "2027-03-10"
+  },
+  {
+   "id": "G-0792",
+   "renewalDate": "2027-11-11",
+   "noticeDays": 93,
+   "noticeBasis": "business",
+   "now": "2027-08-13"
+  },
+  {
+   "id": "G-0793",
+   "renewalDate": "2028-11-05",
+   "noticeDays": 4,
+   "noticeBasis": "business",
+   "now": "2028-07-08"
+  },
+  {
+   "id": "G-0794",
+   "renewalDate": "2027-02-28",
+   "noticeDays": 16,
+   "noticeBasis": "calendar",
+   "now": "2026-11-27"
+  },
+  {
+   "id": "G-0795",
+   "renewalDate": "2028-01-27",
+   "noticeDays": 68,
+   "noticeBasis": "business",
+   "now": "2027-12-04"
+  },
+  {
+   "id": "G-0796",
+   "renewalDate": "2028-02-02",
+   "noticeDays": 108,
+   "noticeBasis": "business",
+   "now": "2027-12-03"
+  },
+  {
+   "id": "G-0797",
+   "renewalDate": "2028-06-10",
+   "noticeDays": 44,
+   "noticeBasis": "calendar",
+   "now": "2028-04-27"
+  },
+  {
+   "id": "G-0798",
+   "renewalDate": "2027-12-08",
+   "noticeDays": 76,
+   "noticeBasis": "calendar",
+   "now": "2027-10-10"
+  },
+  {
+   "id": "G-0799",
+   "renewalDate": "2028-10-11",
+   "noticeDays": 60,
+   "noticeBasis": "calendar",
+   "now": "2028-06-05"
+  },
+  {
+   "id": "G-0800",
+   "renewalDate": "2027-12-24",
+   "noticeDays": 96,
+   "noticeBasis": "calendar",
+   "now": "2027-06-18"
+  },
+  {
+   "id": "G-0801",
+   "renewalDate": "2028-06-08",
+   "noticeDays": 56,
+   "noticeBasis": "calendar",
+   "now": "2028-01-07"
+  },
+  {
+   "id": "G-0802",
+   "renewalDate": "2027-10-29",
+   "noticeDays": 62,
+   "noticeBasis": "business",
+   "now": "2027-10-23"
+  },
+  {
+   "id": "G-0803",
+   "renewalDate": "2027-04-05",
+   "noticeDays": 5,
+   "noticeBasis": "business",
+   "now": "2026-11-02"
+  },
+  {
+   "id": "G-0804",
+   "renewalDate": "2027-08-31",
+   "noticeDays": 12,
+   "noticeBasis": "calendar",
+   "now": "2027-06-15"
+  },
+  {
+   "id": "G-0805",
+   "renewalDate": "2028-08-16",
+   "noticeDays": 90,
+   "noticeBasis": "business",
+   "now": "2028-06-18"
+  },
+  {
+   "id": "G-0806",
+   "renewalDate": "2027-09-19",
+   "noticeDays": 54,
+   "noticeBasis": "calendar",
+   "now": "2027-06-25"
+  },
+  {
+   "id": "G-0807",
+   "renewalDate": "2027-05-06",
+   "noticeDays": 8,
+   "noticeBasis": "business",
+   "now": "2027-03-11"
+  },
+  {
+   "id": "G-0808",
+   "renewalDate": "2027-08-16",
+   "noticeDays": 20,
+   "noticeBasis": "calendar",
+   "now": "2027-05-06"
+  },
+  {
+   "id": "G-0809",
+   "renewalDate": "2027-12-17",
+   "noticeDays": 95,
+   "noticeBasis": "calendar",
+   "now": "2027-06-10"
+  },
+  {
+   "id": "G-0810",
+   "renewalDate": "2028-09-10",
+   "noticeDays": 103,
+   "noticeBasis": "calendar",
+   "now": "2028-08-10"
+  },
+  {
+   "id": "G-0811",
+   "renewalDate": "2027-07-20",
+   "noticeDays": 120,
+   "noticeBasis": "calendar",
+   "now": "2027-07-14"
+  },
+  {
+   "id": "G-0812",
+   "renewalDate": "2028-02-29",
+   "noticeDays": 107,
+   "noticeBasis": "calendar",
+   "now": "2027-10-07"
+  },
+  {
+   "id": "G-0813",
+   "renewalDate": "2028-06-12",
+   "noticeDays": 60,
+   "noticeBasis": "business",
+   "now": "2027-12-16"
+  },
+  {
+   "id": "G-0814",
+   "renewalDate": "2028-11-05",
+   "noticeDays": 117,
+   "noticeBasis": "calendar",
+   "now": "2028-05-01"
+  },
+  {
+   "id": "G-0815",
+   "renewalDate": "2027-01-03",
+   "noticeDays": 100,
+   "noticeBasis": "business",
+   "now": "2026-10-28"
+  },
+  {
+   "id": "G-0816",
+   "renewalDate": "2028-07-31",
+   "noticeDays": 3,
+   "noticeBasis": "calendar",
+   "now": "2028-05-22"
+  },
+  {
+   "id": "G-0817",
+   "renewalDate": "2027-08-07",
+   "noticeDays": 83,
+   "noticeBasis": "calendar",
+   "now": "2027-07-09"
+  },
+  {
+   "id": "G-0818",
+   "renewalDate": "2028-11-23",
+   "noticeDays": 60,
+   "noticeBasis": "business",
+   "now": "2028-11-21"
+  },
+  {
+   "id": "G-0819",
+   "renewalDate": "2027-02-10",
+   "noticeDays": 91,
+   "noticeBasis": "business",
+   "now": "2026-09-11"
+  },
+  {
+   "id": "G-0820",
+   "renewalDate": "2027-01-06",
+   "noticeDays": 64,
+   "noticeBasis": "calendar",
+   "now": "2026-09-01"
+  },
+  {
+   "id": "G-0821",
+   "renewalDate": "2028-08-01",
+   "noticeDays": 29,
+   "noticeBasis": "business",
+   "now": "2028-06-07"
+  },
+  {
+   "id": "G-0822",
+   "renewalDate": "2027-02-08",
+   "noticeDays": 32,
+   "noticeBasis": "business",
+   "now": "2027-01-18"
+  },
+  {
+   "id": "G-0823",
+   "renewalDate": "2027-10-09",
+   "noticeDays": 72,
+   "noticeBasis": "business",
+   "now": "2027-05-19"
+  },
+  {
+   "id": "G-0824",
+   "renewalDate": "2028-01-24",
+   "noticeDays": 108,
+   "noticeBasis": "business",
+   "now": "2027-10-30"
+  },
+  {
+   "id": "G-0825",
+   "renewalDate": "2028-11-07",
+   "noticeDays": 106,
+   "noticeBasis": "calendar",
+   "now": "2028-06-12"
+  },
+  {
+   "id": "G-0826",
+   "renewalDate": "2027-11-20",
+   "noticeDays": 37,
+   "noticeBasis": "business",
+   "now": "2027-09-08"
+  },
+  {
+   "id": "G-0827",
+   "renewalDate": "2028-05-17",
+   "noticeDays": 35,
+   "noticeBasis": "business",
+   "now": "2028-01-20"
+  },
+  {
+   "id": "G-0828",
+   "renewalDate": "2028-12-02",
+   "noticeDays": 80,
+   "noticeBasis": "calendar",
+   "now": "2028-05-26"
+  },
+  {
+   "id": "G-0829",
+   "renewalDate": "2028-02-28",
+   "noticeDays": 119,
+   "noticeBasis": "calendar",
+   "now": "2027-08-27"
+  },
+  {
+   "id": "G-0830",
+   "renewalDate": "2027-03-17",
+   "noticeDays": 101,
+   "noticeBasis": "business",
+   "now": "2026-10-22"
+  },
+  {
+   "id": "G-0831",
+   "renewalDate": "2027-02-20",
+   "noticeDays": 40,
+   "noticeBasis": "business",
+   "now": "2026-12-12"
+  },
+  {
+   "id": "G-0832",
+   "renewalDate": "2028-03-24",
+   "noticeDays": 111,
+   "noticeBasis": "business",
+   "now": "2028-01-30"
+  },
+  {
+   "id": "G-0833",
+   "renewalDate": "2028-07-23",
+   "noticeDays": 72,
+   "noticeBasis": "business",
+   "now": "2028-01-27"
+  },
+  {
+   "id": "G-0834",
+   "renewalDate": "2028-11-23",
+   "noticeDays": 52,
+   "noticeBasis": "business",
+   "now": "2028-06-20"
+  },
+  {
+   "id": "G-0835",
+   "renewalDate": "2028-08-31",
+   "noticeDays": 5,
+   "noticeBasis": "business",
+   "now": "2028-04-26"
+  },
+  {
+   "id": "G-0836",
+   "renewalDate": "2028-10-08",
+   "noticeDays": 84,
+   "noticeBasis": "business",
+   "now": "2028-05-06"
+  },
+  {
+   "id": "G-0837",
+   "renewalDate": "2028-02-26",
+   "noticeDays": 66,
+   "noticeBasis": "calendar",
+   "now": "2028-01-21"
+  },
+  {
+   "id": "G-0838",
+   "renewalDate": "2028-08-01",
+   "noticeDays": 120,
+   "noticeBasis": "calendar",
+   "now": "2028-06-10"
+  },
+  {
+   "id": "G-0839",
+   "renewalDate": "2027-07-02",
+   "noticeDays": 85,
+   "noticeBasis": "calendar",
+   "now": "2027-01-14"
+  },
+  {
+   "id": "G-0840",
+   "renewalDate": "2027-07-14",
+   "noticeDays": 116,
+   "noticeBasis": "calendar",
+   "now": "2027-06-13"
+  },
+  {
+   "id": "G-0841",
+   "renewalDate": "2027-10-30",
+   "noticeDays": 74,
+   "noticeBasis": "calendar",
+   "now": "2027-09-09"
+  },
+  {
+   "id": "G-0842",
+   "renewalDate": "2028-11-23",
+   "noticeDays": 16,
+   "noticeBasis": "calendar",
+   "now": "2028-08-14"
+  },
+  {
+   "id": "G-0843",
+   "renewalDate": "2028-08-11",
+   "noticeDays": 89,
+   "noticeBasis": "calendar",
+   "now": "2028-05-15"
+  },
+  {
+   "id": "G-0844",
+   "renewalDate": "2028-04-14",
+   "noticeDays": 98,
+   "noticeBasis": "calendar",
+   "now": "2028-03-24"
+  },
+  {
+   "id": "G-0845",
+   "renewalDate": "2028-07-24",
+   "noticeDays": 81,
+   "noticeBasis": "business",
+   "now": "2028-01-13"
+  },
+  {
+   "id": "G-0846",
+   "renewalDate": "2027-08-31",
+   "noticeDays": 8,
+   "noticeBasis": "business",
+   "now": "2027-04-15"
+  },
+  {
+   "id": "G-0847",
+   "renewalDate": "2027-08-08",
+   "noticeDays": 43,
+   "noticeBasis": "calendar",
+   "now": "2027-07-13"
+  },
+  {
+   "id": "G-0848",
+   "renewalDate": "2028-07-26",
+   "noticeDays": 32,
+   "noticeBasis": "business",
+   "now": "2028-07-05"
+  },
+  {
+   "id": "G-0849",
+   "renewalDate": "2027-05-03",
+   "noticeDays": 101,
+   "noticeBasis": "business",
+   "now": "2026-12-05"
+  },
+  {
+   "id": "G-0850",
+   "renewalDate": "2027-06-20",
+   "noticeDays": 17,
+   "noticeBasis": "business",
+   "now": "2026-12-11"
+  },
+  {
+   "id": "G-0851",
+   "renewalDate": "2027-09-11",
+   "noticeDays": 34,
+   "noticeBasis": "business",
+   "now": "2027-07-06"
+  },
+  {
+   "id": "G-0852",
+   "renewalDate": "2028-05-31",
+   "noticeDays": 118,
+   "noticeBasis": "calendar",
+   "now": "2028-01-14"
+  },
+  {
+   "id": "G-0853",
+   "renewalDate": "2028-02-18",
+   "noticeDays": 110,
+   "noticeBasis": "calendar",
+   "now": "2028-01-14"
+  },
+  {
+   "id": "G-0854",
+   "renewalDate": "2027-11-12",
+   "noticeDays": 13,
+   "noticeBasis": "business",
+   "now": "2027-06-28"
+  },
+  {
+   "id": "G-0855",
+   "renewalDate": "2027-06-21",
+   "noticeDays": 98,
+   "noticeBasis": "business",
+   "now": "2027-01-30"
+  },
+  {
+   "id": "G-0856",
+   "renewalDate": "2028-02-27",
+   "noticeDays": 14,
+   "noticeBasis": "calendar",
+   "now": "2027-08-22"
+  },
+  {
+   "id": "G-0857",
+   "renewalDate": "2028-11-19",
+   "noticeDays": 75,
+   "noticeBasis": "calendar",
+   "now": "2028-06-13"
+  },
+  {
+   "id": "G-0858",
+   "renewalDate": "2028-08-19",
+   "noticeDays": 72,
+   "noticeBasis": "calendar",
+   "now": "2028-07-18"
+  },
+  {
+   "id": "G-0859",
+   "renewalDate": "2028-07-28",
+   "noticeDays": 38,
+   "noticeBasis": "business",
+   "now": "2028-01-30"
+  },
+  {
+   "id": "G-0860",
+   "renewalDate": "2027-11-20",
+   "noticeDays": 95,
+   "noticeBasis": "calendar",
+   "now": "2027-09-16"
+  },
+  {
+   "id": "G-0861",
+   "renewalDate": "2027-04-23",
+   "noticeDays": 61,
+   "noticeBasis": "calendar",
+   "now": "2027-04-28"
+  },
+  {
+   "id": "G-0862",
+   "renewalDate": "2028-03-03",
+   "noticeDays": 31,
+   "noticeBasis": "calendar",
+   "now": "2027-10-08"
+  },
+  {
+   "id": "G-0863",
+   "renewalDate": "2027-02-01",
+   "noticeDays": 20,
+   "noticeBasis": "business",
+   "now": "2027-02-05"
+  },
+  {
+   "id": "G-0864",
+   "renewalDate": "2027-09-12",
+   "noticeDays": 34,
+   "noticeBasis": "calendar",
+   "now": "2027-09-05"
+  },
+  {
+   "id": "G-0865",
+   "renewalDate": "2027-12-10",
+   "noticeDays": 9,
+   "noticeBasis": "business",
+   "now": "2027-12-19"
+  },
+  {
+   "id": "G-0866",
+   "renewalDate": "2028-05-12",
+   "noticeDays": 115,
+   "noticeBasis": "calendar",
+   "now": "2027-12-15"
+  },
+  {
+   "id": "G-0867",
+   "renewalDate": "2028-03-24",
+   "noticeDays": 35,
+   "noticeBasis": "calendar",
+   "now": "2028-01-10"
+  },
+  {
+   "id": "G-0868",
+   "renewalDate": "2027-06-07",
+   "noticeDays": 117,
+   "noticeBasis": "calendar",
+   "now": "2027-03-05"
+  },
+  {
+   "id": "G-0869",
+   "renewalDate": "2028-09-23",
+   "noticeDays": 41,
+   "noticeBasis": "calendar",
+   "now": "2028-05-26"
+  },
+  {
+   "id": "G-0870",
+   "renewalDate": "2028-02-15",
+   "noticeDays": 116,
+   "noticeBasis": "business",
+   "now": "2027-08-04"
+  },
+  {
+   "id": "G-0871",
+   "renewalDate": "2027-11-13",
+   "noticeDays": 87,
+   "noticeBasis": "calendar",
+   "now": "2027-10-02"
+  },
+  {
+   "id": "G-0872",
+   "renewalDate": "2028-02-18",
+   "noticeDays": 117,
+   "noticeBasis": "business",
+   "now": "2027-09-26"
+  },
+  {
+   "id": "G-0873",
+   "renewalDate": "2027-10-22",
+   "noticeDays": 113,
+   "noticeBasis": "calendar",
+   "now": "2027-04-08"
+  },
+  {
+   "id": "G-0874",
+   "renewalDate": "2027-12-20",
+   "noticeDays": 10,
+   "noticeBasis": "calendar",
+   "now": "2027-12-18"
+  },
+  {
+   "id": "G-0875",
+   "renewalDate": "2027-06-28",
+   "noticeDays": 9,
+   "noticeBasis": "calendar",
+   "now": "2027-03-29"
+  },
+  {
+   "id": "G-0876",
+   "renewalDate": "2027-10-06",
+   "noticeDays": 113,
+   "noticeBasis": "business",
+   "now": "2027-07-25"
+  },
+  {
+   "id": "G-0877",
+   "renewalDate": "2027-02-21",
+   "noticeDays": 58,
+   "noticeBasis": "calendar",
+   "now": "2027-01-27"
+  },
+  {
+   "id": "G-0878",
+   "renewalDate": "2028-01-09",
+   "noticeDays": 68,
+   "noticeBasis": "business",
+   "now": "2027-08-07"
+  },
+  {
+   "id": "G-0879",
+   "renewalDate": "2028-07-24",
+   "noticeDays": 5,
+   "noticeBasis": "business",
+   "now": "2028-02-03"
+  },
+  {
+   "id": "G-0880",
+   "renewalDate": "2028-10-09",
+   "noticeDays": 15,
+   "noticeBasis": "business",
+   "now": "2028-08-29"
+  },
+  {
+   "id": "G-0881",
+   "renewalDate": "2028-02-01",
+   "noticeDays": 85,
+   "noticeBasis": "business",
+   "now": "2027-10-03"
+  },
+  {
+   "id": "G-0882",
+   "renewalDate": "2027-09-04",
+   "noticeDays": 72,
+   "noticeBasis": "calendar",
+   "now": "2027-07-03"
+  },
+  {
+   "id": "G-0883",
+   "renewalDate": "2028-05-07",
+   "noticeDays": 76,
+   "noticeBasis": "business",
+   "now": "2028-03-17"
+  },
+  {
+   "id": "G-0884",
+   "renewalDate": "2028-02-08",
+   "noticeDays": 31,
+   "noticeBasis": "calendar",
+   "now": "2028-01-06"
+  },
+  {
+   "id": "G-0885",
+   "renewalDate": "2027-01-18",
+   "noticeDays": 112,
+   "noticeBasis": "business",
+   "now": "2026-12-02"
+  },
+  {
+   "id": "G-0886",
+   "renewalDate": "2028-07-10",
+   "noticeDays": 65,
+   "noticeBasis": "calendar",
+   "now": "2028-04-16"
+  },
+  {
+   "id": "G-0887",
+   "renewalDate": "2028-03-18",
+   "noticeDays": 13,
+   "noticeBasis": "business",
+   "now": "2028-03-09"
+  },
+  {
+   "id": "G-0888",
+   "renewalDate": "2027-08-04",
+   "noticeDays": 5,
+   "noticeBasis": "business",
+   "now": "2027-06-02"
+  },
+  {
+   "id": "G-0889",
+   "renewalDate": "2028-05-11",
+   "noticeDays": 22,
+   "noticeBasis": "business",
+   "now": "2027-12-05"
+  },
+  {
+   "id": "G-0890",
+   "renewalDate": "2028-09-21",
+   "noticeDays": 38,
+   "noticeBasis": "calendar",
+   "now": "2028-06-28"
+  },
+  {
+   "id": "G-0891",
+   "renewalDate": "2028-03-22",
+   "noticeDays": 46,
+   "noticeBasis": "calendar",
+   "now": "2028-02-05"
+  },
+  {
+   "id": "G-0892",
+   "renewalDate": "2028-08-12",
+   "noticeDays": 9,
+   "noticeBasis": "calendar",
+   "now": "2028-02-07"
+  },
+  {
+   "id": "G-0893",
+   "renewalDate": "2027-07-06",
+   "noticeDays": 49,
+   "noticeBasis": "business",
+   "now": "2027-03-29"
+  },
+  {
+   "id": "G-0894",
+   "renewalDate": "2028-03-06",
+   "noticeDays": 4,
+   "noticeBasis": "calendar",
+   "now": "2027-09-18"
+  },
+  {
+   "id": "G-0895",
+   "renewalDate": "2028-08-30",
+   "noticeDays": 80,
+   "noticeBasis": "calendar",
+   "now": "2028-03-10"
+  },
+  {
+   "id": "G-0896",
+   "renewalDate": "2028-10-27",
+   "noticeDays": 27,
+   "noticeBasis": "business",
+   "now": "2028-05-15"
+  },
+  {
+   "id": "G-0897",
+   "renewalDate": "2028-04-30",
+   "noticeDays": 6,
+   "noticeBasis": "calendar",
+   "now": "2027-11-19"
+  },
+  {
+   "id": "G-0898",
+   "renewalDate": "2028-04-09",
+   "noticeDays": 76,
+   "noticeBasis": "business",
+   "now": "2028-03-09"
+  },
+  {
+   "id": "G-0899",
+   "renewalDate": "2028-11-30",
+   "noticeDays": 93,
+   "noticeBasis": "business",
+   "now": "2028-06-23"
+  },
+  {
+   "id": "G-0900",
+   "renewalDate": "2027-10-01",
+   "noticeDays": 107,
+   "noticeBasis": "business",
+   "now": "2027-06-21"
+  },
+  {
+   "id": "G-0901",
+   "renewalDate": "2028-03-23",
+   "noticeDays": 108,
+   "noticeBasis": "calendar",
+   "now": "2028-01-29"
+  },
+  {
+   "id": "G-0902",
+   "renewalDate": "2028-05-30",
+   "noticeDays": 2,
+   "noticeBasis": "calendar",
+   "now": "2028-01-19"
+  },
+  {
+   "id": "G-0903",
+   "renewalDate": "2027-11-22",
+   "noticeDays": 18,
+   "noticeBasis": "calendar",
+   "now": "2027-09-27"
+  },
+  {
+   "id": "G-0904",
+   "renewalDate": "2027-11-26",
+   "noticeDays": 19,
+   "noticeBasis": "business",
+   "now": "2027-06-29"
+  },
+  {
+   "id": "G-0905",
+   "renewalDate": "2027-02-19",
+   "noticeDays": 84,
+   "noticeBasis": "business",
+   "now": "2027-01-30"
+  },
+  {
+   "id": "G-0906",
+   "renewalDate": "2027-02-24",
+   "noticeDays": 43,
+   "noticeBasis": "business",
+   "now": "2026-10-19"
+  },
+  {
+   "id": "G-0907",
+   "renewalDate": "2027-12-16",
+   "noticeDays": 119,
+   "noticeBasis": "calendar",
+   "now": "2027-12-15"
+  },
+  {
+   "id": "G-0908",
+   "renewalDate": "2027-03-22",
+   "noticeDays": 3,
+   "noticeBasis": "calendar",
+   "now": "2026-10-10"
+  },
+  {
+   "id": "G-0909",
+   "renewalDate": "2027-05-18",
+   "noticeDays": 83,
+   "noticeBasis": "calendar",
+   "now": "2026-11-08"
+  },
+  {
+   "id": "G-0910",
+   "renewalDate": "2028-07-24",
+   "noticeDays": 110,
+   "noticeBasis": "business",
+   "now": "2028-03-01"
+  },
+  {
+   "id": "G-0911",
+   "renewalDate": "2027-08-21",
+   "noticeDays": 61,
+   "noticeBasis": "calendar",
+   "now": "2027-05-19"
+  },
+  {
+   "id": "G-0912",
+   "renewalDate": "2028-08-30",
+   "noticeDays": 104,
+   "noticeBasis": "business",
+   "now": "2028-04-15"
+  },
+  {
+   "id": "G-0913",
+   "renewalDate": "2028-06-26",
+   "noticeDays": 60,
+   "noticeBasis": "business",
+   "now": "2028-02-25"
+  },
+  {
+   "id": "G-0914",
+   "renewalDate": "2027-11-05",
+   "noticeDays": 83,
+   "noticeBasis": "calendar",
+   "now": "2027-10-20"
+  },
+  {
+   "id": "G-0915",
+   "renewalDate": "2028-04-22",
+   "noticeDays": 116,
+   "noticeBasis": "business",
+   "now": "2028-03-24"
+  },
+  {
+   "id": "G-0916",
+   "renewalDate": "2028-10-14",
+   "noticeDays": 29,
+   "noticeBasis": "business",
+   "now": "2028-10-05"
+  },
+  {
+   "id": "G-0917",
+   "renewalDate": "2028-01-27",
+   "noticeDays": 96,
+   "noticeBasis": "business",
+   "now": "2027-08-14"
+  },
+  {
+   "id": "G-0918",
+   "renewalDate": "2027-03-26",
+   "noticeDays": 13,
+   "noticeBasis": "business",
+   "now": "2027-03-21"
+  },
+  {
+   "id": "G-0919",
+   "renewalDate": "2027-02-03",
+   "noticeDays": 78,
+   "noticeBasis": "business",
+   "now": "2026-09-16"
+  },
+  {
+   "id": "G-0920",
+   "renewalDate": "2027-02-21",
+   "noticeDays": 94,
+   "noticeBasis": "calendar",
+   "now": "2027-02-26"
+  },
+  {
+   "id": "G-0921",
+   "renewalDate": "2028-10-08",
+   "noticeDays": 112,
+   "noticeBasis": "business",
+   "now": "2028-07-17"
+  },
+  {
+   "id": "G-0922",
+   "renewalDate": "2028-01-01",
+   "noticeDays": 61,
+   "noticeBasis": "business",
+   "now": "2027-09-02"
+  },
+  {
+   "id": "G-0923",
+   "renewalDate": "2028-07-13",
+   "noticeDays": 76,
+   "noticeBasis": "business",
+   "now": "2028-06-16"
+  },
+  {
+   "id": "G-0924",
+   "renewalDate": "2028-08-09",
+   "noticeDays": 52,
+   "noticeBasis": "business",
+   "now": "2028-04-01"
+  },
+  {
+   "id": "G-0925",
+   "renewalDate": "2028-06-01",
+   "noticeDays": 27,
+   "noticeBasis": "business",
+   "now": "2028-03-03"
+  },
+  {
+   "id": "G-0926",
+   "renewalDate": "2028-06-14",
+   "noticeDays": 31,
+   "noticeBasis": "business",
+   "now": "2027-12-22"
+  },
+  {
+   "id": "G-0927",
+   "renewalDate": "2028-10-25",
+   "noticeDays": 29,
+   "noticeBasis": "business",
+   "now": "2028-08-18"
+  },
+  {
+   "id": "G-0928",
+   "renewalDate": "2028-09-05",
+   "noticeDays": 44,
+   "noticeBasis": "calendar",
+   "now": "2028-03-30"
+  },
+  {
+   "id": "G-0929",
+   "renewalDate": "2028-03-21",
+   "noticeDays": 65,
+   "noticeBasis": "business",
+   "now": "2027-11-07"
+  },
+  {
+   "id": "G-0930",
+   "renewalDate": "2028-07-14",
+   "noticeDays": 59,
+   "noticeBasis": "business",
+   "now": "2028-03-28"
+  },
+  {
+   "id": "G-0931",
+   "renewalDate": "2028-12-21",
+   "noticeDays": 18,
+   "noticeBasis": "business",
+   "now": "2028-06-05"
+  },
+  {
+   "id": "G-0932",
+   "renewalDate": "2028-12-12",
+   "noticeDays": 60,
+   "noticeBasis": "calendar",
+   "now": "2028-09-02"
+  },
+  {
+   "id": "G-0933",
+   "renewalDate": "2028-06-09",
+   "noticeDays": 106,
+   "noticeBasis": "calendar",
+   "now": "2028-05-05"
+  },
+  {
+   "id": "G-0934",
+   "renewalDate": "2028-04-17",
+   "noticeDays": 112,
+   "noticeBasis": "business",
+   "now": "2027-12-12"
+  },
+  {
+   "id": "G-0935",
+   "renewalDate": "2027-07-27",
+   "noticeDays": 13,
+   "noticeBasis": "calendar",
+   "now": "2027-05-11"
+  },
+  {
+   "id": "G-0936",
+   "renewalDate": "2027-09-30",
+   "noticeDays": 59,
+   "noticeBasis": "business",
+   "now": "2027-08-28"
+  },
+  {
+   "id": "G-0937",
+   "renewalDate": "2027-05-19",
+   "noticeDays": 2,
+   "noticeBasis": "business",
+   "now": "2027-02-25"
+  },
+  {
+   "id": "G-0938",
+   "renewalDate": "2027-04-27",
+   "noticeDays": 72,
+   "noticeBasis": "business",
+   "now": "2026-10-30"
+  },
+  {
+   "id": "G-0939",
+   "renewalDate": "2028-07-24",
+   "noticeDays": 117,
+   "noticeBasis": "business",
+   "now": "2028-07-12"
+  },
+  {
+   "id": "G-0940",
+   "renewalDate": "2028-11-30",
+   "noticeDays": 94,
+   "noticeBasis": "calendar",
+   "now": "2028-11-13"
+  },
+  {
+   "id": "G-0941",
+   "renewalDate": "2028-08-31",
+   "noticeDays": 31,
+   "noticeBasis": "calendar",
+   "now": "2028-02-15"
+  },
+  {
+   "id": "G-0942",
+   "renewalDate": "2027-09-05",
+   "noticeDays": 73,
+   "noticeBasis": "business",
+   "now": "2027-04-28"
+  },
+  {
+   "id": "G-0943",
+   "renewalDate": "2027-10-16",
+   "noticeDays": 23,
+   "noticeBasis": "business",
+   "now": "2027-09-15"
+  },
+  {
+   "id": "G-0944",
+   "renewalDate": "2027-01-18",
+   "noticeDays": 61,
+   "noticeBasis": "calendar",
+   "now": "2026-10-27"
+  },
+  {
+   "id": "G-0945",
+   "renewalDate": "2028-05-11",
+   "noticeDays": 67,
+   "noticeBasis": "business",
+   "now": "2028-01-06"
+  },
+  {
+   "id": "G-0946",
+   "renewalDate": "2027-01-15",
+   "noticeDays": 70,
+   "noticeBasis": "business",
+   "now": "2026-10-19"
+  },
+  {
+   "id": "G-0947",
+   "renewalDate": "2027-11-25",
+   "noticeDays": 42,
+   "noticeBasis": "business",
+   "now": "2027-11-01"
+  },
+  {
+   "id": "G-0948",
+   "renewalDate": "2027-01-24",
+   "noticeDays": 118,
+   "noticeBasis": "business",
+   "now": "2026-09-05"
+  },
+  {
+   "id": "G-0949",
+   "renewalDate": "2028-04-07",
+   "noticeDays": 20,
+   "noticeBasis": "calendar",
+   "now": "2027-12-10"
+  },
+  {
+   "id": "G-0950",
+   "renewalDate": "2027-07-19",
+   "noticeDays": 28,
+   "noticeBasis": "business",
+   "now": "2027-03-11"
+  },
+  {
+   "id": "G-0951",
+   "renewalDate": "2028-12-30",
+   "noticeDays": 7,
+   "noticeBasis": "calendar",
+   "now": "2028-07-25"
+  },
+  {
+   "id": "G-0952",
+   "renewalDate": "2027-07-18",
+   "noticeDays": 102,
+   "noticeBasis": "calendar",
+   "now": "2027-07-26"
+  },
+  {
+   "id": "G-0953",
+   "renewalDate": "2028-04-27",
+   "noticeDays": 74,
+   "noticeBasis": "calendar",
+   "now": "2027-11-27"
+  },
+  {
+   "id": "G-0954",
+   "renewalDate": "2027-09-28",
+   "noticeDays": 19,
+   "noticeBasis": "calendar",
+   "now": "2027-04-27"
+  },
+  {
+   "id": "G-0955",
+   "renewalDate": "2027-05-23",
+   "noticeDays": 29,
+   "noticeBasis": "calendar",
+   "now": "2027-03-25"
+  },
+  {
+   "id": "G-0956",
+   "renewalDate": "2028-03-23",
+   "noticeDays": 60,
+   "noticeBasis": "calendar",
+   "now": "2028-04-01"
+  },
+  {
+   "id": "G-0957",
+   "renewalDate": "2028-01-10",
+   "noticeDays": 105,
+   "noticeBasis": "business",
+   "now": "2027-07-08"
+  },
+  {
+   "id": "G-0958",
+   "renewalDate": "2028-12-30",
+   "noticeDays": 67,
+   "noticeBasis": "business",
+   "now": "2028-08-08"
+  },
+  {
+   "id": "G-0959",
+   "renewalDate": "2028-05-23",
+   "noticeDays": 106,
+   "noticeBasis": "business",
+   "now": "2027-12-05"
+  },
+  {
+   "id": "G-0960",
+   "renewalDate": "2027-11-11",
+   "noticeDays": 78,
+   "noticeBasis": "calendar",
+   "now": "2027-10-24"
+  },
+  {
+   "id": "G-0961",
+   "renewalDate": "2028-12-09",
+   "noticeDays": 36,
+   "noticeBasis": "business",
+   "now": "2028-07-16"
+  },
+  {
+   "id": "G-0962",
+   "renewalDate": "2027-04-22",
+   "noticeDays": 50,
+   "noticeBasis": "calendar",
+   "now": "2027-03-31"
+  },
+  {
+   "id": "G-0963",
+   "renewalDate": "2027-08-10",
+   "noticeDays": 12,
+   "noticeBasis": "business",
+   "now": "2027-04-28"
+  },
+  {
+   "id": "G-0964",
+   "renewalDate": "2028-11-01",
+   "noticeDays": 111,
+   "noticeBasis": "business",
+   "now": "2028-05-22"
+  },
+  {
+   "id": "G-0965",
+   "renewalDate": "2028-08-09",
+   "noticeDays": 105,
+   "noticeBasis": "calendar",
+   "now": "2028-03-10"
+  },
+  {
+   "id": "G-0966",
+   "renewalDate": "2027-05-02",
+   "noticeDays": 52,
+   "noticeBasis": "calendar",
+   "now": "2027-03-05"
+  },
+  {
+   "id": "G-0967",
+   "renewalDate": "2027-04-07",
+   "noticeDays": 72,
+   "noticeBasis": "calendar",
+   "now": "2026-11-24"
+  },
+  {
+   "id": "G-0968",
+   "renewalDate": "2028-11-28",
+   "noticeDays": 11,
+   "noticeBasis": "calendar",
+   "now": "2028-07-07"
+  },
+  {
+   "id": "G-0969",
+   "renewalDate": "2027-11-06",
+   "noticeDays": 66,
+   "noticeBasis": "calendar",
+   "now": "2027-10-14"
+  },
+  {
+   "id": "G-0970",
+   "renewalDate": "2028-08-02",
+   "noticeDays": 99,
+   "noticeBasis": "calendar",
+   "now": "2028-07-07"
+  },
+  {
+   "id": "G-0971",
+   "renewalDate": "2028-04-23",
+   "noticeDays": 24,
+   "noticeBasis": "calendar",
+   "now": "2027-12-19"
+  },
+  {
+   "id": "G-0972",
+   "renewalDate": "2027-03-17",
+   "noticeDays": 115,
+   "noticeBasis": "calendar",
+   "now": "2027-02-09"
+  },
+  {
+   "id": "G-0973",
+   "renewalDate": "2027-10-15",
+   "noticeDays": 60,
+   "noticeBasis": "calendar",
+   "now": "2027-07-18"
+  },
+  {
+   "id": "G-0974",
+   "renewalDate": "2028-11-29",
+   "noticeDays": 103,
+   "noticeBasis": "business",
+   "now": "2028-07-24"
+  },
+  {
+   "id": "G-0975",
+   "renewalDate": "2027-11-05",
+   "noticeDays": 77,
+   "noticeBasis": "business",
+   "now": "2027-06-02"
+  },
+  {
+   "id": "G-0976",
+   "renewalDate": "2027-01-20",
+   "noticeDays": 7,
+   "noticeBasis": "calendar",
+   "now": "2026-09-15"
+  },
+  {
+   "id": "G-0977",
+   "renewalDate": "2027-11-05",
+   "noticeDays": 74,
+   "noticeBasis": "calendar",
+   "now": "2027-07-28"
+  },
+  {
+   "id": "G-0978",
+   "renewalDate": "2027-02-07",
+   "noticeDays": 70,
+   "noticeBasis": "business",
+   "now": "2026-09-05"
+  },
+  {
+   "id": "G-0979",
+   "renewalDate": "2028-05-07",
+   "noticeDays": 82,
+   "noticeBasis": "business",
+   "now": "2027-12-10"
+  },
+  {
+   "id": "G-0980",
+   "renewalDate": "2027-07-04",
+   "noticeDays": 3,
+   "noticeBasis": "calendar",
+   "now": "2027-06-07"
+  },
+  {
+   "id": "G-0981",
+   "renewalDate": "2028-10-26",
+   "noticeDays": 109,
+   "noticeBasis": "calendar",
+   "now": "2028-08-12"
+  },
+  {
+   "id": "G-0982",
+   "renewalDate": "2028-01-25",
+   "noticeDays": 94,
+   "noticeBasis": "business",
+   "now": "2027-10-09"
+  },
+  {
+   "id": "G-0983",
+   "renewalDate": "2028-07-01",
+   "noticeDays": 2,
+   "noticeBasis": "calendar",
+   "now": "2027-12-27"
+  },
+  {
+   "id": "G-0984",
+   "renewalDate": "2027-06-09",
+   "noticeDays": 21,
+   "noticeBasis": "calendar",
+   "now": "2027-05-18"
+  },
+  {
+   "id": "G-0985",
+   "renewalDate": "2027-12-24",
+   "noticeDays": 99,
+   "noticeBasis": "business",
+   "now": "2027-08-26"
+  },
+  {
+   "id": "G-0986",
+   "renewalDate": "2027-12-03",
+   "noticeDays": 42,
+   "noticeBasis": "calendar",
+   "now": "2027-11-05"
+  },
+  {
+   "id": "G-0987",
+   "renewalDate": "2027-04-26",
+   "noticeDays": 73,
+   "noticeBasis": "calendar",
+   "now": "2027-01-06"
+  },
+  {
+   "id": "G-0988",
+   "renewalDate": "2027-09-10",
+   "noticeDays": 14,
+   "noticeBasis": "business",
+   "now": "2027-02-25"
+  },
+  {
+   "id": "G-0989",
+   "renewalDate": "2027-10-28",
+   "noticeDays": 31,
+   "noticeBasis": "business",
+   "now": "2027-07-16"
+  },
+  {
+   "id": "G-0990",
+   "renewalDate": "2027-05-22",
+   "noticeDays": 1,
+   "noticeBasis": "business",
+   "now": "2027-02-11"
+  },
+  {
+   "id": "G-0991",
+   "renewalDate": "2028-02-23",
+   "noticeDays": 56,
+   "noticeBasis": "calendar",
+   "now": "2027-08-26"
+  },
+  {
+   "id": "G-0992",
+   "renewalDate": "2028-06-06",
+   "noticeDays": 52,
+   "noticeBasis": "calendar",
+   "now": "2028-02-27"
+  },
+  {
+   "id": "G-0993",
+   "renewalDate": "2028-07-23",
+   "noticeDays": 68,
+   "noticeBasis": "calendar",
+   "now": "2028-06-07"
+  },
+  {
+   "id": "G-0994",
+   "renewalDate": "2028-01-05",
+   "noticeDays": 108,
+   "noticeBasis": "calendar",
+   "now": "2027-08-06"
+  },
+  {
+   "id": "G-0995",
+   "renewalDate": "2027-05-08",
+   "noticeDays": 33,
+   "noticeBasis": "calendar",
+   "now": "2027-03-30"
+  },
+  {
+   "id": "G-0996",
+   "renewalDate": "2028-02-29",
+   "noticeDays": 108,
+   "noticeBasis": "business",
+   "now": "2028-03-02"
+  },
+  {
+   "id": "G-0997",
+   "renewalDate": "2027-10-11",
+   "noticeDays": 109,
+   "noticeBasis": "calendar",
+   "now": "2027-05-28"
+  },
+  {
+   "id": "G-0998",
+   "renewalDate": "2028-08-09",
+   "noticeDays": 60,
+   "noticeBasis": "business",
+   "now": "2028-04-29"
+  },
+  {
+   "id": "G-0999",
+   "renewalDate": "2028-05-31",
+   "noticeDays": 37,
+   "noticeBasis": "calendar",
+   "now": "2028-05-08"
+  },
+  {
+   "id": "G-1000",
+   "renewalDate": "2028-05-12",
+   "noticeDays": 64,
+   "noticeBasis": "calendar",
+   "now": "2027-11-23"
+  }
+ ]
+}
