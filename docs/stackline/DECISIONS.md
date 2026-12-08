@@ -83,3 +83,10 @@ Each is a **default awaiting Shane**; numbers are `PHASE-2-PLAN.md`'s.
 | D-045 | **[2] Tool ids are slugs of vendor and product, `-2`, `-3` on a clash, over a uuid primary key.** | (b) uuid only. |
 | D-046 | **[3] One IANA zone per org turns the clock's instant into the civil `now`; UTC until set.** | (b) UTC for everyone. |
 | D-047 | **[4] A `Person` links to a `User` when their emails match, case folded.** | (b) an explicit link set by an admin. |
+
+## Decisions made in chat
+
+| ID | Decision | Who, when | Options |
+|---|---|---|---|
+| D-048 | **All 21 Decisions for Shane accepted as recommended; none changed.** These rows are no longer "awaiting Shane": D-007 and D-029 (modules), D-020 to D-028 and D-030 to D-032 (PRD Decisions 1 to 9 and 11 to 13), D-033 to D-036 (Phase 1 plan), D-044 to D-047 (Phase 2 plan). No worked example or fixture changes. | Shane, in this session's chat, 2026-12-08, after a walk-through of each decision with its options and Claude's recommendation | For each, the options listed in its row |
+| D-049 | **Phase 2 is built on Opus.** | Shane, same chat, 2026-12-08 | Fable for an unattended run through migrations and RLS; not yet |

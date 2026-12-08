@@ -1,5 +1,13 @@
 # NEXT
 
+## ▶ 2026-12-08, chat with Shane: all 21 decisions accepted
+
+Shane went through each Decision for Shane with its options and a recommendation, and accepted every recommendation
+(D-048). Phase 2 runs on Opus (D-049). No worked example, fixture or expected value changes. Phase 2 may start from
+`docs/stackline/PHASE-2-PLAN.md`.
+
+You: nothing more to decide before Phase 2.
+
 ## ▶ 2026-12-08 (scheduled run, nobody watching): stackline kicked off and Phase 1 built. Draft PRs #1 (`kickoff` → `main`) and #2 (`phase-1` → `kickoff`), neither merged. **Not deployed.**
 
 Shane's go: chat 2026-12-07, about 7:35 PM CT. Reading taken: the stored run prompt, as written; no questions asked.
