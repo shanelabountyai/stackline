@@ -13,6 +13,9 @@ describe('CSV reading', () => {
   it('reports an unterminated quote with the line it opened on', () => {
     expect(parseCsv('a,b\n1,"open\n2,3\n')).toEqual({ ok: false, line: 2 });
   });
+  it('a lone CR ends a line, and a quote after leading spaces opens a quoted field', () => {
+    expect(parseCsv('a,b\r1,  "x, y"\r')).toEqual({ ok: true, records: [{ line: 1, fields: ['a', 'b'] }, { line: 2, fields: ['1', 'x, y'] }] });
+  });
   it('a file without a trailing newline keeps its last record; a byte-order mark is dropped', () => {
     expect(parseCsv('﻿a\nb')).toEqual({ ok: true, records: [{ line: 1, fields: ['a'] }, { line: 2, fields: ['b'] }] });
   });
