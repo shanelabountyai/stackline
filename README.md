@@ -1,5 +1,38 @@
 # stackline
 
+**Martech Stack & Renewal Auditor.** A marketing-operations team's inventory of martech tools and contracts: vendor,
+product, capabilities from a taxonomy held as data, business owner, renewal date and notice period, seats bought,
+assigned and active, annual cost in integer cents, and the integrations between tools. From that it flags **overlap**
+(two active tools in one capability), **shelfware** (seats bought but unused, by thresholds held as data), **renewal
+risk** (inside the notice window with no owner decision) and **orphans** (no active owner), and produces a **renewal
+calendar** and a **consolidation scenario** (remove tools; see the run-rate removed, what can still be avoided before
+the notice deadlines, the integrations that break and the capabilities left uncovered). A messy CSV imports through a
+preview with per-row errors. Tool owners record keep / renegotiate / cut with a reason, and every decision is kept.
+
+> **stackline is a learning and portfolio project. It is not deployed and nobody has used it.** Every person, company,
+> vendor, product, price and address in it is invented; no real vendor's name, logo or price appears. Every threshold,
+> notice window, holiday list and category in it is an illustrative value chosen for the examples, not a benchmark or
+> a recommendation, and every savings figure is arithmetic on invented data, not a forecast. The AI assist runs on a
+> fake model with a fixture response and a template fallback: this repository makes no model call and holds no API
+> key. Nothing is sent: no email or chat message leaves it. Built by Lab Intelligence as a build-log project.
+
+**Status (2026-12-08):** specified, with the pure engines and golden fixtures on the `phase-1` branch. No schema, no
+pages and no demo data yet. The plan is `docs/stackline/IMPLEMENTATION_PLAN.md`.
+
+## Where things are
+
+`docs/stackline/` PRD, decisions and plans · `src/lib/stack/` pure engines · `config/stack/` illustrative rule data ·
+`fixtures/` golden cases · `tests/stack/` engine tests · `tools/` Python stdlib oracle · `CLAUDE.md` working rules ·
+`NEXT.md` session state.
+
+Engine commands (no database needed): `npm run test:stack`, `npm run stack:eval`, `npm run stack:lint`,
+`npm run fixtures:check`.
+
+## The template underneath
+
+Built on a tree copy of saas-foundation v1.7.0 (port 9400; `billing` removed), which supplies sign-in, orgs and
+roles, the audit log and the security invariants. The template's own README follows.
+
 > Cloned from saas-foundation v1.7.0. Port 9400. Upgrade with `npm run foundation:status`; template-owned paths are listed in the template's plan §3.2.
 
 A Next.js 16 + Prisma 7 + Postgres template with the parts every multi-tenant app rebuilds: magic-link sign-in with TOTP,
