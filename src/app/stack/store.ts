@@ -171,6 +171,9 @@ async function personOf(tx: Tx, ctx: OrgCtx): Promise<string | null> {
   return p?.id ?? null;
 }
 
+/** The signed-in user as a decision actor, for showing or hiding the decision form (the engine still decides). */
+export const viewerActor = (ctx: OrgCtx) => withOrg(ctx, async (tx) => ({ personId: await personOf(tx, ctx), role: ctx.role as TemplateRole }));
+
 /** A tool row of this org by id, or notFound() before any other answer (INV-01 to 04). */
 async function toolRow(tx: Tx, ctx: OrgCtx, id: string) {
   const t = await tx.stackTool.findFirst({ where: { orgId: ctx.orgId, id } });
