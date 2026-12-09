@@ -10,7 +10,8 @@
   with `import AxeBuilder from '@axe-core/playwright';`. Exit criterion 3 is not met until that scan passes.
 - **Built:** `e2e/stack-fixture.ts` (D-063), `e2e/stack-flow.spec.ts` (exit criteria 1 and 2), `e2e/stack-pages.spec.ts`
   (every stack page at 390 px, light and dark, no sideways scroll, screenshots into `test-results/`). Fixed in
-  `src/app/stack.css`: radios and checkboxes took the text-field height and padding and sat above their labels.
+  `src/app/stack.css`: radios and checkboxes took the text-field height and padding and sat above their labels; and the fact lists sized their label column to the longest label, which
+  scrolled the scenario page sideways with CI's fonts (first CI run on 0e0bdf7 failed on it).
 - **Gate, local:** `npm run test:e2e -- --workers=1`: `17 passed`; `npm run typecheck` exit 0; `npm run lint`
   `✖ 1 problem (0 errors, 1 warning)`, the template's; `foundation:drift` clean. Not run: full `npm test`.
 - **Seen, not fixed:** with 5 local workers, `demo.spec.ts` and `security-pages.spec.ts` both run the demo seed at once

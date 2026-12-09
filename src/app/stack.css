@@ -93,7 +93,7 @@ tr[data-severity="warning"] td:first-child { border-left: 3px solid var(--warn);
 .stk-panel { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 12px; margin-bottom: 12px; }
 .stk-panel > :first-child { margin-top: 0; }
 .stk-panel > :last-child { margin-bottom: 0; }
-.stk-facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 16px; margin: 0; }
+.stk-facts { display: grid; grid-template-columns: fit-content(50%) minmax(0, 1fr); gap: 4px 16px; margin: 0; }
 .stk-facts dt { color: var(--muted); }
 .stk-facts dd { margin: 0; }
 button.stk-primary { background: var(--accent); border-color: var(--accent); color: var(--surface); }
