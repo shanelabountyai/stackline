@@ -1,5 +1,22 @@
 # NEXT
 
+## ▶ 2026-12-08, Phase 3 step 3.3 built (Opus, Shane at the keyboard). Branch `phase-3`, draft PR #4 → `phase-2`.
+
+**Next: step 3.4 of `docs/stackline/PHASE-3-PLAN.md`** (import: paste or upload, preview, commit only when allowed).
+Run on Sonnet (D-057).
+
+- **Built:** `stack/tools/page.tsx` (inventory: every tool, active and retired, renewal status pill, owner, renewal date,
+  annual cost); `stack/tools/[slug]/page.tsx` (header with status, facts panel, findings panel with shelfware, orphan
+  and overlap, decision trail newest first with "superseded by #n", record-a-decision form only when `mayDecide`
+  allows, edit form for `org.update`); `viewerActor(ctx)` in the store; the empty-owner wrapper (D-061).
+- **Gate, local:** `npm run typecheck` exit 0; `npm run lint` exit 0 (`✖ 1 problem (0 errors, 1 warning)`, the
+  template's); `vitest run tests/integration/stack-store.test.ts tests/stack tests/invariants` exit 0,
+  `Test Files 35 passed (35)`, `Tests 310 passed | 26 skipped (336)`; `npm run build` exit 0 (routes
+  `/o/[org]/stack/tools` and `/o/[org]/stack/tools/[slug]` listed). The invariant FR-06 caught `await params` before
+  `requireOrg` on the tool page on the first run; fixed. Not run: full `npm test`, `test:e2e`, and no screenshot (no
+  stack data to render until the Phase 4 seed; step 3.8 takes them).
+- **You:** merge PR #3 (Phase 2) when ready; it touches migrations.
+
 ## ▶ 2026-12-08, Phase 3 steps 3.0 to 3.2 built (Opus, Shane at the keyboard). Branch `phase-3`, draft PR → `phase-2`.
 
 **Next: step 3.3 of `docs/stackline/PHASE-3-PLAN.md`** (inventory table and tool page), built to
