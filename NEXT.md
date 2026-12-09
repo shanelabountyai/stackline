@@ -1,5 +1,19 @@
 # NEXT
 
+## ▶ 2026-12-08, Phase 3 step 3.4 built (Sonnet, Shane at the keyboard). Branch `phase-3`, draft PR #4 → `phase-2`.
+
+**Next: step 3.5 of `docs/stackline/PHASE-3-PLAN.md`** (renewal calendar by month; scenario builder by query string,
+nothing saved). Run on Sonnet (D-057).
+
+- **Built:** `stack/import/page.tsx` (`org.update` only) and `form.tsx`: upload or paste, preview with file and per-row
+  errors and warnings, commit enabled only for an unchanged, clean preview (the server re-checks, D-026).
+- **Gate, local:** `npm run typecheck`, `npm run lint` (`✖ 1 problem (0 errors, 1 warning)`, the template's) and
+  `npm run build` exit 0 (route `/o/[org]/stack/import` listed); stack-store, `tests/stack` and invariants:
+  `Test Files 35 passed (35)`, `Tests 310 passed | 26 skipped (336)`; `stack:lint` 0 problems; `foundation:drift` clean.
+  Not run: full `npm test`, `test:e2e`, and the page was not exercised in a browser (no stack data until the Phase 4
+  seed; step 3.8's e2e covers the flow).
+- **You:** merge PR #3 (Phase 2) when ready; it touches migrations.
+
 ## ▶ 2026-12-08, Phase 3 step 3.3 built (Opus, Shane at the keyboard). Branch `phase-3`, draft PR #4 → `phase-2`.
 
 **Next: step 3.4 of `docs/stackline/PHASE-3-PLAN.md`** (import: paste or upload, preview, commit only when allowed).
