@@ -1,5 +1,22 @@
 # NEXT
 
+## ▶ 2026-12-08, Phase 3 steps 3.0 to 3.2 built (Opus, Shane at the keyboard). Branch `phase-3`, draft PR → `phase-2`.
+
+**Next: step 3.3 of `docs/stackline/PHASE-3-PLAN.md`** (inventory table and tool page), built to
+`docs/stackline/DESIGN-BRIEF.md` with the pieces in `src/app/o/[org]/stack/ui.tsx` (`StackPage`, `StatusPill`, `Money`,
+`ToolLink`, `namesOf`). Run on Sonnet (D-057).
+
+- **Built:** design brief (step 3.0, D-058) and `src/app/stack.css`; calendar `asOf` pins "now" (D-059, +1 integration
+  test); `StackPage` frame instead of a stack layout (D-060); dashboard with the four finding lists and count tiles;
+  org nav "Stack" link; org home redirects to the dashboard (template onboarding e2e assertion updated to match).
+- **Gate, local:** `npm run typecheck` exit 0; `npm run lint` exit 0 (`✖ 1 problem (0 errors, 1 warning)`, the template's
+  as before); `vitest run tests/integration/stack-store.test.ts tests/stack` exit 0, `Test Files 10 passed (10)`,
+  `Tests 117 passed (117)`; `npm run build` exit 0. Not run: full `npm test`, `test:e2e` (CI owns the sweep), and no
+  screenshot yet: there is no stack data to render until the Phase 4 seed; step 3.8 takes them.
+- **You:** the brief's three decisions (direction, dark mode, app-wide element styles) stand at their defaults unless you
+  change them.
+- **You:** merge PR #3 (Phase 2) when ready; it touches migrations.
+
 ## ▶ 2026-12-08, Phase 3 decisions answered. Branch `phase-3` (cut from `phase-2`), no code yet.
 
 PHASE-3-PLAN decision 1 is yes: add `@axe-core/playwright` (D-056); decisions 2 to 4 keep their defaults. Phase 3 runs
