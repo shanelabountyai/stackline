@@ -1,5 +1,22 @@
 # NEXT
 
+## ▶ 2026-12-08, Phase 3 step 3.8 built except the axe scan (Sonnet). Branch `phase-3`, draft PR #4 → `phase-2`.
+
+**Next: finish step 3.8 (the axe scan), then 3.9** (`PHASE-4-PLAN.md`, stop).
+
+- **You:** run `npm i -D @axe-core/playwright` (D-056). The session's permission check denied the install. Then add to
+  `check` in `e2e/stack-pages.spec.ts`: `const { violations } = await new AxeBuilder({ page }).analyze();` and
+  `expect(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(' ')).join(', ')}`), name).toEqual([]);`
+  with `import AxeBuilder from '@axe-core/playwright';`. Exit criterion 3 is not met until that scan passes.
+- **Built:** `e2e/stack-fixture.ts` (D-063), `e2e/stack-flow.spec.ts` (exit criteria 1 and 2), `e2e/stack-pages.spec.ts`
+  (every stack page at 390 px, light and dark, no sideways scroll, screenshots into `test-results/`). Fixed in
+  `src/app/stack.css`: radios and checkboxes took the text-field height and padding and sat above their labels.
+- **Gate, local:** `npm run test:e2e -- --workers=1`: `17 passed`; `npm run typecheck` exit 0; `npm run lint`
+  `✖ 1 problem (0 errors, 1 warning)`, the template's; `foundation:drift` clean. Not run: full `npm test`.
+- **Seen, not fixed:** with 5 local workers, `demo.spec.ts` and `security-pages.spec.ts` both run the demo seed at once
+  and one fails on `Org_slug_key`. Both are template specs; one worker passes.
+- **You:** merge PR #3 (Phase 2) when ready; it touches migrations.
+
 ## ▶ 2026-12-08, Phase 3 step 3.7 built (Sonnet, Shane at the keyboard). Branch `phase-3`, draft PR #4 → `phase-2`.
 
 **Next: step 3.8 of `docs/stackline/PHASE-3-PLAN.md`** (e2e for exit criteria 1 and 2 against a production build, and
