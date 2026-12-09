@@ -1,5 +1,20 @@
 # NEXT
 
+## ▶ 2026-12-08, Phase 3 step 3.7 built (Sonnet, Shane at the keyboard). Branch `phase-3`, draft PR #4 → `phase-2`.
+
+**Next: step 3.8 of `docs/stackline/PHASE-3-PLAN.md`** (e2e for exit criteria 1 and 2 against a production build, and
+the axe scan, `@axe-core/playwright` per D-056, on every stack page at 390 px). Run on Sonnet (D-057). The e2e needs
+stack data and screenshots are still owed.
+
+- **Built:** `src/app/stack/assist.ts` (flag and fake model); a capability suggestion on the import preview for each
+  unrecognised capability text; a renewal brief draft on an active tool's page; each labelled "fake model" or
+  "template". Off unless the keywords document has `"assist": true` (D-062).
+- **Gate, local:** `npm run typecheck`, `npm run lint` (`✖ 1 problem (0 errors, 1 warning)`, the template's) and
+  `npm run build` exit 0; stack-store, `tests/stack` and invariants: `Test Files 35 passed (35)`,
+  `Tests 311 passed | 26 skipped (337)`; `stack:lint`, `stack:eval`, `fixtures:check` and `foundation:drift` exit 0.
+  Not run: full `npm test`, `test:e2e`, no browser check.
+- **You:** merge PR #3 (Phase 2) when ready; it touches migrations.
+
 ## ▶ 2026-12-08, Phase 3 step 3.6 built (Sonnet, Shane at the keyboard). Branch `phase-3`, draft PR #4 → `phase-2`.
 
 **Next: step 3.7 of `docs/stackline/PHASE-3-PLAN.md`** (assist behind its flag: categorise suggestion on the import

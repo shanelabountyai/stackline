@@ -12,6 +12,7 @@ export default async function StackSettings({ params }: { params: Promise<{ org:
   return (
     <StackPage ctx={ctx} s={s} current="settings" title="Configuration">
       <p>Upload a whole document to replace one. It is checked with the other four and saved as a new version.</p>
+      <p className="stk-note">The assist (fake model and template, no provider) is off unless the keywords document has <code>&quot;assist&quot;: true</code>.</p>
       {KINDS.map((kind) => (
         <section key={kind} className="stk-panel" aria-labelledby={`cfg-${kind}`} data-kind={kind}>
           <h2 id={`cfg-${kind}`}>{kind}</h2>

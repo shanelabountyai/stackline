@@ -2,7 +2,8 @@ import { notFound } from 'next/navigation';
 import { requireOrg } from '@/core/authz/guards';
 import { can } from '@/core/authz/permissions';
 import { ActionForm } from '@/core/ui/action-form';
-import { DECISION_KINDS, MIN_REASON_LENGTH, currentDecision, formatMoney, mayDecide, orphanCode, overlap, renewalStatus, shelfware } from '@/lib/stack';
+import { DECISION_KINDS, MIN_REASON_LENGTH, currentDecision, formatMoney, mayDecide, orphanCode, overlap, renewalBrief, renewalStatus, shelfware } from '@/lib/stack';
+import { assistModel } from '@/app/stack/assist';
 import { stackView, viewerActor } from '@/app/stack/store';
 import { editTool, recordDecision } from '../../actions';
 import { Money, StackPage, StatusPill, namesOf, words } from '../../ui';
@@ -29,6 +30,9 @@ export default async function StackToolPage({ params }: { params: Promise<{ org:
   const supersededBy = new Map(s.decisions.filter((d) => d.supersedes !== null).map((d) => [d.supersedes!, d.seq]));
   const canDecide = t.status === 'active' && mayDecide(actor, t);
   const canEdit = can(ctx.role, 'org.update');
+
+  const model = t.status === 'active' ? assistModel(s.cfg) : null;
+  const brief = model && renewalBrief(s.inventory, s.decisions, t.id, s.cfg, model, s.now);
 
   const decideForm = canDecide ? (
     <section className="stk-panel" aria-labelledby="decide">
@@ -62,6 +66,13 @@ export default async function StackToolPage({ params }: { params: Promise<{ org:
       </p>
       <div className="stk-columns">
         <div>
+          {brief && (
+            <section className="stk-panel" aria-labelledby="brief">
+              <h2 id="brief">Renewal brief draft <span className="stk-chip">{words(brief.source)}</span></h2>
+              <pre className="stk-brief">{brief.text}</pre>
+              <p className="stk-note">A draft to read. It records no decision.</p>
+            </section>
+          )}
           {decideForm}
           <h2 id="trail">Decision trail</h2>
           {trail.length === 0 ? <p>No decisions recorded.</p> : (

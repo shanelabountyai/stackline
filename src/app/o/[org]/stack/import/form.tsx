@@ -1,10 +1,11 @@
 'use client';
 import Link from 'next/link';
 import { useState, useTransition } from 'react';
-import type { ImportIssue, ImportPreview } from '@/lib/stack';
+import type { CategoriseResult, ImportIssue, ImportPreview } from '@/lib/stack';
 import { Money, ToolLink, words } from '../ui';
 
-type Result = { error?: string; notice?: string; preview?: ImportPreview; slugs?: string[] };
+type Suggestions = Record<string, CategoriseResult>;
+type Result = { error?: string; notice?: string; preview?: ImportPreview; suggestions?: Suggestions; slugs?: string[] };
 type Action = (input: { csv: string }) => Promise<Result>;
 
 /** Not a <form action>: React resets a form after its action, and the CSV must survive from preview to commit. */
@@ -46,24 +47,25 @@ export function ImportForm({ slug, preview, commit }: { slug: string; preview: A
           </ul>
         )}
       </section>
-      {p && <Preview slug={slug} p={p} />}
+      {p && <Preview slug={slug} p={p} suggestions={result?.suggestions ?? {}} />}
     </>
   );
 }
 
-function Issue({ slug, issue, bad }: { slug: string; issue: ImportIssue; bad: boolean }) {
+function Issue({ slug, issue, bad, suggested }: { slug: string; issue: ImportIssue; bad: boolean; suggested?: CategoriseResult }) {
   return (
     <li>
       <span className={`stk-chip${bad ? ' stk-code-bad' : ''}`}>{bad ? 'error' : 'warning'}: {words(issue.code)}</span>
       {issue.column && ` in ${issue.column}`}
       {issue.piece && ` (“${issue.piece}”)`}
       {issue.ofLine !== undefined && ` (same tool as line ${issue.ofLine})`}
+      {suggested && <> · suggestion: <code>{suggested.capability}</code> <span className="stk-chip">{words(suggested.source)}</span></>}
       {issue.toolId && <> (already in the <Link href={`/o/${slug}/stack/tools/${issue.toolId}`}>inventory</Link>)</>}
     </li>
   );
 }
 
-function Preview({ slug, p }: { slug: string; p: ImportPreview }) {
+function Preview({ slug, p, suggestions }: { slug: string; p: ImportPreview; suggestions: Suggestions }) {
   const s = p.summary;
   return (
     <section aria-labelledby="preview">
@@ -71,6 +73,7 @@ function Preview({ slug, p }: { slug: string; p: ImportPreview }) {
       <p>{s.dataRows} data rows · {s.withErrors} with errors · {s.warnings} warnings · {s.ok} would be added</p>
       {p.fileErrors.map((f) => <p key={f.code} role="alert">File error: {words(f.code)} {f.columns?.join(', ')}{f.line !== undefined && `(line ${f.line})`}</p>)}
       {p.fileWarnings.map((f) => <p key={f.code} className="stk-note">File warning: {words(f.code)} {f.columns?.join(', ')} (ignored)</p>)}
+      {Object.keys(suggestions).length > 0 && <p className="stk-note">Suggestions change nothing. To accept one, put its id in the CSV and preview again.</p>}
       {p.rows.length > 0 && (
         <div className="stk-scroll">
           <table className="stk-rows">
@@ -87,7 +90,7 @@ function Preview({ slug, p }: { slug: string; p: ImportPreview }) {
                   <td data-label="Problems">
                     {r.errors.length + r.warnings.length === 0 ? 'none' : (
                       <ul className="stk-kinds">
-                        {r.errors.map((e, i) => <Issue key={`e${i}`} slug={slug} issue={e} bad />)}
+                        {r.errors.map((e, i) => <Issue key={`e${i}`} slug={slug} issue={e} bad suggested={e.piece === undefined ? undefined : suggestions[e.piece]} />)}
                         {r.warnings.map((w, i) => <Issue key={`w${i}`} slug={slug} issue={w} bad={false} />)}
                       </ul>
                     )}

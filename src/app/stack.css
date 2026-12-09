@@ -104,6 +104,7 @@ button.stk-danger { border-color: var(--bad); color: var(--bad); }
 .stk-index { display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 0; list-style: none; }
 .stk-kinds { padding: 0; list-style: none; }
 .stk-kinds li { padding: 4px 0; }
+.stk-brief { white-space: pre-wrap; overflow-wrap: anywhere; }
 .stk-doc { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; }
 .stk-short { width: 6em; }
 

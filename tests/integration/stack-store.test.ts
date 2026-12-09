@@ -1,5 +1,6 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { recordDecision } from '@/app/o/[org]/stack/actions';
+import { assistModel, suggestionsFor } from '@/app/stack/assist';
 import { civilDate, commitStackImport, decide, editStackTool, previewStackImport, saveConfigVersion, stackView } from '@/app/stack/store';
 import type { OrgCtx } from '@/core/authz/guards';
 import { dbSystem as db } from '@/core/db/system'; // fixtures run as the owner role (RLS enforce leg)
@@ -220,6 +221,23 @@ describe('import (exit criterion 4)', () => {
       ['mailorra-campaigns', 'sendquill-mail', 'pathwyre-pages'].map((toolId) => [{ code: 'DUPLICATE_TOOL', column: null, toolId }]),
     );
     expect([await db.stackTool.count(), await db.stackImportBatch.count()]).toEqual([3, 1]);
+  });
+});
+
+describe('the assist flag (D-062)', () => {
+  it('is off until the keywords document turns it on, and AI_ENABLED=0 overrides; suggestions cover unknown capability text only', async () => {
+    const { member } = await setup('assist', 9, { tools: false });
+    const owner = await member('owner', 'owner@example.test');
+    const csv = 'vendor,product,capabilities,renewal_date,notice_days,annual_cost,licence_model\nAcme,News,social posting;zzz,2027-06-01,30,100,flat\n';
+    const run = async (aiEnabled?: string) => {
+      const { cfg } = await stackView(owner);
+      return suggestionsFor(await previewStackImport(owner, csv), cfg, assistModel(cfg, aiEnabled));
+    };
+    expect(await run()).toEqual({});
+    const { raw } = await stackView(owner);
+    await saveConfigVersion(owner, 'keywords', { ...(raw.keywords as object), assist: true });
+    expect(await run()).toEqual({ 'social posting': { capability: 'social-publishing', source: 'template' } });
+    expect(await run('0')).toEqual({});
   });
 });
 
