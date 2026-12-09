@@ -54,6 +54,10 @@ export function civilDate(instant: Date, timeZone: string): string {
 export const zoneOf = (raw: RawConfig) => (raw.calendar as { timeZone?: unknown }).timeZone;
 const zoneOrUtc = (raw: RawConfig) => (typeof zoneOf(raw) === 'string' ? (zoneOf(raw) as string) : 'UTC');
 
+/** A pinned "now" (PHASE-3-PLAN decision 2, D-059): the calendar document's optional `asOf` date, or undefined. */
+export const asOfOf = (raw: RawConfig) => (raw.calendar as { asOf?: unknown }).asOf;
+const validAsOf = (d: unknown) => typeof d === 'string' && parseDate(d) !== null;
+
 export function validZone(z: unknown): boolean {
   if (typeof z !== 'string' || z === '') return false;
   try {
@@ -89,6 +93,8 @@ export type StackState = {
   raw: RawConfig;
   versions: Record<Kind, number>;
   now: string;
+  /** true when `now` comes from the calendar document's asOf, not the clock */
+  pinned: boolean;
   inventory: Inventory;
   decisions: DecisionEntry[];
   /** row id ↔ engine id (slug) for tools */
@@ -111,7 +117,8 @@ export async function loadStack(tx: Tx, orgId: string, instant: Date = clockNow(
     cfg,
     raw,
     versions,
-    now: civilDate(instant, zoneOrUtc(raw)),
+    now: validAsOf(asOfOf(raw)) ? (asOfOf(raw) as string) : civilDate(instant, zoneOrUtc(raw)),
+    pinned: validAsOf(asOfOf(raw)),
     inventory: {
       people: people.map((p): Person => ({ id: p.id, name: p.name, email: p.email, active: p.active })),
       tools: tools.map(
@@ -346,6 +353,8 @@ export async function saveConfigVersion(ctx: OrgCtx, kind: Kind, doc: unknown) {
     }
     const zone = kind === 'calendar' ? zoneOf({ ...raw, calendar: doc }) : undefined; // compiled above, so an object
     if (zone !== undefined && !validZone(zone)) throw new Refused('Not saved: timeZone is not an IANA time zone.');
+    const asOf = kind === 'calendar' ? asOfOf({ ...raw, calendar: doc }) : undefined;
+    if (asOf !== undefined && !validAsOf(asOf)) throw new Refused('Not saved: asOf is not a YYYY-MM-DD date.');
     const version = versions[kind] + 1;
     const json = doc as Prisma.InputJsonValue;
     const row = await tx.stackConfigVersion.create({ data: { orgId: ctx.orgId, kind, version, doc: json, sha256: sha256(JSON.stringify(doc)), createdById: ctx.userId } });

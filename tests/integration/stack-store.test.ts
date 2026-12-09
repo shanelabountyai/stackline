@@ -241,4 +241,15 @@ describe('the civil date at the edge (D-046)', () => {
     expect(await saveConfigVersion(owner, 'calendar', cal('America/Chicago'))).toEqual({ kind: 'calendar', version: 1 });
     expect((await stackView(owner, { now: instant })).now).toBe('2027-02-28');
   });
+
+  it('a calendar asOf pins now and says so; a malformed asOf is refused (D-059)', async () => {
+    const { member } = await setup('asof', 8, { tools: false });
+    const owner = await member('owner', 'owner@example.test');
+    const instant = at('2027-03-01T12:00:00Z');
+    expect(await stackView(owner, { now: instant })).toMatchObject({ now: '2027-03-01', pinned: false });
+    const cal = (asOf: string) => ({ weekend: ['sat', 'sun'], holidays: [], asOf });
+    await expect(saveConfigVersion(owner, 'calendar', cal('2027-02-30'))).rejects.toBeInstanceOf(Refused);
+    await saveConfigVersion(owner, 'calendar', cal('2027-01-15'));
+    expect(await stackView(owner, { now: instant })).toMatchObject({ now: '2027-01-15', pinned: true });
+  });
 });
