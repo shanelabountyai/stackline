@@ -1,5 +1,18 @@
 # NEXT
 
+## ▶ 2026-12-08, Phase 3 step 3.6 built (Sonnet, Shane at the keyboard). Branch `phase-3`, draft PR #4 → `phase-2`.
+
+**Next: step 3.7 of `docs/stackline/PHASE-3-PLAN.md`** (assist behind its flag: categorise suggestion on the import
+preview, renewal brief on the tool page, each labelled "fake model" or "template"). Run on Sonnet (D-057).
+
+- **Built:** `stack/settings/page.tsx` (`org.update` only: each current document with its version, folded) and
+  `form.tsx` (the chosen JSON file is read in the browser and posted to `saveConfigVersion`).
+- **Gate, local:** `npm run typecheck`, `npm run lint` (`✖ 1 problem (0 errors, 1 warning)`, the template's) and
+  `npm run build` exit 0 (route `/o/[org]/stack/settings` listed); stack-store, `tests/stack` and invariants:
+  `Test Files 35 passed (35)`, `Tests 310 passed | 26 skipped (336)`; `stack:lint` and `foundation:drift` exit 0.
+  Not run: full `npm test`, `test:e2e`, no browser check (step 3.8 covers it).
+- **You:** merge PR #3 (Phase 2) when ready; it touches migrations.
+
 ## ▶ 2026-12-08, Phase 3 step 3.5 built (Sonnet, Shane at the keyboard). Branch `phase-3`, draft PR #4 → `phase-2`.
 
 **Next: step 3.6 of `docs/stackline/PHASE-3-PLAN.md`** (configuration: current documents with versions, replace by
