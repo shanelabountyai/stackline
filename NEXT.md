@@ -13,6 +13,7 @@
   as before); `vitest run tests/integration/stack-store.test.ts tests/stack` exit 0, `Test Files 10 passed (10)`,
   `Tests 117 passed (117)`; `npm run build` exit 0. Not run: full `npm test`, `test:e2e` (CI owns the sweep), and no
   screenshot yet: there is no stack data to render until the Phase 4 seed; step 3.8 takes them.
+- **CI:** PR #4 run 48199756797 at `56ac004`: `ci (off)` pass (4m9s, includes the e2e with the updated onboarding spec), `modules-removed` pass.
 - **You:** the brief's three decisions (direction, dark mode, app-wide element styles) stand at their defaults unless you
   change them.
 - **You:** merge PR #3 (Phase 2) when ready; it touches migrations.
