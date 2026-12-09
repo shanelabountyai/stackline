@@ -1,5 +1,19 @@
 # NEXT
 
+## ▶ 2026-12-08, Phase 3 step 3.5 built (Sonnet, Shane at the keyboard). Branch `phase-3`, draft PR #4 → `phase-2`.
+
+**Next: step 3.6 of `docs/stackline/PHASE-3-PLAN.md`** (configuration: current documents with versions, replace by
+uploading JSON through `saveConfigVersion`). Run on Sonnet (D-057).
+
+- **Built:** `stack/calendar/page.tsx` (one section per month with its total) and `stack/scenario/page.tsx` (GET form,
+  picks in the query string, the PRD 9.2 outputs, nothing saved; no result panel until a tool is picked).
+- **Gate, local:** `npm run typecheck`, `npm run lint` (`✖ 1 problem (0 errors, 1 warning)`, the template's) and
+  `npm run build` exit 0 (both routes listed); `npm test -- tests/integration/stack-store.test.ts tests/stack
+  tests/invariants`: `Test Files 35 passed (35)`, `Tests 310 passed | 26 skipped (336)`; `stack:lint` 0 problems;
+  `foundation:drift` clean. Not run: full `npm test`, `test:e2e`, no browser check (no stack data until the Phase 4
+  seed; step 3.8 covers it).
+- **You:** merge PR #3 (Phase 2) when ready; it touches migrations.
+
 ## ▶ 2026-12-08, Phase 3 step 3.4 built (Sonnet, Shane at the keyboard). Branch `phase-3`, draft PR #4 → `phase-2`.
 
 **Next: step 3.5 of `docs/stackline/PHASE-3-PLAN.md`** (renewal calendar by month; scenario builder by query string,
