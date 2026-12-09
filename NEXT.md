@@ -1,5 +1,14 @@
 # NEXT
 
+## ▶ 2026-12-08, Phase 3 decisions answered. Branch `phase-3` (cut from `phase-2`), no code yet.
+
+PHASE-3-PLAN decision 1 is yes: add `@axe-core/playwright` (D-056); decisions 2 to 4 keep their defaults. Phase 3 runs
+on Sonnet (D-057). **Next: step 3.1 of `docs/stackline/PHASE-3-PLAN.md`.** Open a draft PR `phase-3` → `phase-2` with the
+first code commit.
+
+- **You:** merge PR #3 (Phase 2) when you are ready; it touches migrations, so the nightly loop leaves it.
+
+
 ## ▶ 2026-12-08, Phase 2 built (Opus, Shane at the keyboard). Branch `phase-2`, draft PR against `phase-1`. **Not deployed.**
 
 **Next: Phase 3 (UI), not started.** Its plan is `docs/stackline/PHASE-3-PLAN.md`; decision 1 there (add
