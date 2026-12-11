@@ -25,7 +25,7 @@ export async function seedStack(): Promise<string[]> {
   const printed = await seedDemo();
   const ref = loadReference();
   const raw = loadRawConfig();
-  // One org, so no asSystem (INV-32): Org and User carry no RLS (requireOrg reads Org the same way), and every stack row
+  // One org, so no system client (INV-32, D-074): Org and User carry no RLS (requireOrg reads Org the same way), and every stack row
   // is written inside withOrg, as the app writes them.
   const org = await db.org.findUniqueOrThrow({ where: { slug: DEMO_ORG }, select: { id: true, name: true } });
   const orgId = org.id;
