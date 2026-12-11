@@ -16,9 +16,11 @@ import {
 } from '@/lib/stack';
 import { readFileSync } from 'node:fs';
 import { loadRawConfig, loadReference } from './cases';
-import { DEMO_AS_OF, DEMO_DECISION, DEMO_SCENARIO } from './demo-constants';
+import { DEMO_AS_OF, DEMO_DECISION, DEMO_EMAIL, DEMO_SCENARIO } from './demo-constants';
 
-const inv = loadReference();
+const ref = loadReference();
+// The people as the seed stores them: two take a demo user's email (D-068). Only the import preview reads emails.
+const inv = { ...ref, people: ref.people.map((p) => ({ ...p, email: DEMO_EMAIL[p.id] ?? p.email })) };
 const cfg = compileConfig(loadRawConfig());
 const now = DEMO_AS_OF;
 const name = (id: string) => inv.tools.find((t) => t.id === id)?.product ?? id;
@@ -61,7 +63,7 @@ line(`  retired with: ${sc.result.retiredWith.join(', ') || 'none'}; capability 
 // The IM file (PRD 11.2) previewed in the seeded org, against its stored tools, as the import page does (D-052).
 const im = (JSON.parse(readFileSync('fixtures/golden/import.json', 'utf8')) as { file: string }).file;
 const pv = previewImport(im, cfg.taxonomy, inv.people, inv.tools).summary;
-const fresh = previewImport(im, cfg.taxonomy, inv.people).summary;
+const fresh = previewImport(im, cfg.taxonomy, ref.people).summary;
 line(`import IM file in an org with no tools (IM-10): ${fresh.dataRows} data rows · ${fresh.withErrors} with errors · ${fresh.warnings} warnings · ${fresh.ok} would be added`);
 line(`import IM file in the seeded org: ${pv.dataRows} data rows · ${pv.withErrors} with errors · ${pv.warnings} warnings · ${pv.ok} would be added · commit ${pv.commitAllowed ? 'allowed' : 'blocked'}`);
 

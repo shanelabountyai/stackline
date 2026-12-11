@@ -4,7 +4,9 @@ import { db } from '@/core/db'; // importing it is what refuses a cloud database
 import { withOrg } from '@/core/db/rls';
 import type { Prisma } from '@/generated/prisma/client';
 import { loadRawConfig, loadReference } from './cases';
-import { DEMO_AS_OF } from './demo-constants';
+import { DEMO_AS_OF, DEMO_EMAIL } from './demo-constants';
+
+export { DEMO_EMAIL };
 import { seedDemo } from '../seed-demo';
 
 // The stackline demo seed (PHASE-4-PLAN step 4.2). Runs the template's demo seed first (idempotent; the only script that
@@ -15,8 +17,6 @@ import { seedDemo } from '../seed-demo';
 // honesty rule 3); `stack:demo-numbers` prints what the dashboard will show.
 
 export const DEMO_ORG = 'acme';
-/** Reference people who sign in: their person rows take a template demo user's email, so the decision form finds them. */
-export const DEMO_EMAIL: Readonly<Record<string, string>> = { 'p-ana': 'admin@acme.demo.test', 'p-ben': 'member@acme.demo.test' };
 
 const toDb = (civil: string) => new Date(`${civil}T00:00:00Z`); // as src/app/stack/store.ts stores a civil date
 const sha256 = (s: string) => createHash('sha256').update(s).digest('hex');
