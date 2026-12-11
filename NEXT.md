@@ -1,5 +1,34 @@
 # NEXT
 
+## ▶ 2026-12-11, Phase 4 built on PHASE-4-PLAN's defaults (scheduled run, nobody watching, Opus). Branch `phase-4`, draft PR #5 → `phase-3`. **Not deployed.**
+
+**Next: nothing in this phase.** Phase 4 is the last phase in `IMPLEMENTATION_PLAN.md`; its four exit criteria pass in
+CI. What remains is Shane's: reviews and merges of the stacked PRs, and his own closeout pieces (D-071).
+
+- **Built:** `npm run stack:demo-numbers` (pure, prints every quoted figure, D-073); `npm run seed:stack` /
+  `seed:stack:test` (template demo seed, then the PRD 4.3 inventory in Acme Studio, `asOf` 2027-03-01, idempotent,
+  no `asSystem`, D-068 to D-072, D-074); `tests/integration/stack-seed.test.ts` (3 tests); `docs/DEMO.md` (7 steps);
+  `e2e/stack-demo.spec.ts` (D-075); README product sections (scope-honesty block unchanged); `docs/stackline/CLOSEOUT.md`.
+- **Decided:** D-068 to D-073 (plan defaults), D-074 to D-077 (build). D-077 corrects D-076: the seeded org previews
+  the PRD 11.2 file as `9 data rows · 9 with errors · 7 warnings · 0 would be added`.
+- **Exit criteria:** (1) seed idempotent and refuses a cloud database: `stack-seed.test.ts`, 3 pass in CI; (2) the demo
+  script end to end on seeded data: `stack-demo.spec.ts` passes in CI; (3) every README and DEMO.md number names
+  `npm run stack:demo-numbers`, `npm run stack:eval` or `tools/oracle.py --check`; (4) CI green.
+- **CI:** PR #5 run 48878988813 at `d9e4934`: `ci (off)` success (vitest `Test Files 54 passed (54)`, `Tests 506
+  passed | 26 skipped (532)`; Playwright `18 passed (28.7s)`), `modules-removed` success. Three earlier runs on
+  this branch failed and were fixed: 48877022588 (INV-32 read a seed comment as an `asSystem` call), 48877556266 (the
+  demo spec clicked Mail before the inventory loaded), 48878232806 (the quoted import figure was wrong, D-077).
+- **Gate, this cloud session:** `npm ci` exit 1 (`prisma generate`, `binaries.prisma.sh` 403, D-011); `npm run lint`
+  exit 0 (`✖ 1 problem (0 errors, 1 warning)`, the template's); `stack:lint` `18 files under src/lib/stack, 0
+  problems`; `stack:eval` `56 cases, 56 match, 0 differ`; `fixtures:check` `10 files, 0 problems`; oracle `1000 cases,
+  seed 20261208; cases match; answers match`; `test:stack` `Tests 107 passed (107)`; `foundation:drift` clean;
+  `typecheck` exit 1 (192 errors, all the missing generated client); `npm run build` exit 1 (`Can't resolve
+  '@/generated/prisma/enums'`). Not run here: `npm test`, `test:e2e` (no client, no Postgres 17); CI ran them.
+- **You:** merge PR #3 (Phase 2) when ready; it touches migrations, so the nightly loop leaves it.
+- **You:** add port 9400 to `~/.claude/CLAUDE.md`'s port table if it is not there (D-003; a cloud run cannot read it).
+- **You:** if you want them, the executive brief, LinkedIn drafts and cost review are yours to write (D-071).
+- **You:** try the demo on your laptop: `npm run seed:stack`, `DEMO_MODE=1 npm run dev`, then `docs/DEMO.md`.
+
 ## ▶ 2026-12-11, Phase 3 finished (scheduled run, nobody watching, Opus). Branch `phase-3`, draft PR #4 → `phase-2`.
 
 **Next: Phase 4 on branch `phase-4`** (built in the same run on `PHASE-4-PLAN.md`'s defaults; see that branch's
