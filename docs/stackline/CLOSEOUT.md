@@ -27,9 +27,9 @@ Judgment calls are rows D-001 to D-077 of `docs/stackline/DECISIONS.md`.
 | A second implementation agrees on business days | `python3 -I tools/oracle.py --check`: `oracle: self-tests pass; 1000 cases, seed 20261208; cases match; answers match` |
 | The engine unit tests pass | `npm run test:stack`: `Tests 107 passed (107)` |
 | The template is unedited | `npm run foundation:drift`: `foundation:drift: clean against v1.7.0 (modules removed: billing)` |
-| Schema, store, invariants, seed | CI vitest (see the Phase 4 pull request for the run and its counts) |
+| Schema, store, invariants, seed | CI vitest on PR #5, run 48878988813 at `d9e4934`: `Test Files 54 passed (54)`, `Tests 506 passed \| 26 skipped (532)`, including `tests/integration/stack-seed.test.ts (3 tests)` |
 | The flows, the figures, 390 px and the axe scan | CI Playwright on PR #4: run 48875097739 at `c77f5eb`, `17 passed`; axe reported 0 violations on 8 stack pages in light and dark (D-067) |
-| The demo script works on the seeded data | `e2e/stack-demo.spec.ts` in CI on PR #5 |
+| The demo script works on the seeded data | same run: Playwright `18 passed (28.7s)`, including `stack-demo.spec.ts › the demo script on the seeded Acme Studio inventory` |
 | Every quoted figure | `npm run stack:demo-numbers` (output below) |
 
 `npm run stack:demo-numbers`, as printed in this session:
