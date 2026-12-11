@@ -37,6 +37,7 @@ test('the demo script on the seeded Acme Studio inventory', async ({ page }) => 
 
   // 2. The renewal at risk.
   await tabs(page).getByRole('link', { name: 'Inventory' }).click();
+  await expect(page).toHaveURL(/\/stack\/tools$/); // the dashboard links Mail too: wait for the inventory
   await page.getByRole('main').getByRole('link', { name: 'Mail', exact: true }).click();
   await expect(page.getByRole('heading', { level: 1, name: 'Mail' })).toBeVisible();
   await expect(page.getByRole('definition').filter({ hasText: '2027-03-02' })).toBeVisible();
@@ -75,6 +76,7 @@ test('the demo script on the seeded Acme Studio inventory', async ({ page }) => 
   await demoSignIn(page, 'member@acme.demo.test');
   await expect(tabs(page).getByRole('link', { name: 'Import' })).toHaveCount(0);
   await tabs(page).getByRole('link', { name: 'Inventory' }).click();
+  await expect(page).toHaveURL(/\/stack\/tools$/); // the dashboard links Mail too: wait for the inventory
   await page.getByRole('main').getByRole('link', { name: 'Mail', exact: true }).click();
   const rows = page.getByRole('table').filter({ hasText: 'Newest first' }).locator('tbody tr');
   const before = await rows.count();
