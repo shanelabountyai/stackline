@@ -1,5 +1,28 @@
 # NEXT
 
+## ▶ 2026-12-11, Phase 3 finished (scheduled run, nobody watching, Opus). Branch `phase-3`, draft PR #4 → `phase-2`.
+
+**Next: Phase 4 on branch `phase-4`** (built in the same run on `PHASE-4-PLAN.md`'s defaults; see that branch's
+`NEXT.md`). Phase 3 is done.
+
+- **Built:** step 3.8's axe scan. `@axe-core/playwright` 4.14.1 is a dev dependency (D-056, D-065); `check` in
+  `e2e/stack-pages.spec.ts` runs `new AxeBuilder({ page }).analyze()` on every stack page at 390 px, light and dark,
+  with `expect.soft` so one run reports every page (D-066). **Result: 0 violations on 8 pages × 2 schemes (16 scans)**,
+  so no style or markup change was needed (D-067). Step 3.9: `docs/stackline/PHASE-4-PLAN.md`, defaults D-068 to D-073.
+- **Decided in chat:** Shane confirmed PRD section 17 defaults 1 to 13 (D-064); PRD section 17 says so. No engine change.
+- **CI:** run 48875097739 at `c77f5eb`: `ci (off)` success (vitest `Test Files 53 passed (53)`, `Tests 503 passed |
+  26 skipped (529)`; Playwright `17 passed (32.9s)`, including both `stack pages at 390 px` tests with the scan),
+  `modules-removed` success.
+- **Gate, this cloud session:** `npm ci` exit 1 (`prisma generate`: `binaries.prisma.sh` 403 from the agent proxy,
+  D-011; packages installed). `npm run lint` exit 0 (`✖ 1 problem (0 errors, 1 warning)`, the template's);
+  `npm run stack:lint` `stack:lint: 18 files under src/lib/stack, 0 problems`; `npm run stack:eval` `stack:eval: 56
+  cases, 56 match, 0 differ`; `npm run fixtures:check` `fixtures:check: 10 files, 0 problems`; `python3 -I
+  tools/oracle.py --check` `oracle: self-tests pass; 1000 cases, seed 20261208; cases match; answers match`;
+  `npm run test:stack` `Tests 107 passed (107)`; `npm run foundation:drift` `clean against v1.7.0 (modules removed:
+  billing)`. `npm run typecheck` exit 2 (191 errors, all from the missing generated client). Not run here: `npm test`,
+  `npm run build`, `npm run test:e2e` (no Prisma client, no Postgres 17); CI ran them.
+- **You:** merge PR #3 (Phase 2) when ready; it touches migrations.
+
 ## ▶ 2026-12-08, Phase 3 step 3.8 built except the axe scan (Sonnet). Branch `phase-3`, draft PR #4 → `phase-2`.
 
 **Next: finish step 3.8 (the axe scan), then 3.9** (`PHASE-4-PLAN.md`, stop).
