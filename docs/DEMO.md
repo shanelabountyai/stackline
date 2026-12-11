@@ -71,11 +71,12 @@ scenario can be shared as a link; nothing is saved. It shows (`stack:demo-number
 ## 5. A messy import (ops lead)
 
 Open **Import** and paste the PRD 11.2 example file (the `file` field of `fixtures/golden/import.json`) into **Or paste
-CSV text**, then **Preview**. In this org the preview reads **9 data rows · 9 with errors · 3 warnings · 0 would be
-added** (`stack:demo-numbers`, the second `import` line): six rows have the errors PRD 11.2 describes (the first `import`
-line: in an org with no tools, 6 with errors and 3 would be added), and the three rows that
-would otherwise be clean name tools already in the inventory, so they are refused as duplicates (D-052). **Commit
-import** stays disabled, and nothing has been written. (The fix-and-commit path is shown on an empty org by
+CSV text**, then **Preview**. In this org the preview reads **9 data rows · 9 with errors · 7 warnings · 0 would be
+added** (`stack:demo-numbers`, the second `import` line). Most of the file's rows describe tools this org already holds, so they
+are refused as duplicates (D-052, D-077) on top of the errors PRD 11.2 describes, and owner emails that are not on
+record here are warned about: in this org Ana Ruiz and Ben Okafor are on record under their demo sign-in addresses
+(D-068). On an org with no tools the same file previews as 6 with errors and 3 would be added (the first `import`
+line). **Commit import** stays disabled, and nothing has been written. (The fix-and-commit path is shown on an empty org by
 `e2e/stack-flow.spec.ts`.)
 
 ## 6. The configuration

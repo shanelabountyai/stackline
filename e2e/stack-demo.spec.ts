@@ -65,7 +65,7 @@ test('the demo script on the seeded Acme Studio inventory', async ({ page }) => 
   await tabs(page).getByRole('link', { name: 'Import' }).click();
   await page.getByLabel('Or paste CSV text').fill(IM);
   await page.getByRole('button', { name: 'Preview' }).click();
-  await expect(page.getByText('9 data rows · 9 with errors · 3 warnings · 0 would be added')).toBeVisible();
+  await expect(page.getByText('9 data rows · 9 with errors · 7 warnings · 0 would be added')).toBeVisible();
   await expect(page.getByRole('button', { name: 'Commit import' })).toBeDisabled();
 
   // 6. The configuration.

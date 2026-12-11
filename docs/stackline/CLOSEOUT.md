@@ -15,7 +15,7 @@ files or commits in this repository.
 | 3 | `phase-3`, #4 → `phase-2` | The pages: dashboard, inventory and tool page, import, calendar, scenario, configuration, the assist behind its flag; the design brief; e2e for the import-to-decision flow, the figures, and 390 px with an axe scan |
 | 4 | `phase-4`, #5 → `phase-3` | `npm run seed:stack`, `npm run stack:demo-numbers`, `docs/DEMO.md`, the demo e2e, the README, this note |
 
-Judgment calls are rows D-001 to D-076 of `docs/stackline/DECISIONS.md`.
+Judgment calls are rows D-001 to D-077 of `docs/stackline/DECISIONS.md`.
 
 ## What was checked, and how
 
@@ -44,7 +44,7 @@ orphans: 2
 calendar: active tools renewing up to 2027-08-28: $93,600.00
 scenario remove=sendquill: run-rate $18,000.00, avoidable $18,000.00, locked in $0.00
 import IM file in an org with no tools (IM-10): 9 data rows · 6 with errors · 3 warnings · 3 would be added
-import IM file in the seeded org: 9 data rows · 9 with errors · 3 warnings · 0 would be added · commit blocked
+import IM file in the seeded org: 9 data rows · 9 with errors · 7 warnings · 0 would be added · commit blocked
 after Ben Okafor records "renegotiate" on Mail: ACCEPTED, Mail decided, 0 at risk or missed
 ```
 
