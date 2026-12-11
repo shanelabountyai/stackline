@@ -1,8 +1,9 @@
+import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 import { stackOrg } from './stack-fixture';
 
-// Phase 3 exit criterion 3, in part: every stack page at 390 px, light and dark, has no sideways page scroll.
-// Not yet covered: the automated axe scan (D-056), which waits for @axe-core/playwright to be installed.
+// Phase 3 exit criterion 3: every stack page at 390 px, light and dark, has no sideways page scroll, and an automated
+// axe scan (@axe-core/playwright, D-056) reports no violations. A scan, not an audit: it checks what axe's rules check.
 test.use({ viewport: { width: 390, height: 844 } });
 
 for (const colorScheme of ['light', 'dark'] as const) {
@@ -16,6 +17,8 @@ for (const colorScheme of ['light', 'dark'] as const) {
       await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
       expect(await page.evaluate(() => document.documentElement.scrollWidth), `${name}: page width`).toBeLessThanOrEqual(390);
       await page.screenshot({ path: info.outputPath(`${name}.png`), fullPage: true });
+      const { violations } = await new AxeBuilder({ page }).analyze();
+      expect.soft(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(' ')).join(', ')}`), name).toEqual([]);
     };
 
     await check('dashboard', '/');
