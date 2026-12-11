@@ -611,7 +611,9 @@ active, so no orphan finding; status from RN-01.
 - That the invented vendor and product names belong to no real company. They were made up for this document and not
   searched against any register.
 - Port 9400 against the owner's port table, which is on his machine.
-- Accessibility, keyboard use and small-screen layout: no UI exists yet.
+- Accessibility, keyboard use and small-screen layout. Since Phase 3: an automated axe scan reports 0 violations on
+  the 8 stack pages at 390 px, light and dark, and no page scrolls sideways (D-067). No screen reader or keyboard
+  walk-through has been done, and a scan is not an audit.
 
 ## 16. Acceptance criteria
 
@@ -640,6 +642,8 @@ The product as a whole (after Phase 4) is accepted when:
 ## 17. Decisions for Shane
 
 Each has a default in force, recorded in `DECISIONS.md`. Accepting the defaults needs no reply.
+
+**Confirmed by Shane, 2026-12-11 (D-064):** every default below, 1 to 13, is in force as written.
 
 1. **Roles.** (a) Template roles as in section 12: admin = ops lead, member = tool owner and finance partner, owner =
    CMO; a tool owner decides on their own tools. (b) Finance partner as `scorekeeper` so they can be given a write
