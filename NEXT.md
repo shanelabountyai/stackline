@@ -1,5 +1,13 @@
 # NEXT
 
+## ▶ 2026-12-14, cost review recorded (D-078). Branch `phase-4`.
+
+Nothing left to build. Cost review done: nothing deployed, nothing can bill; the template cron in `vercel.json` is
+the one thing to turn off if stackline is ever deployed.
+
+- **You:** merge PR #3 (Phase 2; migrations), then #4 and #5.
+- **You:** exec brief and LinkedIn drafts are still open (D-071). Record their artifact URLs here when they exist.
+
 ## ▶ 2026-12-11, Phase 4 built on PHASE-4-PLAN's defaults (scheduled run, nobody watching, Opus). Branch `phase-4`, draft PR #5 → `phase-3`. **Not deployed.**
 
 **Next: nothing in this phase.** Phase 4 is the last phase in `IMPLEMENTATION_PLAN.md`; its four exit criteria pass in
