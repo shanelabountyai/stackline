@@ -6,7 +6,8 @@ Nothing left to build. Cost review done: nothing deployed, nothing can bill; the
 the one thing to turn off if stackline is ever deployed.
 
 - **You:** merge PR #3 (Phase 2; migrations), then #4 and #5.
-- **You:** exec brief and LinkedIn drafts are still open (D-071). Record their artifact URLs here when they exist.
+- Exec brief done 2026-12-14: https://claude.ai/artifact/ARCe8oYE8Bp4mnw9Rhiie5 (private; share it yourself). Its first-person closing sections are drafts: edit them.
+- **You:** LinkedIn drafts are still open (D-071); add them to the Ledger and record the URL here.
 
 ## ▶ 2026-12-11, Phase 4 built on PHASE-4-PLAN's defaults (scheduled run, nobody watching, Opus). Branch `phase-4`, draft PR #5 → `phase-3`. **Not deployed.**
 
