@@ -1,5 +1,146 @@
 # NEXT
 
+## ▶ 2026-12-11, Phase 3 finished (scheduled run, nobody watching, Opus). Branch `phase-3`, draft PR #4 → `phase-2`.
+
+**Next: Phase 4 on branch `phase-4`** (built in the same run on `PHASE-4-PLAN.md`'s defaults; see that branch's
+`NEXT.md`). Phase 3 is done.
+
+- **Built:** step 3.8's axe scan. `@axe-core/playwright` 4.14.1 is a dev dependency (D-056, D-065); `check` in
+  `e2e/stack-pages.spec.ts` runs `new AxeBuilder({ page }).analyze()` on every stack page at 390 px, light and dark,
+  with `expect.soft` so one run reports every page (D-066). **Result: 0 violations on 8 pages × 2 schemes (16 scans)**,
+  so no style or markup change was needed (D-067). Step 3.9: `docs/stackline/PHASE-4-PLAN.md`, defaults D-068 to D-073.
+- **Decided in chat:** Shane confirmed PRD section 17 defaults 1 to 13 (D-064); PRD section 17 says so. No engine change.
+- **CI:** run 48875097739 at `c77f5eb`: `ci (off)` success (vitest `Test Files 53 passed (53)`, `Tests 503 passed |
+  26 skipped (529)`; Playwright `17 passed (32.9s)`, including both `stack pages at 390 px` tests with the scan),
+  `modules-removed` success.
+- **Gate, this cloud session:** `npm ci` exit 1 (`prisma generate`: `binaries.prisma.sh` 403 from the agent proxy,
+  D-011; packages installed). `npm run lint` exit 0 (`✖ 1 problem (0 errors, 1 warning)`, the template's);
+  `npm run stack:lint` `stack:lint: 18 files under src/lib/stack, 0 problems`; `npm run stack:eval` `stack:eval: 56
+  cases, 56 match, 0 differ`; `npm run fixtures:check` `fixtures:check: 10 files, 0 problems`; `python3 -I
+  tools/oracle.py --check` `oracle: self-tests pass; 1000 cases, seed 20261208; cases match; answers match`;
+  `npm run test:stack` `Tests 107 passed (107)`; `npm run foundation:drift` `clean against v1.7.0 (modules removed:
+  billing)`. `npm run typecheck` exit 2 (191 errors, all from the missing generated client). Not run here: `npm test`,
+  `npm run build`, `npm run test:e2e` (no Prisma client, no Postgres 17); CI ran them.
+- **You:** merge PR #3 (Phase 2) when ready; it touches migrations.
+
+## ▶ 2026-12-08, Phase 3 step 3.8 built except the axe scan (Sonnet). Branch `phase-3`, draft PR #4 → `phase-2`.
+
+**Next: finish step 3.8 (the axe scan), then 3.9** (`PHASE-4-PLAN.md`, stop).
+
+- **You:** run `npm i -D @axe-core/playwright` (D-056). The session's permission check denied the install. Then add to
+  `check` in `e2e/stack-pages.spec.ts`: `const { violations } = await new AxeBuilder({ page }).analyze();` and
+  `expect(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(' ')).join(', ')}`), name).toEqual([]);`
+  with `import AxeBuilder from '@axe-core/playwright';`. Exit criterion 3 is not met until that scan passes.
+- **Built:** `e2e/stack-fixture.ts` (D-063), `e2e/stack-flow.spec.ts` (exit criteria 1 and 2), `e2e/stack-pages.spec.ts`
+  (every stack page at 390 px, light and dark, no sideways scroll, screenshots into `test-results/`). Fixed in
+  `src/app/stack.css`: radios and checkboxes took the text-field height and padding and sat above their labels; and the fact lists sized their label column to the longest label, which
+  scrolled the scenario page sideways with CI's fonts (first CI run on 0e0bdf7 failed on it).
+- **Gate, local:** `npm run test:e2e -- --workers=1`: `17 passed`; `npm run typecheck` exit 0; `npm run lint`
+  `✖ 1 problem (0 errors, 1 warning)`, the template's; `foundation:drift` clean. Not run: full `npm test`.
+- **Seen, not fixed:** with 5 local workers, `demo.spec.ts` and `security-pages.spec.ts` both run the demo seed at once
+  and one fails on `Org_slug_key`. Both are template specs; one worker passes.
+- **You:** merge PR #3 (Phase 2) when ready; it touches migrations.
+
+## ▶ 2026-12-08, Phase 3 step 3.7 built (Sonnet, Shane at the keyboard). Branch `phase-3`, draft PR #4 → `phase-2`.
+
+**Next: step 3.8 of `docs/stackline/PHASE-3-PLAN.md`** (e2e for exit criteria 1 and 2 against a production build, and
+the axe scan, `@axe-core/playwright` per D-056, on every stack page at 390 px). Run on Sonnet (D-057). The e2e needs
+stack data and screenshots are still owed.
+
+- **Built:** `src/app/stack/assist.ts` (flag and fake model); a capability suggestion on the import preview for each
+  unrecognised capability text; a renewal brief draft on an active tool's page; each labelled "fake model" or
+  "template". Off unless the keywords document has `"assist": true` (D-062).
+- **Gate, local:** `npm run typecheck`, `npm run lint` (`✖ 1 problem (0 errors, 1 warning)`, the template's) and
+  `npm run build` exit 0; stack-store, `tests/stack` and invariants: `Test Files 35 passed (35)`,
+  `Tests 311 passed | 26 skipped (337)`; `stack:lint`, `stack:eval`, `fixtures:check` and `foundation:drift` exit 0.
+  Not run: full `npm test`, `test:e2e`, no browser check.
+- **You:** merge PR #3 (Phase 2) when ready; it touches migrations.
+
+## ▶ 2026-12-08, Phase 3 step 3.6 built (Sonnet, Shane at the keyboard). Branch `phase-3`, draft PR #4 → `phase-2`.
+
+**Next: step 3.7 of `docs/stackline/PHASE-3-PLAN.md`** (assist behind its flag: categorise suggestion on the import
+preview, renewal brief on the tool page, each labelled "fake model" or "template"). Run on Sonnet (D-057).
+
+- **Built:** `stack/settings/page.tsx` (`org.update` only: each current document with its version, folded) and
+  `form.tsx` (the chosen JSON file is read in the browser and posted to `saveConfigVersion`).
+- **Gate, local:** `npm run typecheck`, `npm run lint` (`✖ 1 problem (0 errors, 1 warning)`, the template's) and
+  `npm run build` exit 0 (route `/o/[org]/stack/settings` listed); stack-store, `tests/stack` and invariants:
+  `Test Files 35 passed (35)`, `Tests 310 passed | 26 skipped (336)`; `stack:lint` and `foundation:drift` exit 0.
+  Not run: full `npm test`, `test:e2e`, no browser check (step 3.8 covers it).
+- **You:** merge PR #3 (Phase 2) when ready; it touches migrations.
+
+## ▶ 2026-12-08, Phase 3 step 3.5 built (Sonnet, Shane at the keyboard). Branch `phase-3`, draft PR #4 → `phase-2`.
+
+**Next: step 3.6 of `docs/stackline/PHASE-3-PLAN.md`** (configuration: current documents with versions, replace by
+uploading JSON through `saveConfigVersion`). Run on Sonnet (D-057).
+
+- **Built:** `stack/calendar/page.tsx` (one section per month with its total) and `stack/scenario/page.tsx` (GET form,
+  picks in the query string, the PRD 9.2 outputs, nothing saved; no result panel until a tool is picked).
+- **Gate, local:** `npm run typecheck`, `npm run lint` (`✖ 1 problem (0 errors, 1 warning)`, the template's) and
+  `npm run build` exit 0 (both routes listed); `npm test -- tests/integration/stack-store.test.ts tests/stack
+  tests/invariants`: `Test Files 35 passed (35)`, `Tests 310 passed | 26 skipped (336)`; `stack:lint` 0 problems;
+  `foundation:drift` clean. Not run: full `npm test`, `test:e2e`, no browser check (no stack data until the Phase 4
+  seed; step 3.8 covers it).
+- **You:** merge PR #3 (Phase 2) when ready; it touches migrations.
+
+## ▶ 2026-12-08, Phase 3 step 3.4 built (Sonnet, Shane at the keyboard). Branch `phase-3`, draft PR #4 → `phase-2`.
+
+**Next: step 3.5 of `docs/stackline/PHASE-3-PLAN.md`** (renewal calendar by month; scenario builder by query string,
+nothing saved). Run on Sonnet (D-057).
+
+- **Built:** `stack/import/page.tsx` (`org.update` only) and `form.tsx`: upload or paste, preview with file and per-row
+  errors and warnings, commit enabled only for an unchanged, clean preview (the server re-checks, D-026).
+- **Gate, local:** `npm run typecheck`, `npm run lint` (`✖ 1 problem (0 errors, 1 warning)`, the template's) and
+  `npm run build` exit 0 (route `/o/[org]/stack/import` listed); stack-store, `tests/stack` and invariants:
+  `Test Files 35 passed (35)`, `Tests 310 passed | 26 skipped (336)`; `stack:lint` 0 problems; `foundation:drift` clean.
+  Not run: full `npm test`, `test:e2e`, and the page was not exercised in a browser (no stack data until the Phase 4
+  seed; step 3.8's e2e covers the flow).
+- **You:** merge PR #3 (Phase 2) when ready; it touches migrations.
+
+## ▶ 2026-12-08, Phase 3 step 3.3 built (Opus, Shane at the keyboard). Branch `phase-3`, draft PR #4 → `phase-2`.
+
+**Next: step 3.4 of `docs/stackline/PHASE-3-PLAN.md`** (import: paste or upload, preview, commit only when allowed).
+Run on Sonnet (D-057).
+
+- **Built:** `stack/tools/page.tsx` (inventory: every tool, active and retired, renewal status pill, owner, renewal date,
+  annual cost); `stack/tools/[slug]/page.tsx` (header with status, facts panel, findings panel with shelfware, orphan
+  and overlap, decision trail newest first with "superseded by #n", record-a-decision form only when `mayDecide`
+  allows, edit form for `org.update`); `viewerActor(ctx)` in the store; the empty-owner wrapper (D-061).
+- **Gate, local:** `npm run typecheck` exit 0; `npm run lint` exit 0 (`✖ 1 problem (0 errors, 1 warning)`, the
+  template's); `vitest run tests/integration/stack-store.test.ts tests/stack tests/invariants` exit 0,
+  `Test Files 35 passed (35)`, `Tests 310 passed | 26 skipped (336)`; `npm run build` exit 0 (routes
+  `/o/[org]/stack/tools` and `/o/[org]/stack/tools/[slug]` listed). The invariant FR-06 caught `await params` before
+  `requireOrg` on the tool page on the first run; fixed. Not run: full `npm test`, `test:e2e`, and no screenshot (no
+  stack data to render until the Phase 4 seed; step 3.8 takes them).
+- **You:** merge PR #3 (Phase 2) when ready; it touches migrations.
+
+## ▶ 2026-12-08, Phase 3 steps 3.0 to 3.2 built (Opus, Shane at the keyboard). Branch `phase-3`, draft PR → `phase-2`.
+
+**Next: step 3.3 of `docs/stackline/PHASE-3-PLAN.md`** (inventory table and tool page), built to
+`docs/stackline/DESIGN-BRIEF.md` with the pieces in `src/app/o/[org]/stack/ui.tsx` (`StackPage`, `StatusPill`, `Money`,
+`ToolLink`, `namesOf`). Run on Sonnet (D-057).
+
+- **Built:** design brief (step 3.0, D-058) and `src/app/stack.css`; calendar `asOf` pins "now" (D-059, +1 integration
+  test); `StackPage` frame instead of a stack layout (D-060); dashboard with the four finding lists and count tiles;
+  org nav "Stack" link; org home redirects to the dashboard (template onboarding e2e assertion updated to match).
+- **Gate, local:** `npm run typecheck` exit 0; `npm run lint` exit 0 (`✖ 1 problem (0 errors, 1 warning)`, the template's
+  as before); `vitest run tests/integration/stack-store.test.ts tests/stack` exit 0, `Test Files 10 passed (10)`,
+  `Tests 117 passed (117)`; `npm run build` exit 0. Not run: full `npm test`, `test:e2e` (CI owns the sweep), and no
+  screenshot yet: there is no stack data to render until the Phase 4 seed; step 3.8 takes them.
+- **CI:** PR #4 run 48199756797 at `56ac004`: `ci (off)` pass (4m9s, includes the e2e with the updated onboarding spec), `modules-removed` pass.
+- **You:** the brief's three decisions (direction, dark mode, app-wide element styles) stand at their defaults unless you
+  change them.
+- **You:** merge PR #3 (Phase 2) when ready; it touches migrations.
+
+## ▶ 2026-12-08, Phase 3 decisions answered. Branch `phase-3` (cut from `phase-2`), no code yet.
+
+PHASE-3-PLAN decision 1 is yes: add `@axe-core/playwright` (D-056); decisions 2 to 4 keep their defaults. Phase 3 runs
+on Sonnet (D-057). **Next: step 3.1 of `docs/stackline/PHASE-3-PLAN.md`.** Open a draft PR `phase-3` → `phase-2` with the
+first code commit.
+
+- **You:** merge PR #3 (Phase 2) when you are ready; it touches migrations, so the nightly loop leaves it.
+
+
 ## ▶ 2026-12-08, Phase 2 built (Opus, Shane at the keyboard). Branch `phase-2`, draft PR against `phase-1`. **Not deployed.**
 
 **Next: Phase 3 (UI), not started.** Its plan is `docs/stackline/PHASE-3-PLAN.md`; decision 1 there (add

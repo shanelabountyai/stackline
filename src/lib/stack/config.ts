@@ -22,6 +22,7 @@ export const shelfwareSchema = z.object({
 });
 export const keywordsSchema = z.object({
   illustrative: z.boolean().optional(),
+  assist: z.boolean().optional(), // the assist's flag, off when absent (D-062)
   rules: z.array(z.object({ phrases: z.array(z.string().min(1)).min(1), capability: z.string() })),
 });
 

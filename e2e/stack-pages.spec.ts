@@ -1,0 +1,37 @@
+import AxeBuilder from '@axe-core/playwright';
+import { expect, test } from '@playwright/test';
+import { stackOrg } from './stack-fixture';
+
+// Phase 3 exit criterion 3: every stack page at 390 px, light and dark, has no sideways page scroll, and an automated
+// axe scan (@axe-core/playwright, D-056) reports no violations. A scan, not an audit: it checks what axe's rules check.
+test.use({ viewport: { width: 390, height: 844 } });
+
+for (const colorScheme of ['light', 'dark'] as const) {
+  test(`stack pages at 390 px, ${colorScheme}`, async ({ page, context }, info) => {
+    const org = await stackOrg({ tools: true, assist: true });
+    await org.signIn(context, 'ana.ruiz@example.com', 'admin');
+    await page.emulateMedia({ colorScheme });
+
+    const check = async (name: string, path: string) => {
+      if (path) await page.goto(`${org.base}${path === '/' ? '' : path}`);
+      await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+      expect(await page.evaluate(() => document.documentElement.scrollWidth), `${name}: page width`).toBeLessThanOrEqual(390);
+      await page.screenshot({ path: info.outputPath(`${name}.png`), fullPage: true });
+      const { violations } = await new AxeBuilder({ page }).analyze();
+      expect.soft(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(' ')).join(', ')}`), name).toEqual([]);
+    };
+
+    await check('dashboard', '/');
+    await check('inventory', '/tools');
+    await check('tool', '/tools/sendquill');
+    await expect(page.getByRole('heading', { name: /^Renewal brief draft/ })).toContainText(/fake model|template/);
+    await check('calendar', '/calendar');
+    await check('scenario', '/scenario?remove=sendquill');
+    await check('import', '/import');
+    await page.getByLabel('Or paste CSV text').fill('Vendor,Product,Capabilities,Owner Email,Renewal Date,Notice Days,Notice Basis,Annual Cost,Licence Model,Auto Renew\nExample,Tool,podcasting,,2027-07-01,30,calendar,100,flat,no\n');
+    await page.getByRole('button', { name: 'Preview' }).click();
+    await expect(page.getByRole('heading', { name: 'Preview' })).toBeVisible();
+    await check('import-preview', '');
+    await check('settings', '/settings');
+  });
+}

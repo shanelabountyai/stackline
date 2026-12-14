@@ -1,5 +1,6 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { recordDecision } from '@/app/o/[org]/stack/actions';
+import { assistModel, suggestionsFor } from '@/app/stack/assist';
 import { civilDate, commitStackImport, decide, editStackTool, previewStackImport, saveConfigVersion, stackView } from '@/app/stack/store';
 import type { OrgCtx } from '@/core/authz/guards';
 import { dbSystem as db } from '@/core/db/system'; // fixtures run as the owner role (RLS enforce leg)
@@ -223,6 +224,23 @@ describe('import (exit criterion 4)', () => {
   });
 });
 
+describe('the assist flag (D-062)', () => {
+  it('is off until the keywords document turns it on, and AI_ENABLED=0 overrides; suggestions cover unknown capability text only', async () => {
+    const { member } = await setup('assist', 9, { tools: false });
+    const owner = await member('owner', 'owner@example.test');
+    const csv = 'vendor,product,capabilities,renewal_date,notice_days,annual_cost,licence_model\nAcme,News,social posting;zzz,2027-06-01,30,100,flat\n';
+    const run = async (aiEnabled?: string) => {
+      const { cfg } = await stackView(owner);
+      return suggestionsFor(await previewStackImport(owner, csv), cfg, assistModel(cfg, aiEnabled));
+    };
+    expect(await run()).toEqual({});
+    const { raw } = await stackView(owner);
+    await saveConfigVersion(owner, 'keywords', { ...(raw.keywords as object), assist: true });
+    expect(await run()).toEqual({ 'social posting': { capability: 'social-publishing', source: 'template' } });
+    expect(await run('0')).toEqual({});
+  });
+});
+
 describe('the civil date at the edge (D-046)', () => {
   it('turns an instant into the zone’s date on both sides of midnight', () => {
     expect(civilDate(at('2027-03-01T05:59:59Z'), 'America/Chicago')).toBe('2027-02-28');
@@ -240,5 +258,16 @@ describe('the civil date at the edge (D-046)', () => {
     await expect(saveConfigVersion(owner, 'calendar', cal('Mars/Olympus'))).rejects.toBeInstanceOf(Refused);
     expect(await saveConfigVersion(owner, 'calendar', cal('America/Chicago'))).toEqual({ kind: 'calendar', version: 1 });
     expect((await stackView(owner, { now: instant })).now).toBe('2027-02-28');
+  });
+
+  it('a calendar asOf pins now and says so; a malformed asOf is refused (D-059)', async () => {
+    const { member } = await setup('asof', 8, { tools: false });
+    const owner = await member('owner', 'owner@example.test');
+    const instant = at('2027-03-01T12:00:00Z');
+    expect(await stackView(owner, { now: instant })).toMatchObject({ now: '2027-03-01', pinned: false });
+    const cal = (asOf: string) => ({ weekend: ['sat', 'sun'], holidays: [], asOf });
+    await expect(saveConfigVersion(owner, 'calendar', cal('2027-02-30'))).rejects.toBeInstanceOf(Refused);
+    await saveConfigVersion(owner, 'calendar', cal('2027-01-15'));
+    expect(await stackView(owner, { now: instant })).toMatchObject({ now: '2027-01-15', pinned: true });
   });
 });

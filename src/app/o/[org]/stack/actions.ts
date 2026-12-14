@@ -4,7 +4,9 @@ import { z } from 'zod';
 import { orgAction, ref } from '@/core/authz/action';
 import type { OrgCtx } from '@/core/authz/guards';
 import { Refused } from '@/core/errors';
-import { KINDS, commitStackImport as commit, decide, editStackTool as edit, previewStackImport as preview, saveConfigVersion as save } from '@/app/stack/store';
+import { assistModel, suggestionsFor } from '@/app/stack/assist';
+import { KINDS, commitStackImport as commit, decide, editStackTool as edit, previewStackImport as preview, saveConfigVersion as save, stackView } from '@/app/stack/store';
+import type { ImportPreview } from '@/lib/stack';
 
 // PHASE-2-PLAN 2.5. Role checks are PRD 12's: import, tool edits and configuration need org.update (owner, admin); a
 // decision needs only membership, and the engine answers NOT_ALLOWED to a member who does not own the tool. Fields are
@@ -15,13 +17,21 @@ const text = (max: number) => z.string().max(max);
 const csv = z.object({ csv: text(1_000_000) });
 const refresh = (ctx: OrgCtx) => revalidatePath(`/o/${ctx.slug}/stack`, 'layout');
 
+async function suggest(ctx: OrgCtx, p: ImportPreview) {
+  const { cfg } = await stackView(ctx);
+  return suggestionsFor(p, cfg, assistModel(cfg));
+}
+
 /** Returns what a commit would write and why rows are refused. Writes nothing. */
-export const previewImport = orgAction('org.update', csv, async (ctx, i) => ({ preview: await preview(ctx, i.csv) }));
+export const previewImport = orgAction('org.update', csv, async (ctx, i) => {
+  const p = await preview(ctx, i.csv);
+  return { preview: p, suggestions: await suggest(ctx, p) };
+});
 
 /** All or nothing (D-026): refused, with the preview, unless every row is clean. */
 export const commitImport = orgAction('org.update', csv, async (ctx, i) => {
   const r = await commit(ctx, i.csv);
-  if (!r.committed) return { error: `Not imported: ${r.preview.summary.withErrors} row(s) with errors.`, preview: r.preview };
+  if (!r.committed) return { error: `Not imported: ${r.preview.summary.withErrors} row(s) with errors.`, preview: r.preview, suggestions: await suggest(ctx, r.preview) };
   refresh(ctx);
   return { notice: `Imported ${r.slugs.length} tool(s).`, preview: r.preview, slugs: r.slugs };
 });
