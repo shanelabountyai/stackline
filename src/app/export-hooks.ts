@@ -7,6 +7,13 @@ import type { ExportTable } from '@/core/tenancy/export';
 //   { name: 'Booking', rows: (tx, orgId) => tx.booking.findMany({ where: { orgId }, select: { id: true, startsAt: true } }) },
 export const exportTables: readonly ExportTable[] = [
   ...moduleExportTables,
+  // stackline (Phase 2). None holds a sealed column or a token hash.
+  { name: 'StackPerson', rows: (tx, orgId) => tx.stackPerson.findMany({ where: { orgId }, orderBy: { email: 'asc' } }) },
+  { name: 'StackTool', rows: (tx, orgId) => tx.stackTool.findMany({ where: { orgId }, orderBy: { slug: 'asc' } }) },
+  { name: 'StackIntegration', rows: (tx, orgId) => tx.stackIntegration.findMany({ where: { orgId }, orderBy: { id: 'asc' } }) },
+  { name: 'StackDecision', rows: (tx, orgId) => tx.stackDecision.findMany({ where: { orgId }, orderBy: { seq: 'asc' } }) },
+  { name: 'StackImportBatch', rows: (tx, orgId) => tx.stackImportBatch.findMany({ where: { orgId }, orderBy: { committedAt: 'asc' } }) },
+  { name: 'StackConfigVersion', rows: (tx, orgId) => tx.stackConfigVersion.findMany({ where: { orgId }, orderBy: [{ kind: 'asc' }, { version: 'asc' }] }) },
 ];
 
 // An org-owned table left out on purpose, with the reason. INV-34 fails on any model with an orgId column that is in

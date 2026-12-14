@@ -1,0 +1,109 @@
+// stackline's own tables (PHASE-2-PLAN 2.1). Clone-owned. CLAUDE.md rule 3: facts only. No status, deadline,
+// days-left, finding or savings column; tests/stack/structure.test.ts scans for one. The contract and capabilities are
+// columns of Tool (one current contract per tool), and the org's time zone is a field of its calendar document (D-050).
+
+/// A person who may own a tool (PRD 4.2). Linked to a sign-in when the emails match (D-047); the email is stored
+/// lower-cased so that match is an equality.
+model StackPerson {
+  id     String     @id @default(uuid()) @db.Uuid
+  orgId  String     @db.Uuid
+  org    Org        @relation(fields: [orgId], references: [id], onDelete: Cascade)
+  name   String
+  email  String
+  active Boolean    @default(true)
+  owns   StackTool[]
+
+  @@unique([orgId, email])
+}
+
+/// A tool and its one current contract (PRD 4.2). `slug` is the engine's tool id and the URL key (D-045); it never
+/// changes after creation. `retired` is a fact someone sets, not a computed status.
+model StackTool {
+  id              String       @id @default(uuid()) @db.Uuid
+  orgId           String       @db.Uuid
+  org             Org          @relation(fields: [orgId], references: [id], onDelete: Cascade)
+  slug            String
+  vendor          String
+  product         String
+  retired         Boolean      @default(false)
+  capabilities    String[] // taxonomy ids, sorted, no duplicates
+  ownerId         String?      @db.Uuid
+  owner           StackPerson? @relation(fields: [ownerId], references: [id], onDelete: SetNull)
+  licenceModel    String // per_seat | flat (CHECK)
+  seatsPurchased  Int?
+  seatsAssigned   Int?
+  seatsActive     Int?
+  renewalDate     DateTime     @db.Date
+  noticeDays      Int
+  noticeBasis     String // calendar | business (CHECK)
+  autoRenew       Boolean
+  annualCostCents Int
+  createdAt       DateTime     @default(now()) @db.Timestamptz(6)
+  integrationsOut StackIntegration[] @relation("from")
+  integrationsIn  StackIntegration[] @relation("to")
+  decisions       StackDecision[]
+
+  @@unique([orgId, slug])
+}
+
+model StackIntegration {
+  id         String    @id @default(uuid()) @db.Uuid
+  orgId      String    @db.Uuid
+  fromToolId String    @db.Uuid
+  from       StackTool @relation("from", fields: [fromToolId], references: [id], onDelete: Cascade)
+  toToolId   String    @db.Uuid
+  to         StackTool @relation("to", fields: [toToolId], references: [id], onDelete: Cascade)
+  label      String
+
+  @@index([orgId])
+}
+
+/// Append-only (CLAUDE.md rule 4): a trigger refuses UPDATE and DELETE while the org exists. Only
+/// src/app/stack/store.ts inserts. `seq` counts per org; the current decision is the highest seq for a tool and date.
+model StackDecision {
+  id            String    @id @default(uuid()) @db.Uuid
+  orgId         String    @db.Uuid
+  org           Org       @relation(fields: [orgId], references: [id], onDelete: Cascade)
+  seq           Int
+  toolId        String    @db.Uuid
+  tool          StackTool @relation(fields: [toolId], references: [id], onDelete: Cascade)
+  renewalDate   DateTime  @db.Date
+  kind          String // keep | renegotiate | cut (CHECK)
+  reason        String
+  actorPersonId String?   @db.Uuid // no FK: the trail outlives a removed person
+  actorUserId   String    @db.Uuid // no FK, like the audit log
+  actorRole     String
+  at            DateTime  @db.Date // the org's civil date when it was recorded
+  supersedes    Int?
+  recordedAt    DateTime  @default(now()) @db.Timestamptz(6)
+
+  @@unique([orgId, seq])
+  @@index([toolId])
+}
+
+/// One committed import: the file's SHA-256 and how many tools it wrote. The preview writes nothing (PRD 11).
+model StackImportBatch {
+  id          String   @id @default(uuid()) @db.Uuid
+  orgId       String   @db.Uuid
+  org         Org      @relation(fields: [orgId], references: [id], onDelete: Cascade)
+  sha256      String
+  rowCount    Int
+  actorUserId String   @db.Uuid
+  committedAt DateTime @default(now()) @db.Timestamptz(6)
+}
+
+/// One version of one configuration document (taxonomy, calendar, renewal, shelfware, keywords). Append-only like
+/// decisions. With no row for a kind, the illustrative file under config/stack/ is in force.
+model StackConfigVersion {
+  id          String   @id @default(uuid()) @db.Uuid
+  orgId       String   @db.Uuid
+  org         Org      @relation(fields: [orgId], references: [id], onDelete: Cascade)
+  kind        String
+  version     Int
+  doc         Json
+  sha256      String
+  createdById String   @db.Uuid
+  createdAt   DateTime @default(now()) @db.Timestamptz(6)
+
+  @@unique([orgId, kind, version])
+}

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { formatMoney, parseCsv, parseImportDate, parseMoney, previewImport } from '../../src/lib/stack';
+import { formatMoney, parseCsv, parseImportDate, parseMoney, previewImport, slugFor } from '../../src/lib/stack';
 import { cfg, ref } from './helpers';
 
 const HEADER = 'vendor,product,capabilities,owner_email,renewal_date,notice_days,annual_cost,licence_model';
@@ -81,5 +81,29 @@ describe('dates and money at the import edge', () => {
     expect(formatMoney(1800000)).toBe('$18,000.00');
     expect(formatMoney(100000000)).toBe('$1,000,000.00');
     expect(() => formatMoney(-1)).toThrow();
+  });
+});
+
+describe('Phase 2: stored tools and new tool ids', () => {
+  const row = (vendor: string, product: string) => `${HEADER}\n${vendor},${product},email,,2027-06-01,30,100,flat\n`;
+  const stored = [
+    { id: 'mailorra-campaigns', vendor: 'Mailorra', product: 'Campaigns', status: 'active' as const },
+    { id: 'oldco-mail', vendor: 'Oldco', product: 'Mail', status: 'retired' as const },
+  ];
+  it('a row naming a stored active tool is DUPLICATE_TOOL with its id, and blocks the commit (D-044)', () => {
+    const p = previewImport(row(' mailorra ', 'CAMPAIGNS'), cfg.taxonomy, ref.people, stored);
+    expect(p.rows[0]!.errors).toEqual([{ code: 'DUPLICATE_TOOL', column: null, toolId: 'mailorra-campaigns' }]);
+    expect(p.summary.commitAllowed).toBe(false);
+  });
+  it('a retired stored tool does not block, and no stored tools is the Phase 1 behaviour', () => {
+    expect(previewImport(row('Oldco', 'Mail'), cfg.taxonomy, ref.people, stored).summary.commitAllowed).toBe(true);
+    expect(previewImport(row('Mailorra', 'Campaigns'), cfg.taxonomy, ref.people).summary.commitAllowed).toBe(true);
+  });
+  it('slugFor: lower-case slug, -2 and -3 on a clash, never empty (D-045)', () => {
+    expect(slugFor('Mailorra', ' Campaigns ', new Set())).toBe('mailorra-campaigns');
+    expect(slugFor('Mailorra', 'Campaigns', new Set(['mailorra-campaigns']))).toBe('mailorra-campaigns-2');
+    expect(slugFor('Mailorra', 'Campaigns', new Set(['mailorra-campaigns', 'mailorra-campaigns-2']))).toBe('mailorra-campaigns-3');
+    expect(slugFor('Ünï', '!!', new Set())).toBe('n');
+    expect(slugFor('', '—', new Set())).toBe('tool');
   });
 });
