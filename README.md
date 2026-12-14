@@ -16,17 +16,55 @@ preview with per-row errors. Tool owners record keep / renegotiate / cut with a 
 > fake model with a fixture response and a template fallback: this repository makes no model call and holds no API
 > key. Nothing is sent: no email or chat message leaves it. Built by Lab Intelligence as a build-log project.
 
-**Status (2026-12-08):** specified, with the pure engines and golden fixtures on the `phase-1` branch. No schema, no
-pages and no demo data yet. The plan is `docs/stackline/IMPLEMENTATION_PLAN.md`.
+**Status (2026-12-11):** all four phases built on stacked draft pull requests (engines, schema and persistence, pages,
+demo seed and closeout). Not deployed. What was verified, and how, is in `docs/stackline/CLOSEOUT.md`.
+
+## Try it
+
+On a laptop with Node 22 and a local Postgres 17:
+
+```bash
+npm ci
+npm run db:setup
+npm run seed:stack          # the template's demo accounts, then an invented stack in Acme Studio
+DEMO_MODE=1 npm run dev     # http://localhost:9400/demo
+```
+
+Then follow `docs/DEMO.md`, a click-through of the seeded data. "Now" is pinned to 2027-03-01 in the seeded org, so it shows
+the same figures every time. On the seeded inventory (8 invented tools, 7 active; 4 invented people; 6 integrations)
+the dashboard shows 3 overlapping capabilities ($153,600.00 of annual cost across the 5 tools involved), 3 shelfware
+flags ($36,840.00 of idle seats, an estimate at the average seat price), 1 renewal at risk and 2 orphaned tools; all
+printed by `npm run stack:demo-numbers`, which runs the engines on the same inventory with no database. These are
+arithmetic on invented data, not a benchmark.
+
+## How it works
+
+- **Pure engines** (`src/lib/stack/`): civil-date and business-day arithmetic, renewal deadlines and status, shelfware,
+  overlap, orphans, the renewal calendar, the consolidation scenario, the decision trail, the CSV reader and import
+  preview, money in integer cents. They import only themselves and `zod`, take "now" as an argument, and store nothing.
+  56 worked examples from the PRD are golden cases (`npm run stack:eval` prints `56 cases, 56 match, 0 differ`), and a
+  Python stdlib oracle checks the business-day arithmetic on 1,000 generated cases (`python3 -I tools/oracle.py --check`).
+- **Rules as data** (`config/stack/`): taxonomy, business calendar and holidays, risk window, shelfware thresholds,
+  assist keywords. An org replaces one by uploading a JSON document; every version is kept.
+- **Persistence** (`prisma/schema/stack.prisma`): org-owned tables with RLS policies and export hooks. No column
+  holds a status, deadline, finding or saving; those are computed on read. Decisions and configuration versions are
+  append-only, enforced by a database trigger.
+- **Pages** (`src/app/o/[org]/stack/`): dashboard, inventory and tool page, import, calendar, scenario, configuration.
+  Statuses are words, pages fit 390 px wide, and an automated axe scan reports no violations on each stack page in
+  light and dark (`e2e/stack-pages.spec.ts`; a scan, not an audit).
+- **Roles** are the template's: any member reads; owners, admins and a tool's own owner decide; owners and admins
+  import and edit.
 
 ## Where things are
 
-`docs/stackline/` PRD, decisions and plans · `src/lib/stack/` pure engines · `config/stack/` illustrative rule data ·
-`fixtures/` golden cases · `tests/stack/` engine tests · `tools/` Python stdlib oracle · `CLAUDE.md` working rules ·
+`docs/stackline/` PRD, decisions, plans and closeout · `docs/DEMO.md` demo script · `src/lib/stack/` pure engines ·
+`config/stack/` illustrative rule data · `fixtures/` golden cases · `tests/stack/` engine tests ·
+`tests/integration/stack-*.test.ts` store and seed tests · `e2e/stack-*.spec.ts` browser tests · `tools/` Python
+stdlib oracle · `scripts/stack/` lint, eval, fixture check, demo numbers and seed · `CLAUDE.md` working rules ·
 `NEXT.md` session state.
 
 Engine commands (no database needed): `npm run test:stack`, `npm run stack:eval`, `npm run stack:lint`,
-`npm run fixtures:check`.
+`npm run fixtures:check`, `npm run stack:demo-numbers`.
 
 ## The template underneath
 
