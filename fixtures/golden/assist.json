@@ -1,0 +1,43 @@
+{
+  "prd": "13",
+  "cases": [
+    {
+      "id": "AI-01",
+      "task": "categorise",
+      "description": "Sends newsletters and drip campaigns to subscribers.",
+      "expected": {
+        "capability": "email-campaigns",
+        "source": "fake_model"
+      }
+    },
+    {
+      "id": "AI-02",
+      "task": "categorise",
+      "description": "Schedules posts across our social channels.",
+      "expected": {
+        "capability": "social-publishing",
+        "source": "template"
+      }
+    },
+    {
+      "id": "AI-03",
+      "task": "categorise",
+      "description": "Tracks vendor invoices and purchase orders.",
+      "expected": {
+        "capability": null,
+        "source": "none"
+      }
+    },
+    {
+      "id": "AI-04",
+      "task": "brief",
+      "toolId": "sendquill",
+      "now": "2027-03-01",
+      "decisions": [],
+      "expected": {
+        "text": "Renewal brief: Sendquill Mail\nOwner: Ben Okafor\nRenews 2027-04-01. Notice deadline 2027-03-02 (1 business day left; at risk).\nAnnual cost $18,000.00. Seats: 50 bought, 35 assigned, 33 active.\nFindings: overlap in email-campaigns; shelfware (unassigned).\nDecision needed: keep, renegotiate or cut, with a reason.\nDrafted from a template, not by a model.",
+        "source": "template"
+      }
+    }
+  ]
+}

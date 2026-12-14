@@ -1,0 +1,375 @@
+{
+  "prd": "6.4",
+  "cases": [
+    {
+      "id": "RN-01",
+      "tool": {
+        "id": "rn-tool",
+        "vendor": "Example",
+        "product": "Tool",
+        "status": "active",
+        "capabilities": [
+          "cms"
+        ],
+        "ownerId": "p-ana",
+        "licenceModel": "flat",
+        "seats": null,
+        "contract": {
+          "renewalDate": "2027-04-01",
+          "noticeDays": 30,
+          "noticeBasis": "calendar",
+          "autoRenew": true,
+          "annualCostCents": 100000
+        }
+      },
+      "now": "2027-03-01",
+      "decisions": [],
+      "expected": {
+        "deadline": "2027-03-02",
+        "businessDaysLeft": 1,
+        "status": "at_risk"
+      }
+    },
+    {
+      "id": "RN-02",
+      "tool": {
+        "id": "rn-tool",
+        "vendor": "Example",
+        "product": "Tool",
+        "status": "active",
+        "capabilities": [
+          "cms"
+        ],
+        "ownerId": "p-ana",
+        "licenceModel": "flat",
+        "seats": null,
+        "contract": {
+          "renewalDate": "2027-06-01",
+          "noticeDays": 60,
+          "noticeBasis": "calendar",
+          "autoRenew": true,
+          "annualCostCents": 100000
+        }
+      },
+      "now": "2027-03-01",
+      "decisions": [],
+      "expected": {
+        "deadline": "2027-04-02",
+        "businessDaysLeft": 24,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "RN-03",
+      "tool": {
+        "id": "rn-tool",
+        "vendor": "Example",
+        "product": "Tool",
+        "status": "active",
+        "capabilities": [
+          "cms"
+        ],
+        "ownerId": "p-ana",
+        "licenceModel": "flat",
+        "seats": null,
+        "contract": {
+          "renewalDate": "2027-06-01",
+          "noticeDays": 60,
+          "noticeBasis": "calendar",
+          "autoRenew": true,
+          "annualCostCents": 100000
+        }
+      },
+      "now": "2027-03-08",
+      "decisions": [],
+      "expected": {
+        "deadline": "2027-04-02",
+        "businessDaysLeft": 19,
+        "status": "at_risk"
+      }
+    },
+    {
+      "id": "RN-04",
+      "tool": {
+        "id": "rn-tool",
+        "vendor": "Example",
+        "product": "Tool",
+        "status": "active",
+        "capabilities": [
+          "cms"
+        ],
+        "ownerId": "p-ana",
+        "licenceModel": "flat",
+        "seats": null,
+        "contract": {
+          "renewalDate": "2027-05-03",
+          "noticeDays": 30,
+          "noticeBasis": "calendar",
+          "autoRenew": true,
+          "annualCostCents": 100000
+        }
+      },
+      "now": "2027-03-04",
+      "decisions": [],
+      "expected": {
+        "deadline": "2027-04-02",
+        "businessDaysLeft": 21,
+        "status": "ok"
+      }
+    },
+    {
+      "id": "RN-05",
+      "tool": {
+        "id": "rn-tool",
+        "vendor": "Example",
+        "product": "Tool",
+        "status": "active",
+        "capabilities": [
+          "cms"
+        ],
+        "ownerId": "p-ana",
+        "licenceModel": "flat",
+        "seats": null,
+        "contract": {
+          "renewalDate": "2027-05-03",
+          "noticeDays": 30,
+          "noticeBasis": "calendar",
+          "autoRenew": true,
+          "annualCostCents": 100000
+        }
+      },
+      "now": "2027-03-05",
+      "decisions": [],
+      "expected": {
+        "deadline": "2027-04-02",
+        "businessDaysLeft": 20,
+        "status": "at_risk"
+      }
+    },
+    {
+      "id": "RN-06",
+      "tool": {
+        "id": "rn-tool",
+        "vendor": "Example",
+        "product": "Tool",
+        "status": "active",
+        "capabilities": [
+          "cms"
+        ],
+        "ownerId": "p-ana",
+        "licenceModel": "flat",
+        "seats": null,
+        "contract": {
+          "renewalDate": "2027-06-01",
+          "noticeDays": 10,
+          "noticeBasis": "business",
+          "autoRenew": true,
+          "annualCostCents": 100000
+        }
+      },
+      "now": "2027-04-26",
+      "decisions": [],
+      "expected": {
+        "deadline": "2027-05-17",
+        "businessDaysLeft": 15,
+        "status": "at_risk"
+      }
+    },
+    {
+      "id": "RN-07",
+      "tool": {
+        "id": "rn-tool",
+        "vendor": "Example",
+        "product": "Tool",
+        "status": "active",
+        "capabilities": [
+          "cms"
+        ],
+        "ownerId": "p-ana",
+        "licenceModel": "flat",
+        "seats": null,
+        "contract": {
+          "renewalDate": "2027-04-01",
+          "noticeDays": 30,
+          "noticeBasis": "calendar",
+          "autoRenew": true,
+          "annualCostCents": 100000
+        }
+      },
+      "now": "2027-03-03",
+      "decisions": [],
+      "expected": {
+        "deadline": "2027-03-02",
+        "businessDaysLeft": null,
+        "status": "missed"
+      }
+    },
+    {
+      "id": "RN-08",
+      "tool": {
+        "id": "rn-tool",
+        "vendor": "Example",
+        "product": "Tool",
+        "status": "active",
+        "capabilities": [
+          "cms"
+        ],
+        "ownerId": "p-ana",
+        "licenceModel": "flat",
+        "seats": null,
+        "contract": {
+          "renewalDate": "2027-04-01",
+          "noticeDays": 30,
+          "noticeBasis": "calendar",
+          "autoRenew": true,
+          "annualCostCents": 100000
+        }
+      },
+      "now": "2027-03-03",
+      "decisions": [
+        {
+          "seq": 1,
+          "toolId": "rn-tool",
+          "renewalDate": "2027-04-01",
+          "kind": "renegotiate",
+          "reason": "Ask for a lower price",
+          "actorPersonId": "p-ana",
+          "actorRole": "admin",
+          "at": "2027-03-01",
+          "supersedes": null
+        }
+      ],
+      "expected": {
+        "deadline": "2027-03-02",
+        "businessDaysLeft": null,
+        "status": "decided"
+      }
+    },
+    {
+      "id": "RN-09",
+      "tool": {
+        "id": "rn-tool",
+        "vendor": "Example",
+        "product": "Tool",
+        "status": "active",
+        "capabilities": [
+          "cms"
+        ],
+        "ownerId": "p-ana",
+        "licenceModel": "flat",
+        "seats": null,
+        "contract": {
+          "renewalDate": "2027-04-01",
+          "noticeDays": 30,
+          "noticeBasis": "calendar",
+          "autoRenew": true,
+          "annualCostCents": 100000
+        }
+      },
+      "now": "2027-03-03",
+      "decisions": [
+        {
+          "seq": 1,
+          "toolId": "rn-tool",
+          "renewalDate": "2026-04-01",
+          "kind": "renegotiate",
+          "reason": "Ask for a lower price",
+          "actorPersonId": "p-ana",
+          "actorRole": "admin",
+          "at": "2026-02-01",
+          "supersedes": null
+        }
+      ],
+      "expected": {
+        "status": "missed"
+      }
+    },
+    {
+      "id": "RN-10",
+      "tool": {
+        "id": "rn-tool",
+        "vendor": "Example",
+        "product": "Tool",
+        "status": "active",
+        "capabilities": [
+          "cms"
+        ],
+        "ownerId": "p-ana",
+        "licenceModel": "flat",
+        "seats": null,
+        "contract": {
+          "renewalDate": "2027-02-15",
+          "noticeDays": 30,
+          "noticeBasis": "calendar",
+          "autoRenew": true,
+          "annualCostCents": 100000
+        }
+      },
+      "now": "2027-03-01",
+      "decisions": [],
+      "expected": {
+        "deadline": "2027-01-15",
+        "businessDaysLeft": null,
+        "status": "renewal_past"
+      }
+    },
+    {
+      "id": "RN-11",
+      "tool": {
+        "id": "rn-tool",
+        "vendor": "Example",
+        "product": "Tool",
+        "status": "active",
+        "capabilities": [
+          "cms"
+        ],
+        "ownerId": "p-ana",
+        "licenceModel": "flat",
+        "seats": null,
+        "contract": {
+          "renewalDate": "2027-04-01",
+          "noticeDays": 30,
+          "noticeBasis": "calendar",
+          "autoRenew": true,
+          "annualCostCents": 100000
+        }
+      },
+      "now": "2027-03-02",
+      "decisions": [],
+      "expected": {
+        "deadline": "2027-03-02",
+        "businessDaysLeft": 0,
+        "status": "at_risk"
+      }
+    },
+    {
+      "id": "RN-12",
+      "tool": {
+        "id": "rn-tool",
+        "vendor": "Example",
+        "product": "Tool",
+        "status": "active",
+        "capabilities": [
+          "cms"
+        ],
+        "ownerId": "p-ana",
+        "licenceModel": "flat",
+        "seats": null,
+        "contract": {
+          "renewalDate": "2027-08-04",
+          "noticeDays": 30,
+          "noticeBasis": "calendar",
+          "autoRenew": true,
+          "annualCostCents": 100000
+        }
+      },
+      "now": "2027-06-01",
+      "decisions": [],
+      "expected": {
+        "deadline": "2027-07-02",
+        "businessDaysLeft": 23,
+        "status": "ok"
+      }
+    }
+  ]
+}

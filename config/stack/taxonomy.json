@@ -1,0 +1,105 @@
+{
+  "illustrative": true,
+  "capabilities": [
+    {
+      "id": "email-campaigns",
+      "name": "Email campaigns",
+      "group": "Email",
+      "overlapExempt": false,
+      "aliases": [
+        "email",
+        "newsletters"
+      ]
+    },
+    {
+      "id": "email-transactional",
+      "name": "Transactional email",
+      "group": "Email",
+      "overlapExempt": false,
+      "aliases": []
+    },
+    {
+      "id": "marketing-automation",
+      "name": "Marketing automation",
+      "group": "Automation",
+      "overlapExempt": false,
+      "aliases": [
+        "map"
+      ]
+    },
+    {
+      "id": "cdp",
+      "name": "Customer data platform",
+      "group": "Data",
+      "overlapExempt": false,
+      "aliases": []
+    },
+    {
+      "id": "web-analytics",
+      "name": "Web analytics",
+      "group": "Data",
+      "overlapExempt": true,
+      "aliases": []
+    },
+    {
+      "id": "cms",
+      "name": "Content management",
+      "group": "Content",
+      "overlapExempt": false,
+      "aliases": [
+        "website cms"
+      ]
+    },
+    {
+      "id": "dam",
+      "name": "Digital asset management",
+      "group": "Content",
+      "overlapExempt": false,
+      "aliases": [
+        "asset library"
+      ]
+    },
+    {
+      "id": "forms-landing-pages",
+      "name": "Forms and landing pages",
+      "group": "Web",
+      "overlapExempt": false,
+      "aliases": [
+        "landing pages",
+        "forms"
+      ]
+    },
+    {
+      "id": "social-publishing",
+      "name": "Social publishing",
+      "group": "Social",
+      "overlapExempt": false,
+      "aliases": [
+        "social"
+      ]
+    },
+    {
+      "id": "social-listening",
+      "name": "Social listening",
+      "group": "Social",
+      "overlapExempt": false,
+      "aliases": []
+    },
+    {
+      "id": "ad-management",
+      "name": "Ad management",
+      "group": "Paid",
+      "overlapExempt": false,
+      "aliases": []
+    },
+    {
+      "id": "webinars",
+      "name": "Webinars",
+      "group": "Events",
+      "overlapExempt": false,
+      "aliases": [
+        "virtual events"
+      ]
+    }
+  ]
+}

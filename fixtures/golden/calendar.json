@@ -1,0 +1,68 @@
+{
+  "prd": "9.1",
+  "cases": [
+    {
+      "id": "CAL-01",
+      "now": "2027-03-01",
+      "decisions": [],
+      "expected": {
+        "horizonEnd": "2027-08-28",
+        "entries": [
+          {
+            "toolId": "sendquill",
+            "renewalDate": "2027-04-01",
+            "deadline": "2027-03-02",
+            "status": "at_risk",
+            "annualCostCents": 1800000
+          },
+          {
+            "toolId": "pathwyre",
+            "renewalDate": "2027-05-03",
+            "deadline": "2027-04-02",
+            "status": "ok",
+            "annualCostCents": 2400000
+          },
+          {
+            "toolId": "mailorra",
+            "renewalDate": "2027-06-01",
+            "deadline": "2027-04-02",
+            "status": "ok",
+            "annualCostCents": 4800000
+          },
+          {
+            "toolId": "leadmoss",
+            "renewalDate": "2027-06-01",
+            "deadline": "2027-05-17",
+            "status": "ok",
+            "annualCostCents": 360000
+          }
+        ],
+        "months": [
+          {
+            "month": "2027-04",
+            "totalCents": 1800000,
+            "toolIds": [
+              "sendquill"
+            ]
+          },
+          {
+            "month": "2027-05",
+            "totalCents": 2400000,
+            "toolIds": [
+              "pathwyre"
+            ]
+          },
+          {
+            "month": "2027-06",
+            "totalCents": 5160000,
+            "toolIds": [
+              "mailorra",
+              "leadmoss"
+            ]
+          }
+        ],
+        "totalCents": 9360000
+      }
+    }
+  ]
+}

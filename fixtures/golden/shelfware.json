@@ -1,0 +1,319 @@
+{
+  "prd": "7.3",
+  "cases": [
+    {
+      "id": "SW-01",
+      "tool": {
+        "id": "sw-tool",
+        "vendor": "Example",
+        "product": "Tool",
+        "status": "active",
+        "capabilities": [
+          "cms"
+        ],
+        "ownerId": "p-ana",
+        "licenceModel": "per_seat",
+        "seats": {
+          "purchased": 100,
+          "assigned": 90,
+          "active": 50
+        },
+        "contract": {
+          "renewalDate": "2027-06-01",
+          "noticeDays": 30,
+          "noticeBasis": "calendar",
+          "autoRenew": true,
+          "annualCostCents": 6000000
+        }
+      },
+      "expected": {
+        "status": "flagged",
+        "reasons": [
+          "inactive"
+        ],
+        "unassignedBps": 1000,
+        "inactiveBps": 4444,
+        "unusedSeats": 50,
+        "idleCostCents": 3000000
+      }
+    },
+    {
+      "id": "SW-02",
+      "tool": {
+        "id": "sw-tool",
+        "vendor": "Example",
+        "product": "Tool",
+        "status": "active",
+        "capabilities": [
+          "cms"
+        ],
+        "ownerId": "p-ana",
+        "licenceModel": "per_seat",
+        "seats": {
+          "purchased": 50,
+          "assigned": 35,
+          "active": 33
+        },
+        "contract": {
+          "renewalDate": "2027-06-01",
+          "noticeDays": 30,
+          "noticeBasis": "calendar",
+          "autoRenew": true,
+          "annualCostCents": 1800000
+        }
+      },
+      "expected": {
+        "status": "flagged",
+        "reasons": [
+          "unassigned"
+        ],
+        "unassignedBps": 3000,
+        "inactiveBps": 571,
+        "unusedSeats": 17,
+        "idleCostCents": 612000
+      }
+    },
+    {
+      "id": "SW-03",
+      "tool": {
+        "id": "sw-tool",
+        "vendor": "Example",
+        "product": "Tool",
+        "status": "active",
+        "capabilities": [
+          "cms"
+        ],
+        "ownerId": "p-ana",
+        "licenceModel": "per_seat",
+        "seats": {
+          "purchased": 10,
+          "assigned": 8,
+          "active": 8
+        },
+        "contract": {
+          "renewalDate": "2027-06-01",
+          "noticeDays": 30,
+          "noticeBasis": "calendar",
+          "autoRenew": true,
+          "annualCostCents": 360000
+        }
+      },
+      "expected": {
+        "status": "flagged",
+        "reasons": [
+          "unassigned"
+        ],
+        "unassignedBps": 2000,
+        "inactiveBps": 0,
+        "unusedSeats": 2,
+        "idleCostCents": 72000
+      }
+    },
+    {
+      "id": "SW-04",
+      "tool": {
+        "id": "sw-tool",
+        "vendor": "Example",
+        "product": "Tool",
+        "status": "active",
+        "capabilities": [
+          "cms"
+        ],
+        "ownerId": "p-ana",
+        "licenceModel": "per_seat",
+        "seats": {
+          "purchased": 4,
+          "assigned": 1,
+          "active": 0
+        },
+        "contract": {
+          "renewalDate": "2027-06-01",
+          "noticeDays": 30,
+          "noticeBasis": "calendar",
+          "autoRenew": true,
+          "annualCostCents": 200000
+        }
+      },
+      "expected": {
+        "status": "not_evaluated",
+        "skip": "below_min_seats"
+      }
+    },
+    {
+      "id": "SW-05",
+      "tool": {
+        "id": "sw-tool",
+        "vendor": "Example",
+        "product": "Tool",
+        "status": "active",
+        "capabilities": [
+          "cms"
+        ],
+        "ownerId": "p-ana",
+        "licenceModel": "flat",
+        "seats": null,
+        "contract": {
+          "renewalDate": "2027-06-01",
+          "noticeDays": 30,
+          "noticeBasis": "calendar",
+          "autoRenew": true,
+          "annualCostCents": 1200000
+        }
+      },
+      "expected": {
+        "status": "not_evaluated",
+        "skip": "not_per_seat"
+      }
+    },
+    {
+      "id": "SW-06",
+      "tool": {
+        "id": "sw-tool",
+        "vendor": "Example",
+        "product": "Tool",
+        "status": "active",
+        "capabilities": [
+          "cms"
+        ],
+        "ownerId": "p-ana",
+        "licenceModel": "per_seat",
+        "seats": {
+          "purchased": 20,
+          "assigned": 0,
+          "active": 0
+        },
+        "contract": {
+          "renewalDate": "2027-06-01",
+          "noticeDays": 30,
+          "noticeBasis": "calendar",
+          "autoRenew": true,
+          "annualCostCents": 500000
+        }
+      },
+      "expected": {
+        "status": "flagged",
+        "reasons": [
+          "unassigned"
+        ],
+        "unassignedBps": 10000,
+        "inactiveBps": null,
+        "unusedSeats": 20,
+        "idleCostCents": 500000
+      }
+    },
+    {
+      "id": "SW-07",
+      "tool": {
+        "id": "sw-tool",
+        "vendor": "Example",
+        "product": "Tool",
+        "status": "active",
+        "capabilities": [
+          "cms"
+        ],
+        "ownerId": "p-ana",
+        "licenceModel": "per_seat",
+        "seats": {
+          "purchased": 10,
+          "assigned": 8,
+          "active": 9
+        },
+        "contract": {
+          "renewalDate": "2027-06-01",
+          "noticeDays": 30,
+          "noticeBasis": "calendar",
+          "autoRenew": true,
+          "annualCostCents": 100000
+        }
+      },
+      "expected": {
+        "validation": "SEATS_INCONSISTENT"
+      }
+    },
+    {
+      "id": "SW-08",
+      "tool": {
+        "id": "sw-tool",
+        "vendor": "Example",
+        "product": "Tool",
+        "status": "active",
+        "capabilities": [
+          "cms"
+        ],
+        "ownerId": "p-ana",
+        "licenceModel": "per_seat",
+        "seats": {
+          "purchased": 7,
+          "assigned": 7,
+          "active": 4
+        },
+        "contract": {
+          "renewalDate": "2027-06-01",
+          "noticeDays": 30,
+          "noticeBasis": "calendar",
+          "autoRenew": true,
+          "annualCostCents": 100000
+        }
+      },
+      "expected": {
+        "status": "flagged",
+        "reasons": [
+          "inactive"
+        ],
+        "unassignedBps": 0,
+        "inactiveBps": 4285,
+        "unusedSeats": 3,
+        "idleCostCents": 42857
+      }
+    },
+    {
+      "id": "SW-09",
+      "tool": {
+        "id": "sw-tool",
+        "vendor": "Example",
+        "product": "Tool",
+        "status": "active",
+        "capabilities": [
+          "cms"
+        ],
+        "ownerId": "p-ana",
+        "licenceModel": "per_seat",
+        "seats": {
+          "purchased": 40,
+          "assigned": 30,
+          "active": 15
+        },
+        "contract": {
+          "renewalDate": "2027-06-01",
+          "noticeDays": 30,
+          "noticeBasis": "calendar",
+          "autoRenew": true,
+          "annualCostCents": 1000000
+        }
+      },
+      "expected": {
+        "status": "flagged",
+        "reasons": [
+          "unassigned",
+          "inactive"
+        ],
+        "unassignedBps": 2500,
+        "inactiveBps": 5000,
+        "unusedSeats": 25,
+        "idleCostCents": 625000
+      }
+    },
+    {
+      "id": "SW-10",
+      "referenceTool": "mailorra",
+      "expected": {
+        "status": "clear",
+        "reasons": [],
+        "unassignedBps": 400,
+        "inactiveBps": 1666,
+        "unusedSeats": 5,
+        "idleCostCents": 960000
+      }
+    }
+  ]
+}

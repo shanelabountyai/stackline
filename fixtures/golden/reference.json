@@ -1,0 +1,239 @@
+{
+  "prd": "4.3",
+  "people": [
+    {
+      "id": "p-ana",
+      "name": "Ana Ruiz",
+      "email": "ana.ruiz@example.com",
+      "active": true
+    },
+    {
+      "id": "p-ben",
+      "name": "Ben Okafor",
+      "email": "ben.okafor@example.com",
+      "active": true
+    },
+    {
+      "id": "p-cy",
+      "name": "Cy Lindqvist",
+      "email": "cy.lindqvist@example.com",
+      "active": false
+    },
+    {
+      "id": "p-dee",
+      "name": "Dee Marsh",
+      "email": "dee.marsh@example.com",
+      "active": true
+    }
+  ],
+  "tools": [
+    {
+      "id": "mailorra",
+      "vendor": "Mailorra",
+      "product": "Campaigns",
+      "status": "active",
+      "capabilities": [
+        "email-campaigns",
+        "marketing-automation"
+      ],
+      "ownerId": "p-ana",
+      "licenceModel": "per_seat",
+      "seats": {
+        "purchased": 25,
+        "assigned": 24,
+        "active": 20
+      },
+      "contract": {
+        "renewalDate": "2027-06-01",
+        "noticeDays": 60,
+        "noticeBasis": "calendar",
+        "autoRenew": true,
+        "annualCostCents": 4800000
+      }
+    },
+    {
+      "id": "sendquill",
+      "vendor": "Sendquill",
+      "product": "Mail",
+      "status": "active",
+      "capabilities": [
+        "email-campaigns"
+      ],
+      "ownerId": "p-ben",
+      "licenceModel": "per_seat",
+      "seats": {
+        "purchased": 50,
+        "assigned": 35,
+        "active": 33
+      },
+      "contract": {
+        "renewalDate": "2027-04-01",
+        "noticeDays": 30,
+        "noticeBasis": "calendar",
+        "autoRenew": true,
+        "annualCostCents": 1800000
+      }
+    },
+    {
+      "id": "brimlark",
+      "vendor": "Brimlark",
+      "product": "Automate",
+      "status": "active",
+      "capabilities": [
+        "marketing-automation"
+      ],
+      "ownerId": "p-cy",
+      "licenceModel": "per_seat",
+      "seats": {
+        "purchased": 100,
+        "assigned": 90,
+        "active": 50
+      },
+      "contract": {
+        "renewalDate": "2027-09-01",
+        "noticeDays": 90,
+        "noticeBasis": "calendar",
+        "autoRenew": true,
+        "annualCostCents": 6000000
+      }
+    },
+    {
+      "id": "tallyfen",
+      "vendor": "Tallyfen",
+      "product": "Insights",
+      "status": "active",
+      "capabilities": [
+        "web-analytics"
+      ],
+      "ownerId": "p-dee",
+      "licenceModel": "flat",
+      "seats": null,
+      "contract": {
+        "renewalDate": "2027-11-01",
+        "noticeDays": 30,
+        "noticeBasis": "calendar",
+        "autoRenew": true,
+        "annualCostCents": 1200000
+      }
+    },
+    {
+      "id": "pathwyre",
+      "vendor": "Pathwyre",
+      "product": "Pages",
+      "status": "active",
+      "capabilities": [
+        "cms",
+        "forms-landing-pages"
+      ],
+      "ownerId": null,
+      "licenceModel": "flat",
+      "seats": null,
+      "contract": {
+        "renewalDate": "2027-05-03",
+        "noticeDays": 30,
+        "noticeBasis": "calendar",
+        "autoRenew": true,
+        "annualCostCents": 2400000
+      }
+    },
+    {
+      "id": "glintbay",
+      "vendor": "Glintbay",
+      "product": "Web Analytics",
+      "status": "active",
+      "capabilities": [
+        "web-analytics"
+      ],
+      "ownerId": "p-ben",
+      "licenceModel": "flat",
+      "seats": null,
+      "contract": {
+        "renewalDate": "2027-12-01",
+        "noticeDays": 30,
+        "noticeBasis": "calendar",
+        "autoRenew": true,
+        "annualCostCents": 900000
+      }
+    },
+    {
+      "id": "leadmoss",
+      "vendor": "Leadmoss",
+      "product": "Forms",
+      "status": "active",
+      "capabilities": [
+        "forms-landing-pages"
+      ],
+      "ownerId": "p-dee",
+      "licenceModel": "per_seat",
+      "seats": {
+        "purchased": 10,
+        "assigned": 8,
+        "active": 8
+      },
+      "contract": {
+        "renewalDate": "2027-06-01",
+        "noticeDays": 10,
+        "noticeBasis": "business",
+        "autoRenew": true,
+        "annualCostCents": 360000
+      }
+    },
+    {
+      "id": "ferrowick",
+      "vendor": "Ferrowick",
+      "product": "DAM",
+      "status": "retired",
+      "capabilities": [
+        "dam"
+      ],
+      "ownerId": "p-ana",
+      "licenceModel": "flat",
+      "seats": null,
+      "contract": {
+        "renewalDate": "2027-03-15",
+        "noticeDays": 30,
+        "noticeBasis": "calendar",
+        "autoRenew": true,
+        "annualCostCents": 700000
+      }
+    }
+  ],
+  "integrations": [
+    {
+      "id": "i1",
+      "from": "mailorra",
+      "to": "brimlark",
+      "label": "contact sync"
+    },
+    {
+      "id": "i2",
+      "from": "pathwyre",
+      "to": "brimlark",
+      "label": "form submissions"
+    },
+    {
+      "id": "i3",
+      "from": "leadmoss",
+      "to": "sendquill",
+      "label": "list sign-ups"
+    },
+    {
+      "id": "i4",
+      "from": "brimlark",
+      "to": "tallyfen",
+      "label": "campaign tags"
+    },
+    {
+      "id": "i5",
+      "from": "glintbay",
+      "to": "pathwyre",
+      "label": "page tags"
+    },
+    {
+      "id": "i6",
+      "from": "ferrowick",
+      "to": "pathwyre",
+      "label": "image library"
+    }
+  ]
+}

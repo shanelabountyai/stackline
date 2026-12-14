@@ -1,0 +1,224 @@
+{
+  "prd": "11.2",
+  "file": "Vendor,Product,Capabilities,Owner Email,Renewal Date,Notice Days,Notice Basis,Seats Purchased,Seats Assigned,Seats Active,Annual Cost,Licence Model,Auto Renew\nMailorra, Campaigns ,\"Email campaigns; Marketing automation\",ana.ruiz@example.com,2027-06-01,60,calendar,25,24,20,\"$48,000.00\",per_seat,yes\nSendquill,Mail,email,BEN.OKAFOR@example.com,4/1/2027,30,,50,35,33,18000,per_seat,true\nPathwyre,Pages,landing pages;cms,,2027-05-03,30,Calendar,,,,24000,flat,no\nLeadmoss,Forms,forms,dee.marsh@example.com,2027-02-30,10,business,10,8,8,\"3,600\",per_seat,yes\nBrimlark,Automate,Marketing Automation,cy.lindqvist@example.com,2027-09-01,90,calendar,100,90,120,\"$60,000\",per_seat,yes\nmailorra,campaigns,email campaigns,ana.ruiz@example.com,2027-06-01,60,calendar,25,24,20,48000,per_seat,yes\nGlintbay,Web Analytics,web analytics; podcasting,ben.okafor@example.com,2027-12-01,30,calendar,,,,\"9.000,50\",flat,yes\nTallyfen,Insights,web-analytics,dee.marsh@example.com,2027-11-01,thirty,calendar,,,,12000,flat,yes\n\n,Spare Seat Tool,cms,,2027-07-01,30,calendar,,,,100,flat,no\n",
+  "cases": [
+    {
+      "id": "IM-01",
+      "line": 2,
+      "expected": {
+        "status": "ok",
+        "tool": {
+          "vendor": "Mailorra",
+          "product": "Campaigns",
+          "capabilities": [
+            "email-campaigns",
+            "marketing-automation"
+          ],
+          "ownerId": "p-ana",
+          "renewalDate": "2027-06-01",
+          "noticeDays": 60,
+          "noticeBasis": "calendar",
+          "seats": {
+            "purchased": 25,
+            "assigned": 24,
+            "active": 20
+          },
+          "annualCostCents": 4800000,
+          "licenceModel": "per_seat",
+          "autoRenew": true
+        },
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "id": "IM-02",
+      "line": 3,
+      "expected": {
+        "status": "ok",
+        "tool": {
+          "vendor": "Sendquill",
+          "product": "Mail",
+          "capabilities": [
+            "email-campaigns"
+          ],
+          "ownerId": "p-ben",
+          "renewalDate": "2027-04-01",
+          "noticeDays": 30,
+          "noticeBasis": "calendar",
+          "seats": {
+            "purchased": 50,
+            "assigned": 35,
+            "active": 33
+          },
+          "annualCostCents": 1800000,
+          "licenceModel": "per_seat",
+          "autoRenew": true
+        },
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "id": "IM-03",
+      "line": 4,
+      "expected": {
+        "status": "ok",
+        "tool": {
+          "vendor": "Pathwyre",
+          "product": "Pages",
+          "capabilities": [
+            "cms",
+            "forms-landing-pages"
+          ],
+          "ownerId": null,
+          "renewalDate": "2027-05-03",
+          "noticeDays": 30,
+          "noticeBasis": "calendar",
+          "seats": null,
+          "annualCostCents": 2400000,
+          "licenceModel": "flat",
+          "autoRenew": false
+        },
+        "errors": [],
+        "warnings": [
+          {
+            "code": "NO_OWNER",
+            "column": "owner_email"
+          }
+        ]
+      }
+    },
+    {
+      "id": "IM-04",
+      "line": 5,
+      "expected": {
+        "status": "error",
+        "errors": [
+          {
+            "code": "BAD_DATE",
+            "column": "renewal_date"
+          }
+        ],
+        "warnings": []
+      }
+    },
+    {
+      "id": "IM-05",
+      "line": 6,
+      "expected": {
+        "status": "error",
+        "errors": [
+          {
+            "code": "SEATS_INCONSISTENT",
+            "column": null
+          }
+        ],
+        "warnings": [
+          {
+            "code": "OWNER_INACTIVE",
+            "column": "owner_email"
+          }
+        ]
+      }
+    },
+    {
+      "id": "IM-06",
+      "line": 7,
+      "expected": {
+        "status": "error",
+        "errors": [
+          {
+            "code": "DUPLICATE_TOOL",
+            "column": null,
+            "ofLine": 2
+          }
+        ],
+        "warnings": []
+      }
+    },
+    {
+      "id": "IM-07",
+      "line": 8,
+      "expected": {
+        "status": "error",
+        "errors": [
+          {
+            "code": "UNKNOWN_CAPABILITY",
+            "column": "capabilities",
+            "piece": "podcasting"
+          },
+          {
+            "code": "BAD_MONEY",
+            "column": "annual_cost"
+          }
+        ],
+        "warnings": []
+      }
+    },
+    {
+      "id": "IM-08",
+      "line": 9,
+      "expected": {
+        "status": "error",
+        "errors": [
+          {
+            "code": "BAD_INTEGER",
+            "column": "notice_days"
+          }
+        ],
+        "warnings": []
+      }
+    },
+    {
+      "id": "IM-09",
+      "line": 11,
+      "expected": {
+        "status": "error",
+        "errors": [
+          {
+            "code": "MISSING_FIELD",
+            "column": "vendor"
+          }
+        ],
+        "warnings": [
+          {
+            "code": "NO_OWNER",
+            "column": "owner_email"
+          }
+        ]
+      }
+    },
+    {
+      "id": "IM-10",
+      "line": null,
+      "expected": {
+        "summary": {
+          "dataRows": 9,
+          "ok": 3,
+          "withErrors": 6,
+          "warnings": 3,
+          "commitAllowed": false
+        },
+        "fileWarnings": [],
+        "fileErrors": []
+      }
+    },
+    {
+      "id": "IM-11",
+      "line": null,
+      "file": "Vendor,Product,Capabilities,Owner Email,Renewal Date,Notice Days,Notice Basis,Licence Model,Auto Renew\nPathwyre,Pages,cms,,2027-05-03,30,calendar,flat,no\n",
+      "expected": {
+        "fileErrors": [
+          {
+            "code": "MISSING_COLUMN",
+            "columns": [
+              "annual_cost"
+            ]
+          }
+        ],
+        "rows": []
+      }
+    }
+  ]
+}

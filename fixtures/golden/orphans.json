@@ -1,0 +1,48 @@
+{
+  "prd": "8.2",
+  "cases": [
+    {
+      "id": "OR-01",
+      "toolId": "pathwyre",
+      "toolPatch": {},
+      "expected": {
+        "code": "no_owner"
+      }
+    },
+    {
+      "id": "OR-02",
+      "toolId": "brimlark",
+      "toolPatch": {},
+      "expected": {
+        "code": "owner_inactive"
+      }
+    },
+    {
+      "id": "OR-03",
+      "toolId": "leadmoss",
+      "toolPatch": {
+        "ownerId": "p-zed"
+      },
+      "expected": {
+        "code": "owner_unknown"
+      }
+    },
+    {
+      "id": "OR-04",
+      "toolId": null,
+      "toolPatch": {},
+      "expected": {
+        "orphans": [
+          {
+            "toolId": "brimlark",
+            "code": "owner_inactive"
+          },
+          {
+            "toolId": "pathwyre",
+            "code": "no_owner"
+          }
+        ]
+      }
+    }
+  ]
+}

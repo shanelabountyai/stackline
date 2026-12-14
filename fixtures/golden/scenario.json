@@ -1,0 +1,150 @@
+{
+  "prd": "9.2",
+  "cases": [
+    {
+      "id": "CS-01",
+      "remove": [
+        "sendquill"
+      ],
+      "now": "2027-03-01",
+      "expected": {
+        "result": {
+          "annualRunRateCents": 1800000,
+          "avoidableCents": 1800000,
+          "lockedInCents": 0,
+          "broken": [
+            "i3"
+          ],
+          "retiredWith": [],
+          "capabilityGaps": [],
+          "overlapsAfter": [
+            "forms-landing-pages",
+            "marketing-automation"
+          ]
+        }
+      }
+    },
+    {
+      "id": "CS-02",
+      "remove": [
+        "brimlark"
+      ],
+      "now": "2027-03-01",
+      "expected": {
+        "result": {
+          "annualRunRateCents": 6000000,
+          "avoidableCents": 6000000,
+          "lockedInCents": 0,
+          "broken": [
+            "i1",
+            "i2",
+            "i4"
+          ],
+          "retiredWith": [],
+          "capabilityGaps": [],
+          "overlapsAfter": [
+            "email-campaigns",
+            "forms-landing-pages"
+          ]
+        }
+      }
+    },
+    {
+      "id": "CS-03",
+      "remove": [
+        "mailorra",
+        "sendquill"
+      ],
+      "now": "2027-03-01",
+      "expected": {
+        "result": {
+          "annualRunRateCents": 6600000,
+          "avoidableCents": 6600000,
+          "lockedInCents": 0,
+          "broken": [
+            "i1",
+            "i3"
+          ],
+          "retiredWith": [],
+          "capabilityGaps": [
+            "email-campaigns"
+          ],
+          "overlapsAfter": [
+            "forms-landing-pages"
+          ]
+        }
+      }
+    },
+    {
+      "id": "CS-04",
+      "remove": [
+        "sendquill"
+      ],
+      "now": "2027-03-03",
+      "expected": {
+        "result": {
+          "annualRunRateCents": 1800000,
+          "avoidableCents": 0,
+          "lockedInCents": 1800000,
+          "broken": [
+            "i3"
+          ],
+          "overlapsAfter": [
+            "forms-landing-pages",
+            "marketing-automation"
+          ]
+        }
+      }
+    },
+    {
+      "id": "CS-05",
+      "remove": [
+        "pathwyre",
+        "brimlark"
+      ],
+      "now": "2027-03-01",
+      "expected": {
+        "result": {
+          "annualRunRateCents": 8400000,
+          "avoidableCents": 8400000,
+          "lockedInCents": 0,
+          "broken": [
+            "i1",
+            "i4",
+            "i5"
+          ],
+          "retiredWith": [
+            "i2"
+          ],
+          "capabilityGaps": [
+            "cms"
+          ],
+          "overlapsAfter": [
+            "email-campaigns"
+          ]
+        }
+      }
+    },
+    {
+      "id": "CS-06",
+      "remove": [
+        "ferrowick",
+        "nosuch"
+      ],
+      "now": "2027-03-01",
+      "expected": {
+        "errors": [
+          {
+            "toolId": "ferrowick",
+            "code": "TOOL_RETIRED"
+          },
+          {
+            "toolId": "nosuch",
+            "code": "UNKNOWN_TOOL"
+          }
+        ],
+        "result": null
+      }
+    }
+  ]
+}
