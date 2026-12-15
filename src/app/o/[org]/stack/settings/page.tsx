@@ -4,6 +4,8 @@ import { saveConfigVersion } from '../actions';
 import { StackPage } from '../ui';
 import { UploadForm } from './form';
 
+export const metadata = { title: 'Configuration · stackline' }; // review 2026-12-15, item 10: a title per page (WCAG 2.4.2)
+
 // Configuration (PHASE-3-PLAN 3.6, decision 4): each current document with its version, replaced whole by uploading
 // JSON. The store compiles it with the rest of the set and refuses it otherwise.
 export default async function StackSettings({ params }: { params: Promise<{ org: string }> }) {

@@ -3,6 +3,8 @@ import { renewalCalendar } from '@/lib/stack';
 import { stackView } from '@/app/stack/store';
 import { Money, StackPage, StatusPill, ToolLink, namesOf } from '../ui';
 
+export const metadata = { title: 'Renewal calendar · stackline' }; // review 2026-12-15, item 10: a title per page (WCAG 2.4.2)
+
 // The renewal calendar by month (PHASE-3-PLAN 3.5, PRD 9.1). Entries, months and totals are the engine's.
 export default async function StackCalendar({ params }: { params: Promise<{ org: string }> }) {
   const ctx = await requireOrg((await params).org);

@@ -9,6 +9,8 @@ import { editTool, recordDecision } from '../../actions';
 import { Money, StackPage, StatusPill, namesOf, words } from '../../ui';
 import { EditToolForm } from './forms';
 
+export const metadata = { title: 'Tool · stackline' }; // review 2026-12-15, item 10: a title per page (WCAG 2.4.2)
+
 // The tool page (PHASE-3-PLAN 3.3, brief 4): facts, findings, renewal status, the decision trail, and the two forms.
 // Every status and date is an engine's output; the forms' answers come from the store, which re-checks everything.
 export default async function StackToolPage({ params }: { params: Promise<{ org: string; slug: string }> }) {
@@ -23,7 +25,8 @@ export default async function StackToolPage({ params }: { params: Promise<{ org:
 
   const renewal = renewalStatus(t, s.decisions, s.cfg, s.now);
   const current = currentDecision(s.decisions, t.id, t.contract.renewalDate);
-  const shelf = shelfware(t, s.cfg.shelfware);
+  const live = t.status === 'active'; // PRD 4.3: a retired tool takes part in no finding and no deadline (review item 9)
+  const shelf = live ? shelfware(t, s.cfg.shelfware) : null;
   const orphan = t.status === 'active' ? orphanCode(t, s.inventory.people) : null;
   const overlaps = overlap(s.inventory.tools, s.cfg.taxonomy).findings.filter((f) => f.toolIds.includes(t.id));
   const trail = s.decisions.filter((d) => d.toolId === t.id).reverse();
@@ -110,14 +113,15 @@ export default async function StackToolPage({ params }: { params: Promise<{ org:
               <dt>Annual cost</dt><dd><Money cents={t.contract.annualCostCents} /></dd>
               <dt>Renews</dt><dd><time>{t.contract.renewalDate}</time>{t.contract.autoRenew ? ' · auto-renews' : ' · does not auto-renew'}</dd>
               <dt>Notice</dt><dd>{t.contract.noticeDays} {t.contract.noticeBasis} days</dd>
-              <dt>Notice deadline</dt><dd><time>{renewal.deadline}</time></dd>
-              <dt>Business days left</dt><dd>{renewal.businessDaysLeft ?? 'none'}</dd>
+              {live && <><dt>Notice deadline</dt><dd><time>{renewal.deadline}</time></dd></>}
+              {live && <><dt>Business days left</dt><dd>{renewal.businessDaysLeft ?? 'none'}</dd></>}
               <dt>Current decision</dt><dd>{current ? `#${current.seq} ${current.kind}` : 'none'}</dd>
             </dl>
           </section>
 
           <section className="stk-panel" aria-labelledby="findings">
             <h2 id="findings">Findings</h2>
+            {!shelf ? <p className="stk-note">Retired: no findings are computed for this tool.</p> : (
             <dl className="stk-facts">
               <dt>Shelfware</dt>
               <dd>
@@ -130,6 +134,7 @@ export default async function StackToolPage({ params }: { params: Promise<{ org:
               <dt>Overlap</dt>
               <dd>{overlaps.length ? overlaps.map((f) => `${cap(f.capability)} (${f.toolIds.length} tools)`).join(', ') : 'none'}</dd>
             </dl>
+            )}
           </section>
         </div>
       </div>
