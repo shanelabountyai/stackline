@@ -65,8 +65,10 @@ after Ben Okafor records "renegotiate" on Mail: ACCEPTED, Mail decided, 0 at ris
 - **The invented names** were not searched against any trademark or company register (D-016).
 - **Real exports.** The CSV columns are shaped for the examples; no real vendor or finance export has been imported.
 - **Port 9400** against Shane's port table, which is on his machine.
-- **The executive brief, LinkedIn drafts and cost review** are not written (D-071): copy about Shane is his, and no
-  cost figure was printed by any command.
+- **LinkedIn posts** 203 and 204 are in the Lab Intelligence Ledger, https://claude.ai/artifact/Ai5xKScgT2sWtqXRQ1ZA8i (D-079). The cost review is D-078 (nothing deployed, nothing can bill).
+- **The executive brief** exists: `Stackline in Brief`, https://claude.ai/artifact/ARCe8oYE8Bp4mnw9Rhiie5 (private artifact,
+  2026-12-14). Its numbers (56 cases, 1,000 oracle cases, 0 stored derived columns, 78 decisions) were re-run or counted
+  that day. The "how I work" and "what comes next" paragraphs are first-person drafts for Shane to rewrite.
 
 ## Release notes
 
