@@ -1,5 +1,10 @@
 # NEXT
 
+## ▶ 2026-12-14, project closed. Nothing open.
+
+PR #6 merged (`edf8a2b`). The build log (https://claude.ai/artifact/28KeGV3xfBwcBuoMEQjFMj) has a stackline row,
+rank 32, shipped, with PRD, repo, write-up (`docs/stackline/CLOSEOUT.md`), brief and demo links; no live link.
+
 ## ▶ 2026-12-14, closure complete. Branch `closeout-brief`, draft PR #6.
 
 All four closure items exist: demo script (`docs/DEMO.md`), exec brief
