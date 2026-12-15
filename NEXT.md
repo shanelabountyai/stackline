@@ -1,5 +1,55 @@
 # NEXT
 
+## ▶ 2026-12-15, post-merge five-lens review and fixes (scheduled run, nobody watching, Fable). Branch `review/five-lens-2026-12-15`, one draft PR → `main`. **Not deployed.**
+
+**Verdict on `main` as merged (`edf8a2b`):** sound for what it claims (engines, golden cases and the seeded demo hold;
+no lens found a blocker), with two documentation honesty problems and one repository-hygiene problem that open PR #8
+already fixes. Report: `docs/reviews/five-lens-2026-12-15.md`.
+
+- **Findings:** 25 items. MUST-FIX 3, SHOULD-FIX 13 (8 cheap, 5 not), NICE 9.
+- **Fixed here:** must-fix 2 and 3 (CLOSEOUT and README said more than was checked; the template's README sat inside
+  ours), and should-fix 6 (bounds, engine part), 7 (part), 8, 9, 10 (titles), 12, 13 (recorded). D-081 to D-089.
+- **Not fixed here:** must-fix 1 (audit records of other projects in this public repo) is open PR #8's subject and is
+  left to it (D-081). Should-fix 4, 5, 11, 14, 15, 16, the rest of 7 and 10, and every NICE item are open, with options
+  in the report (D-087, D-089).
+- **Nothing changed** in scoring, renewal rules, golden cases, expected values or worked examples. No migration, no
+  new dependency, no template-owned file.
+- **When this was written `main` had two open pull requests the preflight did not list:** #7 (draft, this file only)
+  and #8 (ready). This branch conflicts with #8 at the end of `DECISIONS.md` (it adds D-080 there; this branch starts
+  at D-081) and with #7 at the top of this file. Keep both sides in each.
+- **Gate, this cloud session, `main` then this branch** (no Prisma stub was used, D-088):
+
+  | Command | `main` (`edf8a2b`) | this branch |
+  |---|---|---|
+  | `npm ci` | exit 1 (`prisma generate`: `binaries.prisma.sh` 403; packages installed) | not re-run (no dependency change) |
+  | `npm run lint` | exit 0, `✖ 1 problem (0 errors, 1 warning)` (the template's) | exit 0, the same line |
+  | `npm run typecheck` | non-zero, 192 errors, all from the missing generated client | non-zero, the same 192 (lists compared) |
+  | `npm run stack:lint` | exit 0, `18 files under src/lib/stack, 0 problems` | exit 0, the same line |
+  | `npm run stack:eval` | exit 0, `56 cases, 56 match, 0 differ` | exit 0, `56 cases, 56 match, 0 differ` |
+  | `npm run fixtures:check` | exit 0, `10 files, 0 problems` | exit 0, `10 files, 0 problems` |
+  | `python3 -I tools/oracle.py --check` | exit 0, `self-tests pass; 1000 cases, seed 20261208; cases match; answers match` | exit 0, the same line |
+  | `npm run test:stack` | exit 0, `Test Files 9 passed (9)`, `Tests 107 passed (107)` | exit 0, `Test Files 11 passed (11)`, `Tests 116 passed (116)` |
+  | `npm run stack:demo-numbers` | exit 0 | exit 0, output identical to `main`'s |
+  | `npm run foundation:drift` | exit 0, `clean against v1.7.0 (modules removed: billing)` | exit 0, the same line |
+  | `npm run foundation:check-modules` | exit 1, `spawnSync rsync ENOENT` | exit 1, the same |
+  | `npm run build` | exit 1, `Can't resolve '@/generated/prisma/client'` | exit 1, the same |
+  | `npm test` | exit 1: `42 failed \| 12 passed (54)` files, the failures from the missing client or environment; `Tests 200 passed` | exit 1: `42 failed \| 14 passed (56)` files, `Tests 209 passed` (the two new files pass) |
+  | `npm run test:e2e` | not run: no client, no Postgres 17 | not run |
+
+- **CI** is the gate for everything in the last four rows and for the page changes; its result per check is in the
+  pull request body, not here, so that recording it does not start another run.
+- **Not verified:** anything rendered (titles, the retired tool page, the landing heading) outside CI's Playwright;
+  RLS under an enforcing role (never run for stackline); whether the weaknesses described in the `audit/` files are
+  still open in those other projects; the interface for lens 5 (code and CSS only).
+- **You:** merge PR #8 first (it removes the other projects' audit records from this public repo), then decide whether
+  the copies left in git history matter to you.
+- **You:** review this branch's draft PR; when merging, keep both sides of the two conflicts named above. Then close or
+  merge draft PR #7.
+- **You:** set the repository variable `RLS_ENFORCE=1` and re-run CI once, at a time you can look at a failure (D-089).
+- **You:** pick an option for people and integrations (D-087) and for the renewal-date-passed list (report, decision 4).
+- **You:** update `CLAUDE.md` yourself if you agree: local setup should say `seed:stack`, the "current phase plan" line
+  is stale, and D-055's billing `DROP TABLE` note belongs there (D-089).
+
 ## ▶ 2026-12-14, closure complete. Branch `closeout-brief`, draft PR #6.
 
 All four closure items exist: demo script (`docs/DEMO.md`), exec brief
