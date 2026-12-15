@@ -3,7 +3,7 @@ import { normKey, type Taxonomy } from './config';
 import { parseCsv } from './csv';
 import { daysFromCivil, formatDate, isValidCivil } from './dates';
 import type { Person, Seats, Tool } from './inventory';
-import { parseMoney } from './money';
+import { MAX_CENTS, parseMoney } from './money';
 
 export const REQUIRED_COLUMNS = ['vendor', 'product', 'capabilities', 'renewal_date', 'notice_days', 'annual_cost', 'licence_model'] as const;
 export const OPTIONAL_COLUMNS = ['owner_email', 'notice_basis', 'seats_purchased', 'seats_assigned', 'seats_active', 'auto_renew'] as const;
@@ -164,7 +164,8 @@ export function previewImport(
     }
 
     const rawCost = get('annual_cost');
-    const annualCostCents = rawCost === '' ? null : parseMoney(rawCost);
+    const parsedCost = rawCost === '' ? null : parseMoney(rawCost);
+    const annualCostCents = parsedCost !== null && parsedCost > MAX_CENTS ? null : parsedCost; // D-082: what the store can hold
     if (rawCost === '') err('MISSING_FIELD', 'annual_cost');
     else if (annualCostCents === null) err('BAD_MONEY', 'annual_cost');
 

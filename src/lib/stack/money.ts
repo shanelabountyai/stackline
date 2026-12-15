@@ -1,6 +1,9 @@
 // Money as integer cents (PRD design rule 2; import rule in PRD 11.1).
 import { idiv, imod } from './num';
 
+/** The largest cents value the store's 32-bit INTEGER column holds: $21,474,836.47 (D-082). */
+export const MAX_CENTS = 2_147_483_647;
+
 const MONEY = /^\$?(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d{1,2}))?$/;
 
 /** Optional `$`, digits with optional comma grouping in threes, optional `.` and 1 or 2 digits. Null if refused. */

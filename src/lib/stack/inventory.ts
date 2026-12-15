@@ -1,5 +1,6 @@
 // The inventory model (PRD 4.2).
 import { parseDate } from './dates';
+import { MAX_CENTS } from './money';
 import { isInt } from './num';
 import type { Taxonomy } from './config';
 
@@ -24,6 +25,10 @@ export const displayName = (t: Pick<Tool, 'vendor' | 'product'>) => `${t.vendor}
 export const byId = <T extends { id: string }>(a: T, b: T) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
 export const activeTools = (tools: readonly Tool[]) => tools.filter((t) => t.status === 'active');
 
+/** Bounds shared with the import (PRD 11.1): seat counts and the renewal year (D-082). */
+export const MAX_SEATS = 1_000_000;
+const inImportYears = (date: string) => date >= '2000-01-01' && date <= '2099-12-31';
+
 export function seatsConsistent(s: Seats): boolean {
   return [s.purchased, s.assigned, s.active].every((n) => isInt(n) && n >= 0) && s.purchased >= s.assigned && s.assigned >= s.active;
 }
@@ -32,10 +37,10 @@ export function seatsConsistent(s: Seats): boolean {
 export function validateTool(t: Tool, taxonomy: Taxonomy): string | null {
   if (t.capabilities.length === 0 || t.capabilities.some((c) => !taxonomy.byId.has(c))) return 'CAPABILITY_UNKNOWN';
   if (t.licenceModel === 'per_seat' && t.seats === null) return 'SEATS_REQUIRED';
-  if (t.seats !== null && !seatsConsistent(t.seats)) return 'SEATS_INCONSISTENT';
+  if (t.seats !== null && (!seatsConsistent(t.seats) || t.seats.purchased > MAX_SEATS)) return 'SEATS_INCONSISTENT';
   if (!isInt(t.contract.noticeDays) || t.contract.noticeDays < 1 || t.contract.noticeDays > 365) return 'NOTICE_OUT_OF_RANGE';
-  if (!isInt(t.contract.annualCostCents) || t.contract.annualCostCents < 0) return 'MONEY_INVALID';
-  if (parseDate(t.contract.renewalDate) === null) return 'DATE_INVALID';
+  if (!isInt(t.contract.annualCostCents) || t.contract.annualCostCents < 0 || t.contract.annualCostCents > MAX_CENTS) return 'MONEY_INVALID';
+  if (parseDate(t.contract.renewalDate) === null || !inImportYears(t.contract.renewalDate)) return 'DATE_INVALID';
   return null;
 }
 
