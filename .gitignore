@@ -15,3 +15,8 @@ uploads/
 next-env.d.ts
 .DS_Store
 spikes/**/generated/
+
+# Portfolio-wide records copied from the template; kept outside the repo (D-080)
+/audit/
+/CLONES.md
+/docs/audits/
