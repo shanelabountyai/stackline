@@ -15,7 +15,8 @@ files or commits in this repository.
 | 3 | `phase-3`, #4 → `phase-2` | The pages: dashboard, inventory and tool page, import, calendar, scenario, configuration, the assist behind its flag; the design brief; e2e for the import-to-decision flow, the figures, and 390 px with an axe scan |
 | 4 | `phase-4`, #5 → `phase-3` | `npm run seed:stack`, `npm run stack:demo-numbers`, `docs/DEMO.md`, the demo e2e, the README, this note |
 
-Judgment calls are rows D-001 to D-077 of `docs/stackline/DECISIONS.md`.
+Judgment calls are the numbered rows of `docs/stackline/DECISIONS.md`, D-001 onward. All five pull requests in the
+table are merged to `main` (2026-12-14).
 
 ## What was checked, and how
 
@@ -27,9 +28,9 @@ Judgment calls are rows D-001 to D-077 of `docs/stackline/DECISIONS.md`.
 | A second implementation agrees on business days | `python3 -I tools/oracle.py --check`: `oracle: self-tests pass; 1000 cases, seed 20261208; cases match; answers match` |
 | The engine unit tests pass | `npm run test:stack`: `Tests 107 passed (107)` |
 | The template is unedited | `npm run foundation:drift`: `foundation:drift: clean against v1.7.0 (modules removed: billing)` |
-| Schema, store, invariants, seed | CI vitest on PR #5, run 48878988813 at `d9e4934`: `Test Files 54 passed (54)`, `Tests 506 passed \| 26 skipped (532)`, including `tests/integration/stack-seed.test.ts (3 tests)` |
+| Schema, store, invariants, seed | CI vitest on PR #5, run 48878988813 at `d9e4934`: `Test Files 54 passed (54)`, `Tests 506 passed \| 26 skipped (532)`, including `tests/integration/stack-seed.test.ts (3 tests)`. **The 26 skipped are the template's RLS enforcement invariants** (INV-29, INV-30, INV-33 in `tests/invariants/inv-29-33-rls.test.ts`), which run only in CI's enforcing leg; that leg has not run for stackline (see "What was not checked") |
 | The flows, the figures, 390 px and the axe scan | CI Playwright on PR #4: run 48875097739 at `c77f5eb`, `17 passed`; axe reported 0 violations on 8 stack pages in light and dark (D-067) |
-| The demo script works on the seeded data | same run: Playwright `18 passed (28.7s)`, including `stack-demo.spec.ts › the demo script on the seeded Acme Studio inventory` |
+| The demo script works on the seeded data | CI Playwright on PR #5, run 48878988813: `18 passed (28.7s)`, including `stack-demo.spec.ts › the demo script on the seeded Acme Studio inventory` |
 | Every quoted figure | `npm run stack:demo-numbers` (output below) |
 
 `npm run stack:demo-numbers`, as printed in this session:
@@ -57,6 +58,11 @@ after Ben Okafor records "renegotiate" on Mail: ACCEPTED, Mail decided, 0 at ris
   from a cloud session.
 - **The cloud sessions could not run the full gate.** `npm ci`'s `postinstall` (`prisma generate`) is refused there
   (`binaries.prisma.sh`, HTTP 403; D-011), so typecheck, `npm test`, the build and the e2e ran only in CI.
+- **Row-level security under an enforcing role** (added by the 2026-12-15 review). The six stack tables have generated
+  `org_isolation` policies, and `tests/stack/structure.test.ts` asserts that SQL exists. Its effect was never tested:
+  `ci.yml` runs the enforcing leg only when the repository variable `RLS_ENFORCE` is `1`, and the 34 workflow runs the GitHub
+  API listed on 2026-12-15 each show the `ci (off)` job only, where the app connects as the owner role and bypasses the policies. Tenant
+  isolation as tested rests on the store's `orgId` filters (`tests/integration/stack-store.test.ts`).
 - **Accessibility beyond the scan.** No screen reader, keyboard walk-through or manual review. An axe scan checks what
   axe's rules check.
 - **Whether the rules fit a real team.** The thresholds, risk window, holidays, taxonomy and keyword table are
@@ -65,10 +71,29 @@ after Ben Okafor records "renegotiate" on Mail: ACCEPTED, Mail decided, 0 at ris
 - **The invented names** were not searched against any trademark or company register (D-016).
 - **Real exports.** The CSV columns are shaped for the examples; no real vendor or finance export has been imported.
 - **Port 9400** against Shane's port table, which is on his machine.
-- **LinkedIn posts** 203 and 204 are in the Lab Intelligence Ledger, https://claude.ai/artifact/Ai5xKScgT2sWtqXRQ1ZA8i (D-079). The cost review is D-078 (nothing deployed, nothing can bill).
+
+## Known limits found after the merge (review of 2026-12-15)
+
+The full list, ranked, is in `docs/reviews/five-lens-2026-12-15.md`. The ones a reader of this note should know:
+
+- **People and integrations can only be created by the seed.** No page or action adds a person, an integration or a
+  single tool (tools arrive by CSV import). In an org that was not seeded, every imported tool is therefore an orphan,
+  no member can be a tool's owner, and the scenario never reports a broken integration. The journey in `docs/DEMO.md`
+  works on the seeded org; it has not been shown on any other (D-087).
+- **A tool whose renewal date has passed** (`renewal_past`) leaves the dashboard's renewal list and the calendar; it
+  shows only as a status word on the inventory. Left for Shane with options (the review, item 14).
+- **The deployed-demo password gate is not wired** and the seed's cloud-database guard is a three-host list (D-086).
+  Neither matters while nothing is deployed; both must be dealt with before any deploy, with D-078's cron note.
+
+## Closure items
+
+- **LinkedIn posts** 203 and 204 are in the Lab Intelligence Ledger, https://claude.ai/artifact/Ai5xKScgT2sWtqXRQ1ZA8i
+  (D-079; a private artifact, not readable from this repository). The cost review is D-078 (nothing deployed, nothing
+  can bill).
 - **The executive brief** exists: `Stackline in Brief`, https://claude.ai/artifact/ARCe8oYE8Bp4mnw9Rhiie5 (private artifact,
-  2026-12-14). Its numbers (56 cases, 1,000 oracle cases, 0 stored derived columns, 78 decisions) were re-run or counted
-  that day. The "how I work" and "what comes next" paragraphs are first-person drafts for Shane to rewrite.
+  2026-12-14). Its numbers (56 cases from `npm run stack:eval`, 1,000 oracle cases from `tools/oracle.py --check`, no
+  stored derived column per `tests/stack/structure.test.ts`, and a count of the decision rows on that day) were re-run
+  or counted that day. The "how I work" and "what comes next" paragraphs are first-person drafts for Shane to rewrite.
 
 ## Release notes
 

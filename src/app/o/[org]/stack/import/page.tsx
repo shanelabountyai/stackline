@@ -5,6 +5,8 @@ import { commitImport, previewImport } from '../actions';
 import { StackPage } from '../ui';
 import { ImportForm } from './form';
 
+export const metadata = { title: 'Import · stackline' }; // review 2026-12-15, item 10: a title per page (WCAG 2.4.2)
+
 // CSV import (PHASE-3-PLAN 3.4): paste or upload, preview, commit only when the preview allows it. The server re-runs
 // the preview on commit, so the disabled button here is a convenience, not the control (D-026).
 export default async function StackImportPage({ params }: { params: Promise<{ org: string }> }) {

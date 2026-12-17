@@ -46,9 +46,16 @@ export function loadReference(dir = 'fixtures/golden'): Inventory {
 
 export type CaseResult = { family: string; id: string; pass: boolean; diffs: string[] };
 
-function compare(expected: Any, actual: Any): string[] {
+export function compare(expected: Any, actual: Any): string[] {
   const diffs: string[] = [];
-  for (const k of Object.keys(expected).sort()) {
+  const keys = Object.keys(expected).sort();
+  // Review 2026-12-15, item 12: a case that states nothing, or a key the engine no longer returns, is a difference.
+  if (keys.length === 0) diffs.push('the case states no expected value');
+  for (const k of keys) {
+    if (actual === null || typeof actual !== 'object' || !(k in actual)) {
+      diffs.push(`${k}: expected ${canonical(expected[k])}, but the result has no such key`);
+      continue;
+    }
     const e = canonical(expected[k]);
     const a = canonical(actual[k]);
     if (e !== a) diffs.push(`${k}: expected ${e}, got ${a}`);

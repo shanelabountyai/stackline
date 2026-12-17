@@ -6,7 +6,10 @@ value in `config/stack/`. Money figures are arithmetic on that invented inventor
 
 Every figure below was printed by `npm run stack:demo-numbers`, which runs the pure engines on the same inventory and
 date the seed stores, with no database. `e2e/stack-demo.spec.ts` walks this script in a browser against the seeded
-data and checks the same figures on screen.
+data and checks a subset of them on screen: the overlap, shelfware and orphan tiles, the Mail deadline, the calendar
+total, the scenario amounts, the import summary line and the state after the decision. The before-state of step 2
+(1 at risk) is checked by `tests/integration/stack-seed.test.ts` instead (D-075); the per-capability and per-tool
+amounts of step 1 are checked by no browser test.
 
 ## Set up (on a laptop)
 
@@ -17,7 +20,10 @@ npm run seed:stack          # the template's demo accounts, then the stack inven
 DEMO_MODE=1 npm run dev     # http://localhost:9400/demo
 ```
 
-`seed:stack` can be run again: it adds nothing the second time, and it refuses a cloud database. "Now" is pinned to
+`seed:stack` can be run again: it adds no row the second time, but it does reset the eight reference tools and four
+people to their fixture values and re-pins the date, so an edit made in the demo is overwritten (recorded decisions
+are kept). It refuses a database whose host matches the template's short list of cloud providers (`neon.tech`,
+`rds.amazonaws`, `supabase.co`); that list is not a guarantee for any other remote host (D-086). "Now" is pinned to
 **2027-03-01** in the org's calendar document, so every page says "Viewing as of 2027-03-01 (pinned in configuration)"
 and the figures below do not drift with the real date. The AI assist is off, as an org starts.
 

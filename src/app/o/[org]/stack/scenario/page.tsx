@@ -4,6 +4,8 @@ import { activeTools, scenario } from '@/lib/stack';
 import { stackView } from '@/app/stack/store';
 import { Money, StackPage, ToolLink, namesOf, words } from '../ui';
 
+export const metadata = { title: 'Consolidation scenario · stackline' }; // review 2026-12-15, item 10: a title per page (WCAG 2.4.2)
+
 // The consolidation scenario (PHASE-3-PLAN 3.5, PRD 9.2). A GET form: the picked tools live in the query string and
 // nothing is saved. Every figure and list is the engine's.
 export default async function StackScenario({ params, searchParams }: { params: Promise<{ org: string }>; searchParams: Promise<{ remove?: string | string[] }> }) {

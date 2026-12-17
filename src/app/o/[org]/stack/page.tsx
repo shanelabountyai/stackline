@@ -3,6 +3,8 @@ import { orphans, overlap, renewalStatuses, shelfwareAll } from '@/lib/stack';
 import { stackView } from '@/app/stack/store';
 import { Money, StackPage, StatusPill, ToolLink, namesOf, words } from './ui';
 
+export const metadata = { title: 'Stack dashboard · stackline' }; // review 2026-12-15, item 10: a title per page (WCAG 2.4.2)
+
 // The dashboard (PHASE-3-PLAN 3.2): the four finding families with counts. Every number is an engine's output.
 export default async function StackDashboard({ params }: { params: Promise<{ org: string }> }) {
   const ctx = await requireOrg((await params).org);

@@ -12,26 +12,32 @@ for (const colorScheme of ['light', 'dark'] as const) {
     await org.signIn(context, 'ana.ruiz@example.com', 'admin');
     await page.emulateMedia({ colorScheme });
 
-    const check = async (name: string, path: string) => {
+    const check = async (name: string, path: string, title: string) => {
       if (path) await page.goto(`${org.base}${path === '/' ? '' : path}`);
       await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+      await expect(page, `${name}: document title`).toHaveTitle(`${title} · stackline`); // review 2026-12-15, item 10
       expect(await page.evaluate(() => document.documentElement.scrollWidth), `${name}: page width`).toBeLessThanOrEqual(390);
       await page.screenshot({ path: info.outputPath(`${name}.png`), fullPage: true });
       const { violations } = await new AxeBuilder({ page }).analyze();
       expect.soft(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(' ')).join(', ')}`), name).toEqual([]);
     };
 
-    await check('dashboard', '/');
-    await check('inventory', '/tools');
-    await check('tool', '/tools/sendquill');
+    await check('dashboard', '/', 'Stack dashboard');
+    await check('inventory', '/tools', 'Inventory');
+    await check('tool', '/tools/sendquill', 'Tool');
     await expect(page.getByRole('heading', { name: /^Renewal brief draft/ })).toContainText(/fake model|template/);
-    await check('calendar', '/calendar');
-    await check('scenario', '/scenario?remove=sendquill');
-    await check('import', '/import');
+    await check('calendar', '/calendar', 'Renewal calendar');
+    await check('scenario', '/scenario?remove=sendquill', 'Consolidation scenario');
+    await check('import', '/import', 'Import');
     await page.getByLabel('Or paste CSV text').fill('Vendor,Product,Capabilities,Owner Email,Renewal Date,Notice Days,Notice Basis,Annual Cost,Licence Model,Auto Renew\nExample,Tool,podcasting,,2027-07-01,30,calendar,100,flat,no\n');
     await page.getByRole('button', { name: 'Preview' }).click();
     await expect(page.getByRole('heading', { name: 'Preview' })).toBeVisible();
-    await check('import-preview', '');
-    await check('settings', '/settings');
+    await check('import-preview', '', 'Import');
+    await check('settings', '/settings', 'Configuration');
+    // Review 2026-12-15, item 9 (PRD 4.3): the retired reference tool shows no deadline and no findings.
+    await check('tool-retired', '/tools/ferrowick', 'Tool');
+    await expect(page.getByText('Retired: no findings are computed for this tool.')).toBeVisible();
+    await expect(page.getByText('Notice deadline')).toHaveCount(0);
+    await expect(page.getByText('Business days left')).toHaveCount(0);
   });
 }
