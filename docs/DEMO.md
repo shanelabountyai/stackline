@@ -76,8 +76,11 @@ scenario can be shared as a link; nothing is saved. It shows (`stack:demo-number
 
 ## 5. A messy import (ops lead)
 
-Open **Import** and paste the PRD 11.2 example file (the `file` field of `fixtures/golden/import.json`) into **Or paste
-CSV text**, then **Preview**. In this org the preview reads **9 data rows · 9 with errors · 7 warnings · 0 would be
+Open **Import**, choose **Download a sample CSV** (the PRD 11.2 example file, also at
+`public/samples/stackline-import-sample.csv`; a test keeps it equal to the `file` field of
+`fixtures/golden/import.json`), and upload it with **Upload a CSV file** or paste its text into **Or paste CSV text**, then
+**Preview**. Each problem is shown as a sentence with its code beside it, and **What the file may contain** lists the
+accepted values and capability ids. In this org the preview reads **9 data rows · 9 with errors · 7 warnings · 0 would be
 added** (`stack:demo-numbers`, the second `import` line). Most of the file's rows describe tools this org already holds, so they
 are refused as duplicates (D-052, D-077) on top of the errors PRD 11.2 describes, and owner emails that are not on
 record here are warned about: in this org Ana Ruiz and Ben Okafor are on record under their demo sign-in addresses
