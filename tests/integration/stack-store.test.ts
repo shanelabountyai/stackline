@@ -188,6 +188,21 @@ describe('decisions (exit criteria 2 and 5)', () => {
     expect(await db.stackDecision.count()).toBe(0);
   });
 
+  it('a tool edit applies the import’s vendor and product rules: 80 characters, no second active tool (D-091)', async () => {
+    const { member, tool } = await setup('names', 5, { tools: true });
+    const owner = await member('owner', 'owner@example.test');
+    const edit = { toolId: tool.get('tallyfen')!, retired: 'no' as const, capabilities: ['web-analytics'], licenceModel: 'flat' as const };
+    const contract = { renewalDate: '2027-11-01', noticeDays: '30', noticeBasis: 'calendar' as const, autoRenew: 'yes' as const, annualCost: '12000' };
+    const save = (vendor: string, product: string, retired: 'no' | 'yes' = 'no') => editStackTool(owner, { ...edit, ...contract, vendor, product, retired });
+    await expect(save('v'.repeat(81), 'Insights')).rejects.toThrow('Vendor and product may each be at most 80 characters.');
+    await expect(save(' sendquill ', 'MAIL')).rejects.toThrow('Not saved: another active tool (sendquill) has this vendor and product.');
+    expect(await db.stackTool.count({ where: { id: tool.get('tallyfen')!, vendor: 'Tallyfen', product: 'Insights' } })).toBe(1);
+    expect(await db.auditEvent.count({ where: { action: 'stack.tool.edited' } })).toBe(0);
+    await expect(save('Tallyfen', 'Insights')).resolves.toEqual({ slug: 'tallyfen' }); // its own name
+    await expect(save('Ferrowick', 'DAM')).resolves.toEqual({ slug: 'tallyfen' }); // ferrowick is retired
+    await expect(save('Sendquill', 'Mail', 'yes')).resolves.toEqual({ slug: 'tallyfen' }); // a retired tool takes part in nothing
+  });
+
   it('the stack actions are discovered by the invariant harness', async () => {
     const found = (await discover()).filter((f) => f.file.includes('stack/actions.ts')).map((f) => f.name);
     expect(found.sort()).toEqual(['commitImport', 'editTool', 'previewImport', 'recordDecision', 'saveConfigVersion']);
