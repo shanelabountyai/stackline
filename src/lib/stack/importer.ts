@@ -8,6 +8,8 @@ import { MAX_CENTS, parseMoney } from './money';
 export const REQUIRED_COLUMNS = ['vendor', 'product', 'capabilities', 'renewal_date', 'notice_days', 'annual_cost', 'licence_model'] as const;
 export const OPTIONAL_COLUMNS = ['owner_email', 'notice_basis', 'seats_purchased', 'seats_assigned', 'seats_active', 'auto_renew'] as const;
 const KNOWN = new Set<string>([...REQUIRED_COLUMNS, ...OPTIONAL_COLUMNS]);
+/** The longest vendor or product a row may give (PRD 11.1); a tool edit applies the same limit (D-091). */
+export const MAX_NAME_LENGTH = 80;
 
 export type ImportIssue = { code: string; column: string | null; piece?: string; ofLine?: number; toolId?: string };
 export type FileIssue = { code: string; columns?: string[]; line?: number };
@@ -57,6 +59,29 @@ function parseBool(s: string): boolean | null {
   return null;
 }
 
+const dupKey = (vendor: string, product: string) => JSON.stringify([normKey(vendor), normKey(product)]);
+
+type Named = Pick<Tool, 'id' | 'vendor' | 'product' | 'status'>;
+
+/**
+ * The import's vendor and product rules for a tool edit (review 2026-12-15 item 6, D-091): vendor, then product, must
+ * be present and at most MAX_NAME_LENGTH characters once trimmed; an active tool may not share its vendor and product,
+ * compared as the import compares them, with another active tool (D-044). A retired tool takes part in no check.
+ * Returns the first issue, in the import's order, or null.
+ */
+export function toolNameIssue(edited: Named, stored: readonly Named[]): ImportIssue | null {
+  const vendor = edited.vendor.trim();
+  const product = edited.product.trim();
+  for (const [c, v] of [['vendor', vendor], ['product', product]] as const) {
+    if (v === '') return { code: 'MISSING_FIELD', column: c };
+    if (v.length > MAX_NAME_LENGTH) return { code: 'BAD_VALUE', column: c };
+  }
+  if (edited.status !== 'active') return null;
+  const key = dupKey(vendor, product);
+  const other = stored.find((t) => t.status === 'active' && t.id !== edited.id && dupKey(t.vendor, t.product) === key);
+  return other ? { code: 'DUPLICATE_TOOL', column: null, toolId: other.id } : null;
+}
+
 const empty = (summary = { dataRows: 0, ok: 0, withErrors: 0, warnings: 0, commitAllowed: false }) => summary;
 
 /** `stored`: the org's tools; a row naming an active one is DUPLICATE_TOOL with its id (D-044). */
@@ -64,7 +89,7 @@ export function previewImport(
   text: string,
   taxonomy: Taxonomy,
   people: readonly Person[],
-  stored: readonly Pick<Tool, 'id' | 'vendor' | 'product' | 'status'>[] = [],
+  stored: readonly Named[] = [],
 ): ImportPreview {
   const parsed = parseCsv(text);
   if (!parsed.ok) return { fileErrors: [{ code: 'CSV_MALFORMED', line: parsed.line }], fileWarnings: [], rows: [], summary: empty() };
@@ -84,7 +109,6 @@ export function previewImport(
   const col = new Map(header.map((h, i) => [h, i] as const));
   const peopleByEmail = new Map(people.map((p) => [p.email.trim().toLowerCase(), p] as const));
   const seenKeys = new Map<string, number>();
-  const dupKey = (vendor: string, product: string) => JSON.stringify([normKey(vendor), normKey(product)]);
   const storedKeys = new Map(stored.filter((t) => t.status === 'active').map((t) => [dupKey(t.vendor, t.product), t.id] as const));
   const rows: ImportRow[] = [];
 
@@ -106,7 +130,7 @@ export function previewImport(
     const product = get('product');
     for (const [c, v] of [['vendor', vendor], ['product', product]] as const) {
       if (v === '') err('MISSING_FIELD', c);
-      else if (v.length > 80) err('BAD_VALUE', c);
+      else if (v.length > MAX_NAME_LENGTH) err('BAD_VALUE', c);
     }
 
     const capabilities: string[] = [];

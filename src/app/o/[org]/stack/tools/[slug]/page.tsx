@@ -2,7 +2,7 @@ import { notFound } from 'next/navigation';
 import { requireOrg } from '@/core/authz/guards';
 import { can } from '@/core/authz/permissions';
 import { ActionForm } from '@/core/ui/action-form';
-import { DECISION_KINDS, MIN_REASON_LENGTH, currentDecision, formatMoney, mayDecide, orphanCode, overlap, renewalBrief, renewalStatus, shelfware } from '@/lib/stack';
+import { DECISION_KINDS, MAX_NAME_LENGTH, MIN_REASON_LENGTH, currentDecision, formatMoney, mayDecide, orphanCode, overlap, renewalBrief, renewalStatus, shelfware } from '@/lib/stack';
 import { assistModel } from '@/app/stack/assist';
 import { stackView, viewerActor } from '@/app/stack/store';
 import { editTool, recordDecision } from '../../actions';
@@ -144,8 +144,8 @@ export default async function StackToolPage({ params }: { params: Promise<{ org:
           <h2 id="edit">Edit tool</h2>
           <EditToolForm action={editTool.bind(null, ctx.slug)}>
             <input type="hidden" name="toolId" value={rowId} />
-            <label>Vendor <input name="vendor" defaultValue={t.vendor} required maxLength={200} /></label>{' '}
-            <label>Product <input name="product" defaultValue={t.product} required maxLength={200} /></label>{' '}
+            <label>Vendor <input name="vendor" defaultValue={t.vendor} required maxLength={MAX_NAME_LENGTH} /></label>{' '}
+            <label>Product <input name="product" defaultValue={t.product} required maxLength={MAX_NAME_LENGTH} /></label>{' '}
             <label>Owner{' '}
               <select name="ownerId" defaultValue={t.ownerId ?? ''}>
                 <option value="">no owner</option>

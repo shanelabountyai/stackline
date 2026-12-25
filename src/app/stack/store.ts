@@ -16,6 +16,7 @@ import {
   type StackConfig,
   type TemplateRole,
   type Tool,
+  MAX_NAME_LENGTH,
   StackConfigError,
   compileConfig,
   parseDate,
@@ -23,6 +24,7 @@ import {
   previewImport,
   recordDecision,
   slugFor,
+  toolNameIssue,
   validateTool,
 } from '@/lib/stack';
 import calendarDefault from '../../../config/stack/calendar.json';
@@ -300,6 +302,11 @@ export async function editStackTool(ctx: OrgCtx, input: ToolInput) {
     const vendor = input.vendor.trim();
     const product = input.product.trim();
     if (!vendor || !product) throw new Refused('Vendor and product are required.');
+    // The import's vendor and product rules (review 2026-12-15 item 6, D-091): 80 characters, no second active tool
+    // with the same vendor and product.
+    const named = toolNameIssue({ id: row.slug, vendor, product, status: input.retired === 'yes' ? 'retired' : 'active' }, s.inventory.tools);
+    if (named?.code === 'BAD_VALUE') throw new Refused(`Vendor and product may each be at most ${MAX_NAME_LENGTH} characters.`);
+    if (named?.code === 'DUPLICATE_TOOL') throw new Refused(`Not saved: another active tool (${named.toolId}) has this vendor and product.`);
     const seatInts = [int(input.seatsPurchased), int(input.seatsAssigned), int(input.seatsActive)];
     const seats = input.licenceModel === 'per_seat' && seatInts.every((n) => n !== null) ? { purchased: seatInts[0]!, assigned: seatInts[1]!, active: seatInts[2]! } : null;
     const noticeDays = int(input.noticeDays);

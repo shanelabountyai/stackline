@@ -33,14 +33,17 @@ Repo `shanelabountyai/stackline` (public). Port **9400**. Base: saas-foundation 
   replacement costs; multi-currency; sending anything; any live model call (section 14).
 - **The complete journey.** The ops lead imports a messy spreadsheet, fixes the rows the preview rejects, and commits
   it. The dashboard shows four lists: overlaps, shelfware, renewals at risk, orphans. Each tool owner sees "decision
-  needed" on their tools inside the notice window and records keep, renegotiate or cut with a reason. The finance
+  needed" on their tools inside the notice window and records keep, renegotiate or cut with a reason. (Since Phase 3
+  the tool shows its renewal status as the words `at risk` or `missed`, and the dashboard's list is headed "Renewal
+  risk"; no page uses the words "decision needed". Review 2026-12-15 item 7, D-092.) The finance
   partner reads the renewal calendar by month. The ops lead runs a consolidation scenario, sees the integrations it
   would break, and takes the scenario and the decisions to the CMO.
 - **Why someone comes back in week three.** Because the notice windows move every day. A contract that was "ok"
   last week is "at risk" this week, and a missed notice deadline locks in another term. The renewal list is the
   reason to open it on a Monday; the decision trail is the record of who agreed to what when the invoice lands.
 - **Design.** One dense table per list, statuses as words not colour alone, money right-aligned in whole dollars with
-  cents on hover, dates as `YYYY-MM-DD` with "N business days left" beside them. Pages fit 390 px wide. Every number
+  cents on hover (since Phase 3: shown with cents, such as `$18,000.00`, by `formatMoney`; nothing appears on hover.
+  D-092), dates as `YYYY-MM-DD` with "N business days left" beside them. Pages fit 390 px wide. Every number
   on screen is computed by the Phase 1 engines from stored facts at read time.
 
 ## 1. Personas
@@ -525,7 +528,9 @@ covers the alternatives.
 ## 13. AI assist, behind a fake
 
 Off by default. It is turned on by the template's existing `AI_ENABLED` flag; no new environment variable is added,
-because INV-14 ties `.env.example` to the template-owned `env.ts` (D-018). Two tasks, both through one
+because INV-14 ties `.env.example` to the template-owned `env.ts` (D-018). (Since Phase 3 this on-switch is replaced: D-062
+turns the assist on only when the org's keywords document has `"assist": true`, and `AI_ENABLED=0` turns it off
+regardless. D-092.) Two tasks, both through one
 `ModelPort { complete(task, input): string | null }`. The only implementation in this repository is `FakeModel`, which
 returns the fixture response for an exactly matching `(task, input)` from `fixtures/assist/fake-model.json`, else
 `null`. There is no provider SDK, no key and no network call.

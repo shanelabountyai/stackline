@@ -18,6 +18,12 @@ test('an admin imports the IM file, fixes it and commits; a tool owner decides a
   await page.getByRole('button', { name: 'Preview' }).click();
   await expect(page.getByText('9 data rows · 6 with errors · 3 warnings · 3 would be added')).toBeVisible();
   await expect(commit).toBeDisabled();
+  // Review 2026-12-15 item 10 (WCAG 4.1.3, D-094): the preview's result is announced by a polite live region.
+  const live = page.locator('#import-live');
+  await expect(live).toHaveAttribute('aria-live', 'polite');
+  await expect(live).toHaveText('Preview: 9 data rows, 6 with errors, 3 warnings, 3 would be added.');
+  // Item 11 (D-093): each problem is a sentence with its code beside it.
+  await expect(page.getByText('Not a real date written as YYYY-MM-DD or M/D/YYYY, from 2000 to 2099.')).toBeVisible();
 
   // The fix: keep the header and the three clean rows (lines 2 to 4).
   await box.fill(IM.split('\n').slice(0, 4).join('\n') + '\n');
@@ -25,6 +31,7 @@ test('an admin imports the IM file, fixes it and commits; a tool owner decides a
   await expect(page.getByText('3 data rows · 0 with errors')).toBeVisible();
   await commit.click();
   await expect(page.getByRole('status')).toHaveText('Imported 3 tool(s).');
+  await expect(live).toHaveText('');
 
   await org.signIn(context, 'ben.okafor@example.com', 'member'); // owns Sendquill Mail
   await page.goto(`${org.base}/tools/sendquill-mail`);
