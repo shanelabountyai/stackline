@@ -66,7 +66,8 @@ type Named = Pick<Tool, 'id' | 'vendor' | 'product' | 'status'>;
 /**
  * The import's vendor and product rules for a tool edit (review 2026-12-15 item 6, D-091): vendor, then product, must
  * be present and at most MAX_NAME_LENGTH characters once trimmed; an active tool may not share its vendor and product,
- * compared as the import compares them, with another active tool (D-044). A retired tool takes part in no check.
+ * compared as the import compares them, with another active tool (D-044). A retired tool takes part in no
+ * duplicate check, but its vendor and product must still be present and within the limit.
  * Returns the first issue, in the import's order, or null.
  */
 export function toolNameIssue(edited: Named, stored: readonly Named[]): ImportIssue | null {

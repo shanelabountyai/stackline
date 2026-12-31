@@ -200,7 +200,8 @@ describe('decisions (exit criteria 2 and 5)', () => {
     expect(await db.auditEvent.count({ where: { action: 'stack.tool.edited' } })).toBe(0);
     await expect(save('Tallyfen', 'Insights')).resolves.toEqual({ slug: 'tallyfen' }); // its own name
     await expect(save('Ferrowick', 'DAM')).resolves.toEqual({ slug: 'tallyfen' }); // ferrowick is retired
-    await expect(save('Sendquill', 'Mail', 'yes')).resolves.toEqual({ slug: 'tallyfen' }); // a retired tool takes part in nothing
+    await expect(save('Sendquill', 'Mail', 'yes')).resolves.toEqual({ slug: 'tallyfen' }); // a retired tool takes part in no duplicate check
+    await expect(save('Sendquill', 'Mail')).rejects.toThrow('Not saved: another active tool (sendquill) has this vendor and product.'); // nor can it come back as a duplicate
   });
 
   it('the stack actions are discovered by the invariant harness', async () => {

@@ -39,6 +39,22 @@ describe('the import page’s help (D-093)', () => {
     for (const h of COLUMN_HELP) for (const v of h.refuses) expect(issuesWith(h.columns, v).errors.length, `${h.columns.join('/')}: ${v}`).toBeGreaterThan(0);
   });
 
+  it('says a value holding a comma needs double quotes: its own cost example, typed bare, is a BAD_ROW_SHAPE row (D-096)', () => {
+    const row = (cost: string) => previewImport(`${COLUMNS.join(',')}\n${COLUMNS.map((c) => (c === 'annual_cost' ? cost : BASE[c]!)).join(',')}\n`, cfg.taxonomy, ref.people).rows[0]!;
+    expect(row('$48,000.00').errors.map((e) => e.code)).toEqual(['BAD_ROW_SHAPE']);
+    expect(row('"$48,000.00"').errors).toEqual([]);
+    expect(COLUMN_HELP.find((h) => h.columns.includes('annual_cost'))!.accepted).toContain('in double quotes');
+    expect(IMPORT_CODE_TEXT.BAD_ROW_SHAPE).toContain('in double quotes');
+  });
+
+  it('says what an inactive owner does: kept as the owner, with a warning (D-096)', () => {
+    const inactive = ref.people.map((p) => (p.email === 'ana.ruiz@example.com' ? { ...p, active: false } : p));
+    const row = previewImport(`${COLUMNS.join(',')}\n${COLUMNS.map((c) => BASE[c]!).join(',')}\n`, cfg.taxonomy, inactive).rows[0]!;
+    expect(row.warnings.map((w) => w.code)).toEqual(['OWNER_INACTIVE']);
+    expect(row.tool!.ownerId).not.toBeNull();
+    expect(COLUMN_HELP.find((h) => h.columns.includes('owner_email'))!.accepted).toContain('inactive');
+  });
+
   it('has one sentence for exactly the codes the importer can give', () => {
     const src = readFileSync('src/lib/stack/importer.ts', 'utf8');
     const codes = new Set([...src.matchAll(/'([A-Z]+(?:_[A-Z]+)+)'/g)].map((m) => m[1]!));

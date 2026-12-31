@@ -27,7 +27,7 @@ export const COLUMN_HELP: readonly ColumnHelp[] = [
   {
     columns: ['owner_email'],
     required: false,
-    accepted: 'The email of a person on record, any case. Blank, or an email not on record, leaves the tool with no owner (a warning, not an error).',
+    accepted: 'The email of a person on record, any case. Blank, or an email not on record, leaves the tool with no owner (a warning, not an error). An inactive person is kept as the owner, with a warning.',
     accepts: ['ana.ruiz@example.com', 'ANA.RUIZ@example.com'],
     refuses: [],
   },
@@ -44,7 +44,7 @@ export const COLUMN_HELP: readonly ColumnHelp[] = [
   {
     columns: ['annual_cost'],
     required: true,
-    accepted: 'Dollars: an optional $, digits with optional commas in groups of three, and optional cents. For example $48,000.00 or 18000. At most $21,474,836.47.',
+    accepted: 'Dollars: an optional $, digits with optional commas in groups of three, and optional cents. For example $48,000.00 or 18000; an amount with commas goes in double quotes in the file, as "$48,000.00". At most $21,474,836.47.',
     accepts: ['$48,000.00', '18000', '3,600', '$21,474,836.47'],
     refuses: ['9.000,50', '$21,474,836.48', 'USD 100'],
   },
@@ -58,7 +58,7 @@ export const IMPORT_CODE_TEXT: Readonly<Record<string, string>> = {
   MISSING_COLUMN: 'A required column is missing from the header.',
   DUPLICATE_COLUMN: 'The header names a column more than once.',
   UNKNOWN_COLUMN: 'The import does not use this column; it is ignored.',
-  BAD_ROW_SHAPE: 'This line has a different number of fields from the header, so nothing else on it was checked.',
+  BAD_ROW_SHAPE: 'This line has a different number of fields from the header, so nothing else on it was checked. A value that holds a comma must be in double quotes.',
   MISSING_FIELD: 'A required value is blank.',
   BAD_VALUE: 'Not one of the accepted values, or longer than allowed.',
   UNKNOWN_CAPABILITY: 'No capability in the taxonomy has this id, name or alias.',
