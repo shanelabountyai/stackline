@@ -1,5 +1,17 @@
 # NEXT
 
+## ▶ 2026-12-30, independent pre-merge review of draft PR #11 (scheduled run, nobody watching). Branch `should-fix/2026-12-24`. **Ready for Shane to merge once CI is green on the last head.** **Not deployed.**
+
+Reviewed `f6b076d` with a fresh agent (diff, PR body, `CLAUDE.md`, the review report): **0 must-fix, 1 should-fix (fixed), 6 nice.** The name rule reads only the signed-in org's tools; the sample holds only invented vendors and `example.com` addresses.
+
+- **Fixed (D-096):** the help's own example `$48,000.00`, typed bare, is refused as `BAD_ROW_SHAPE`, and nothing said to quote it; now the help and that sentence do. The help says what an inactive owner does. Two tests in `tests/stack/import-help.test.ts` (both failed first). A tool cannot come back from retired as a duplicate: asserted in `stack-store.test.ts`. Axe and the 390 px width check now also run with both help lists open. Two wrong comments corrected.
+- **Open, with options:** D-097 (a tool that already broke D-091's rules cannot be edited until its name is fixed). Not written into a row: the 1,000,000-character limit on pasted CSV is not in the help.
+- **Gate, this cloud session:** `npm ci` exit 1 (`prisma generate`, `binaries.prisma.sh` 403; no stub, D-011, D-088) · `lint` 0 (0 errors, 1 template warning) · `stack:lint` 0 · `stack:eval` 0 (56 match, 0 differ) · `fixtures:check` 0 (10 files) · oracle 0 · `test:stack` 0 · `foundation:drift` 0 (clean) · `stack:demo-numbers` 0 · `typecheck` 2 (192 errors, all from the missing client) · `npm test` 1 (`42 failed | 16 passed (58)` files, `221 passed`; the failures need the client) · `build` 1 (missing client).
+- **CI at `1b5cd4c`:** `ci (off)` success (vitest `528 passed | 26 skipped`, Playwright `18 passed`, both 390 px runs with the help lists open) and `modules-removed` success. The head after it is in the PR comment.
+- **Not verified:** the interface was not rendered in this session; the RLS enforce leg; a screen reader.
+- **You:** merge PR #11 (no migration).
+- **You:** answer D-097, or leave the default.
+
 ## ▶ 2026-12-24, the review's remaining cheap should-fix items (scheduled run, nobody watching). Branch `should-fix/2026-12-24`, one draft PR → `main`. **Not deployed.**
 
 Cut from `main` at `823fb1c`. Report: `docs/reviews/five-lens-2026-12-15.md` (new last section, "What the should-fix run did").
