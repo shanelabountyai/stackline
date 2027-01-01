@@ -1,6 +1,7 @@
 'use client';
 import Link from 'next/link';
 import { useState, useTransition } from 'react';
+import { importCodeText } from '@/app/stack/import-help';
 import type { CategoriseResult, ImportIssue, ImportPreview } from '@/lib/stack';
 import { Money, ToolLink, words } from '../ui';
 
@@ -21,6 +22,14 @@ export function ImportForm({ slug, preview, commit }: { slug: string; preview: A
   const run = (action: Action) => start(async () => setResult(await action({ csv })));
   const p = result?.preview;
   const done = !!result?.slugs;
+  // Review 2026-12-15, item 10 (WCAG 4.1.3, D-094): the preview's result is announced by an always-present polite live
+  // region. Not role="status": the commit notice below is the page's one status, and e2e/stack-flow.spec.ts finds it by
+  // that role. Its wording differs from the visible summary line so a text search finds each once.
+  const announced = pending
+    ? 'Checking…'
+    : p && !result?.notice && !result?.error
+      ? `Preview: ${p.summary.dataRows} data rows, ${p.summary.withErrors} with errors, ${p.summary.warnings} warnings, ${p.summary.ok} would be added.${p.fileErrors.length ? ` ${p.fileErrors.length} file error(s).` : ''}`
+      : '';
   const blocked = !p ? 'Preview the file first.' : done ? 'Already imported.' : p.summary.commitAllowed ? null : p.fileErrors.length ? 'Fix the file errors first.' : p.summary.dataRows === 0 ? 'The file has no data rows.' : 'Fix every row with an error first.';
 
   return (
@@ -39,6 +48,7 @@ export function ImportForm({ slug, preview, commit }: { slug: string; preview: A
           <button type="button" className="stk-primary" disabled={pending || blocked !== null} aria-describedby="commit-why" onClick={() => run(commit)}>Commit import</button>
           <span id="commit-why" className="stk-note">{blocked ?? `Will add ${p!.summary.ok} tool(s).`}</span>
         </p>
+        <p id="import-live" className="stk-sr" aria-live="polite" aria-atomic="true">{announced}</p>
         {result?.error && <p role="alert">{result.error}</p>}
         {result?.notice && <p role="status">{result.notice}</p>}
         {result?.slugs && (
@@ -55,8 +65,8 @@ export function ImportForm({ slug, preview, commit }: { slug: string; preview: A
 function Issue({ slug, issue, bad, suggested }: { slug: string; issue: ImportIssue; bad: boolean; suggested?: CategoriseResult }) {
   return (
     <li>
-      <span className={`stk-chip${bad ? ' stk-code-bad' : ''}`}>{bad ? 'error' : 'warning'}: {words(issue.code)}</span>
-      {issue.column && ` in ${issue.column}`}
+      <span className={`stk-chip${bad ? ' stk-code-bad' : ''}`}>{bad ? 'error' : 'warning'}</span> {importCodeText(issue.code)} <code>{issue.code}</code>
+      {issue.column && <> in <code>{issue.column}</code></>}
       {issue.piece && ` (“${issue.piece}”)`}
       {issue.ofLine !== undefined && ` (same tool as line ${issue.ofLine})`}
       {suggested && <> · suggestion: <code>{suggested.capability}</code> <span className="stk-chip">{words(suggested.source)}</span></>}
@@ -71,8 +81,8 @@ function Preview({ slug, p, suggestions }: { slug: string; p: ImportPreview; sug
     <section aria-labelledby="preview">
       <h2 id="preview">Preview</h2>
       <p>{s.dataRows} data rows · {s.withErrors} with errors · {s.warnings} warnings · {s.ok} would be added</p>
-      {p.fileErrors.map((f) => <p key={f.code} role="alert">File error: {words(f.code)} {f.columns?.join(', ')}{f.line !== undefined && `(line ${f.line})`}</p>)}
-      {p.fileWarnings.map((f) => <p key={f.code} className="stk-note">File warning: {words(f.code)} {f.columns?.join(', ')} (ignored)</p>)}
+      {p.fileErrors.map((f) => <p key={f.code} role="alert">File error: {importCodeText(f.code)} <code>{f.code}</code> {f.columns?.join(', ')}{f.line !== undefined && ` (line ${f.line})`}</p>)}
+      {p.fileWarnings.map((f) => <p key={f.code} className="stk-note">File warning: {importCodeText(f.code)} <code>{f.code}</code> {f.columns?.join(', ')}</p>)}
       {Object.keys(suggestions).length > 0 && <p className="stk-note">Suggestions change nothing. To accept one, put its id in the CSV and preview again.</p>}
       {p.rows.length > 0 && (
         <div className="stk-scroll">

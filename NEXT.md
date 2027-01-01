@@ -1,5 +1,64 @@
 # NEXT
 
+## ▶ 2026-12-30, independent pre-merge review of draft PR #11 (scheduled run, nobody watching). Branch `should-fix/2026-12-24`. **Ready for Shane to merge once CI is green on the last head.** **Not deployed.**
+
+Reviewed `f6b076d` with a fresh agent (diff, PR body, `CLAUDE.md`, the review report): **0 must-fix, 1 should-fix (fixed), 6 nice.** The name rule reads only the signed-in org's tools; the sample holds only invented vendors and `example.com` addresses.
+
+- **Fixed (D-096):** the help's own example `$48,000.00`, typed bare, is refused as `BAD_ROW_SHAPE`, and nothing said to quote it; now the help and that sentence do. The help says what an inactive owner does. Two tests in `tests/stack/import-help.test.ts` (both failed first). A tool cannot come back from retired as a duplicate: asserted in `stack-store.test.ts`. Axe and the 390 px width check now also run with both help lists open. Two wrong comments corrected.
+- **Open, with options:** D-097 (a tool that already broke D-091's rules cannot be edited until its name is fixed). Not written into a row: the 1,000,000-character limit on pasted CSV is not in the help.
+- **Gate, this cloud session:** `npm ci` exit 1 (`prisma generate`, `binaries.prisma.sh` 403; no stub, D-011, D-088) · `lint` 0 (0 errors, 1 template warning) · `stack:lint` 0 · `stack:eval` 0 (56 match, 0 differ) · `fixtures:check` 0 (10 files) · oracle 0 · `test:stack` 0 · `foundation:drift` 0 (clean) · `stack:demo-numbers` 0 · `typecheck` 2 (192 errors, all from the missing client) · `npm test` 1 (`42 failed | 16 passed (58)` files, `221 passed`; the failures need the client) · `build` 1 (missing client).
+- **CI at `1b5cd4c`:** `ci (off)` success (vitest `528 passed | 26 skipped`, Playwright `18 passed`, both 390 px runs with the help lists open) and `modules-removed` success. The head after it is in the PR comment.
+- **Not verified:** the interface was not rendered in this session; the RLS enforce leg; a screen reader.
+- **You:** merge PR #11 (no migration).
+- **You:** answer D-097, or leave the default.
+
+## ▶ 2026-12-24, the review's remaining cheap should-fix items (scheduled run, nobody watching). Branch `should-fix/2026-12-24`, one draft PR → `main`. **Not deployed.**
+
+Cut from `main` at `823fb1c`. Report: `docs/reviews/five-lens-2026-12-15.md` (new last section, "What the should-fix run did").
+
+- **Built (4 of 4 cheap items):**
+  - Item 6, rest: a tool edit applies the import's vendor and product rules: at most 80 characters, and not the vendor
+    and product of another active tool (`toolNameIssue` in `src/lib/stack/importer.ts`; `editStackTool`; the edit
+    form's `maxLength` 200 → 80). `tests/stack/edit-names.test.ts`: 5 tests, **5 failed first**, 5 pass. One store
+    test added to `tests/integration/stack-store.test.ts` (CI only). D-091.
+  - Item 7, rest: dated "since Phase 3" notes at the three stale PRD annotations. D-092.
+  - Item 10, rest: a polite live region announces the import preview's result (WCAG 4.1.3), asserted in
+    `e2e/stack-flow.spec.ts` (CI only). D-094.
+  - Item 11: the import page lists accepted values per column and the taxonomy's capability ids, offers **Download a
+    sample CSV** (`public/samples/stackline-import-sample.csv`, the PRD 11.2 file byte for byte), and shows each
+    problem as a sentence with its code beside it. `tests/stack/import-help.test.ts`: 5 tests. `docs/DEMO.md` step 5
+    points at the sample. D-093.
+  - Items 15 and 16: options added to the report; 14 already had them. D-095.
+- **Nothing changed** in scoring, renewal rules, golden cases, expected values or worked examples. No migration, no new
+  dependency, no template-owned file, no `CLAUDE.md` edit.
+- **Gate, this cloud session, this branch** (`npm ci` was run once before any change):
+
+  | Command | Result |
+  |---|---|
+  | `npm ci` | exit 1 at `prisma generate`: `binaries.prisma.sh` 403 from the agent proxy (known, D-011); packages installed |
+  | `npm run lint` | exit 0, `✖ 1 problem (0 errors, 1 warning)` (the template's `org-hooks.ts`) |
+  | `npm run stack:lint` | exit 0, `stack:lint: 18 files under src/lib/stack, 0 problems` |
+  | `npm run stack:eval` | exit 0, `stack:eval: 56 cases, 56 match, 0 differ` |
+  | `npm run fixtures:check` | exit 0, `fixtures:check: 10 files, 0 problems` |
+  | `python3 -I tools/oracle.py --check` | exit 0, `oracle: self-tests pass; 1000 cases, seed 20261208; cases match; answers match` |
+  | `npm run test:stack` | exit 0, `Test Files 13 passed (13)`, `Tests 126 passed (126)` (`main`: 11 files, 116 tests) |
+  | `npm run foundation:drift` | exit 0, `foundation:drift: clean against v1.7.0 (modules removed: billing)` (after fetching the template tag locally, as `CLAUDE.md` says; the first try failed with `fatal: bad revision 'v1.7.0'` because the tag was not fetched) |
+  | `npm run stack:demo-numbers` | exit 0, output identical to `main`'s |
+  | `npm run typecheck` | exit 2, 192 errors, the same set as `main` (compared with line numbers removed), all from the missing generated client |
+  | `npm run build`, `npm test`, `npm run test:e2e` | not run: they need the generated Prisma client and Postgres 17, neither available here. CI is the gate |
+
+- **CI:** each check's result is in the pull request body.
+- **Not verified:** anything rendered (the import page's new panel, the sample download, the live region, the
+  sentences) outside CI's Playwright run and axe scan; the new store test outside CI; how a screen reader actually
+  speaks the live region.
+- **Open:** review items 4 (settled, D-090), 5 (repository variable), 14 (Decision 4), 15 and 16 (options), the
+  `CLAUDE.md` lines and PRD `:603` from item 7, and every NICE item.
+- **You:** review the draft PR; if CI is green and you agree, let the nightly merge loop take it (D-009), or merge it.
+- **You:** pick an option for item 14 (Decision 4), 15 and 16 in the report, or leave them.
+- **You:** set `RLS_ENFORCE=1` and re-run CI when you can look at a failure (item 5, D-089).
+- **You:** update `CLAUDE.md` yourself if you agree (`seed:stack` for local setup, the stale "current phase plan" line,
+  the D-055 billing `DROP TABLE` note).
+
 ## ▶ 2026-12-15, post-merge five-lens review and fixes (scheduled run, nobody watching, Fable). Branch `review/five-lens-2026-12-15`, one draft PR → `main`. **Not deployed.**
 
 **Verdict on `main` as merged (`edf8a2b`):** sound for what it claims (engines, golden cases and the seeded demo hold;

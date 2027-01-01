@@ -29,6 +29,11 @@ for (const colorScheme of ['light', 'dark'] as const) {
     await check('calendar', '/calendar', 'Renewal calendar');
     await check('scenario', '/scenario?remove=sendquill', 'Consolidation scenario');
     await check('import', '/import', 'Import');
+    // The two help lists are closed by default, so scan and measure them open as well (D-096).
+    await page.getByText('Accepted values, column by column').click();
+    await page.getByText(/^Capability ids \(/).click();
+    await expect(page.getByText('in double quotes').first()).toBeVisible();
+    await check('import-help-open', '', 'Import');
     await page.getByLabel('Or paste CSV text').fill('Vendor,Product,Capabilities,Owner Email,Renewal Date,Notice Days,Notice Basis,Annual Cost,Licence Model,Auto Renew\nExample,Tool,podcasting,,2027-07-01,30,calendar,100,flat,no\n');
     await page.getByRole('button', { name: 'Preview' }).click();
     await expect(page.getByRole('heading', { name: 'Preview' })).toBeVisible();

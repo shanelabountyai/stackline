@@ -1,0 +1,11 @@
+Vendor,Product,Capabilities,Owner Email,Renewal Date,Notice Days,Notice Basis,Seats Purchased,Seats Assigned,Seats Active,Annual Cost,Licence Model,Auto Renew
+Mailorra, Campaigns ,"Email campaigns; Marketing automation",ana.ruiz@example.com,2027-06-01,60,calendar,25,24,20,"$48,000.00",per_seat,yes
+Sendquill,Mail,email,BEN.OKAFOR@example.com,4/1/2027,30,,50,35,33,18000,per_seat,true
+Pathwyre,Pages,landing pages;cms,,2027-05-03,30,Calendar,,,,24000,flat,no
+Leadmoss,Forms,forms,dee.marsh@example.com,2027-02-30,10,business,10,8,8,"3,600",per_seat,yes
+Brimlark,Automate,Marketing Automation,cy.lindqvist@example.com,2027-09-01,90,calendar,100,90,120,"$60,000",per_seat,yes
+mailorra,campaigns,email campaigns,ana.ruiz@example.com,2027-06-01,60,calendar,25,24,20,48000,per_seat,yes
+Glintbay,Web Analytics,web analytics; podcasting,ben.okafor@example.com,2027-12-01,30,calendar,,,,"9.000,50",flat,yes
+Tallyfen,Insights,web-analytics,dee.marsh@example.com,2027-11-01,thirty,calendar,,,,12000,flat,yes
+
+,Spare Seat Tool,cms,,2027-07-01,30,calendar,,,,100,flat,no
